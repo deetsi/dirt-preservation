@@ -1,0 +1,90 @@
+{
+  "status": "intentional-finish-test",
+  "notes": "Single-car restriction confirmed: Subaru Impreza2001 ID490. Capture20260917-190854 and user confirm exclusive selection.",
+  "intendedStage": "Pant Mawr (Sprint), Powys, Wales; Midday / Cloudy",
+  "EventMeta": {
+    "EventId": 9,
+    "Name": "DR1 Pant Mawr Subaru",
+    "PromoEventAd": "",
+    "TextureString": "",
+    "GameModeId": 27,
+    "ExpiryTime": 1893456000,
+    "UnlockEventId": -1,
+    "EventType": 4,
+    "SponsorIDs": [],
+    "EventStatus": 0,
+    "EventRestart": true,
+    "StageRestart": true,
+    "EventCompType": 0,
+    "GameOptions": 3
+  },
+  "StageData": {
+    "CountryDBID": 2,
+    "TotalStages": 1,
+    "AvailableStages": 1,
+    "Stages": [
+      {
+        "StageId": 1,
+        "TrackModelId": 439,
+        "TimeOfDayId": 3,
+        "WeatherId": 2,
+        "HasServiceArea": true,
+        "StageBest": 176000,
+        "Difficulty": 0,
+        "HeatLaps": 0,
+        "SemiLaps": 0,
+        "FinalLaps": 0,
+        "TargetTime": {
+          "OverallTime": 176000,
+          "Split1": 46569,
+          "Split2": 37868,
+          "Split3": 45188,
+          "Split4": 46375,
+          "Split5": 0,
+          "Split6": 0,
+          "Split7": 0,
+          "Split8": 0,
+          "Split9": 0,
+          "Split10": 0
+        },
+        "GameOptions": 0
+      }
+    ]
+  },
+  "Restrictions": {
+    "VehicleIDs": [
+      490
+    ],
+    "VehicleClassIDs": [],
+    "MftrCountryIDs": [],
+    "DriveTrainIDs": [],
+    "ManufacturerIDs": [],
+    "MaxBHP": 0
+  },
+  "Rewards": {
+    "TierRewards": []
+  },
+  "sourceEvidence": "../../DR1-pilot-results.md",
+  "testPolicy": "Fresh event9; only VehicleIDs490, no class restriction. Check Subaru2001 is the sole selectable car. Same Pant Mawr target2:56.",
+  "Delta": {
+    "Match": {
+      "TrackId": 439,
+      "VehicleClassId": 77,
+      "WeatherId": 1,
+      "LightingId": 1
+    },
+    "OverallTimeMs": 176000,
+    "SplitTimesMs": [
+      46569,
+      37868,
+      45188,
+      46375,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

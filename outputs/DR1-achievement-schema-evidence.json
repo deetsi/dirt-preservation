@@ -1,0 +1,54 @@
+{
+  "source": "C:\\Program Files (x86)\\Steam\\appcache\\stats\\UserGameStatsSchema_310560.bin",
+  "sha256": "c25e4bb69e1af025ba38735872b4761436b19065ab92e536912702fcba061242",
+  "entries": [
+    {
+      "apiName": "156",
+      "title": "Turtley Awesome",
+      "description": "Beat the Delta Time in a Delta Daily in Online Events.",
+      "schemaOffset": 168944,
+      "numericApiNameHex": "0x9c"
+    },
+    {
+      "apiName": "86",
+      "title": "The Noticeable Difference between Braking into a Downhill Corner Compared to an Uphill Corner",
+      "description": "Beat the Delta Time at a Single Event at Route de Turini Descente.",
+      "schemaOffset": 88901,
+      "numericApiNameHex": "0x56"
+    },
+    {
+      "apiName": "133",
+      "title": "There's No Pulse...",
+      "description": "Get beaten by the Delta on any stage.",
+      "schemaOffset": 143636,
+      "numericApiNameHex": "0x85"
+    },
+    {
+      "apiName": "92",
+      "numericApiNameHex": "0x5c",
+      "title": "The Sound of Dirt Thrown from under the Passing Racer...sideways",
+      "description": "Beat the Delta Time at a Single Event at Bidno Moorland.",
+      "schemaOffset": 96304
+    }
+  ],
+  "warning": "Internal and platform IDs are not generally identical. Listed three mappings now verified by natural startup getter observations; this does not prove an unlock occurred.",
+  "runtimeMapping": {
+    "capture": "capture-20260916-230156/events.jsonl",
+    "utc": "2026-09-16T21:02:29Z",
+    "callerRva": "0x246930",
+    "pairs": [
+      {
+        "internalKey": 86,
+        "platformId": 92
+      },
+      {
+        "internalKey": 133,
+        "platformId": 133
+      },
+      {
+        "internalKey": 156,
+        "platformId": 156
+      }
+    ]
+  }
+}

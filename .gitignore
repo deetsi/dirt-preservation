@@ -1,0 +1,32 @@
+# Generated/private investigation data
+**/__pycache__/
+*.py[cod]
+**/.pytest_cache/
+**/.venv*/
+**/runtime/
+outputs/capture-*/
+outputs/dr1-certs/
+work/python-libs/
+work/tmp/
+**/tmp*/
+**/captures/
+**/data/accounts/
+**/data/upstream_templates/
+.env
+.env.*
+*.pem
+*.key
+*.der
+*.pfx
+*.p12
+*.exe
+*.dll
+**/build/
+**/dist/
+
+# Historical research is kept in the external local notes archive.
+# Preparation tools can still generate reports at legacy local paths.
+outputs/*.md
+outputs/delta-model/*.md
+outputs/delta-register/*.md
+outputs/dirtforever/notes/DR1-COMPATIBILITY.md

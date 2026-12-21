@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "stages": [
+    {
+      "key": "bidno_moorland",
+      "name": "Bidno Moorland (Sprint)",
+      "discipline": "rally",
+      "asset_route": "uk/hafren_rally_01/route_4",
+      "track_model_id": 441,
+      "country_db_id": 2,
+      "section_count": 4,
+      "distance_km": null,
+      "conditions": [
+        {
+          "label": "Midday / Cloudy",
+          "event_weather_id": 2,
+          "event_time_of_day_id": 3,
+          "delta_weather_id": 1,
+          "delta_lighting_id": 1
+        }
+      ],
+      "evidence": [
+        "outputs/DR1-test5-results.md",
+        "outputs/DR1-test6-results.md",
+        "data/dr1/test-event.json"
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "key": "2000s",
+      "name": "2000s",
+      "delta_class_id": 77,
+      "restriction_id": 77,
+      "restriction_status": "verified",
+      "evidence": [
+        "outputs/DR1-test5-results.md",
+        "outputs/DR1-test4.md",
+        "outputs/DR1-second-daily-test.md"
+      ],
+      "notes": "Native class77 mapping and restricted event8 entry/car selection confirmed in capture20260917-190333. Wire restriction entries require ID objects; bare integers were read as zero. Filter enumerates vehicles395/485/487/490."
+    }
+  ],
+  "vehicles": [
+    {
+      "key": "subaru_impreza_2001",
+      "name": "Subaru Impreza 2001",
+      "submission_vehicle_id": 490,
+      "class_key": "2000s",
+      "restriction_id": 490,
+      "restriction_status": "verified",
+      "evidence": [
+        "outputs/DR1-test5-results.md",
+        "outputs/DR1-test6-results.md",
+        "outputs/DR1-second-daily-test.md"
+      ],
+      "notes": "Single-car event9 verified by user; capture20260917-190854 has native vehicle vector490 and empty class vector. Subaru Impreza2001 is the only selectable car."
+    }
+  ]
+}

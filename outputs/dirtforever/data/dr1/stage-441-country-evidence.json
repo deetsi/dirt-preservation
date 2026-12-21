@@ -1,0 +1,83 @@
+{
+  "capture": "capture-20260916-212233",
+  "trackModelId": 441,
+  "rawCountryId": 4,
+  "regionId": 3,
+  "CountryDBID": 2,
+  "conversionEvidence": "country-conversion-evidence.json",
+  "observations": [
+    {
+      "utc": "2026-09-16T19:23:05.315470+00:00",
+      "kind": "stage-country-id",
+      "rowKey": 306327920,
+      "value": 4
+    },
+    {
+      "utc": "2026-09-16T19:23:05.315712+00:00",
+      "kind": "stage-region-id",
+      "rowKey": 306327920,
+      "value": 3
+    },
+    {
+      "utc": "2026-09-16T19:23:06.537474+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "time_limit",
+      "rowKey": 306327920,
+      "value": 900,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T19:23:06.537822+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "shakedown_time_limit",
+      "rowKey": 306327920,
+      "value": 300,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T19:23:32.358305+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "id",
+      "rowKey": 306327920,
+      "value": 441,
+      "callerRva": "0x20f0ed"
+    },
+    {
+      "utc": "2026-09-16T19:23:34.532120+00:00",
+      "kind": "stage-object-conditions",
+      "rowKey": 306327920,
+      "weatherEnum": 1,
+      "lightingEnum": 1
+    },
+    {
+      "utc": "2026-09-16T19:23:40.696183+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "track_id",
+      "rowKey": 306327920,
+      "value": 132,
+      "callerRva": "0x274d51"
+    },
+    {
+      "utc": "2026-09-16T19:23:40.741654+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "track_id",
+      "rowKey": 306327920,
+      "value": 132,
+      "callerRva": "0x27de79"
+    },
+    {
+      "utc": "2026-09-16T19:23:40.746290+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "id",
+      "rowKey": 306327920,
+      "value": 441,
+      "callerRva": "0x27de90"
+    }
+  ]
+}

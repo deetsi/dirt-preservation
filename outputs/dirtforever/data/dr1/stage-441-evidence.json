@@ -1,0 +1,130 @@
+{
+  "capture": "capture-20260916-205205",
+  "userReported": {
+    "location": "Powys, Wales",
+    "stage": "Bidno Moorland (Sprint)",
+    "conditions": "Midday / Cloudy"
+  },
+  "trackModelId": 441,
+  "trackId": 132,
+  "route": "uk/hafren_rally_01/route_4",
+  "lightingAssetSuffix": "day_alt",
+  "mappingBasis": "User named selected stage; the only loaded route is bracketed by repeated id and track_id lookups from the same runtime row handle.",
+  "unresolved": [
+    "CountryDBID",
+    "TimeOfDayId",
+    "WeatherId"
+  ],
+  "observerErrors": 0,
+  "observations": [
+    {
+      "utc": "2026-09-16T18:52:55.744093+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "time_limit",
+      "rowKey": 313709464,
+      "value": 1800,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:52:55.764594+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "time_limit",
+      "rowKey": 313724092,
+      "value": 900,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:52:55.796600+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "time_limit",
+      "rowKey": 313709740,
+      "value": 1800,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:52:55.796906+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "shakedown_time_limit",
+      "rowKey": 313709740,
+      "value": 300,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:52:55.807119+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "time_limit",
+      "rowKey": 313717744,
+      "value": 1800,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:55:08.320199+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "id",
+      "rowKey": 313708912,
+      "value": 441,
+      "callerRva": "0x20f0ed"
+    },
+    {
+      "utc": "2026-09-16T18:55:10.194595+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "time_limit",
+      "rowKey": 313708912,
+      "value": 900,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:55:10.205738+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "shakedown_time_limit",
+      "rowKey": 313708912,
+      "value": 300,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:55:10.425504+00:00",
+      "kind": "stage-track-file",
+      "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\DiRT Rally\\tracks\\locations\\uk\\hafren_rally_01\\route_4\\track.jpk"
+    },
+    {
+      "utc": "2026-09-16T18:55:11.432781+00:00",
+      "kind": "stage-track-file",
+      "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\DiRT Rally\\tracks\\locations\\uk\\hafren_rally_01\\lighting_day_alt.xml"
+    },
+    {
+      "utc": "2026-09-16T18:55:18.197525+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "track_id",
+      "rowKey": 313708912,
+      "value": 132,
+      "callerRva": "0x274d51"
+    },
+    {
+      "utc": "2026-09-16T18:55:18.246237+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "track_id",
+      "rowKey": 313708912,
+      "value": 132,
+      "callerRva": "0x27de79"
+    },
+    {
+      "utc": "2026-09-16T18:55:18.247055+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "id",
+      "rowKey": 313708912,
+      "value": 441,
+      "callerRva": "0x27de90"
+    }
+  ]
+}

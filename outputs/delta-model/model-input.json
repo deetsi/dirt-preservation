@@ -1,0 +1,2593 @@
+{
+  "schema_version": 2,
+  "config": {
+    "schema_version": 1,
+    "status": "experimental_opt_in_not_for_live_generation",
+    "anchor": {
+      "track_model_id": 441,
+      "vehicle_class_id": 77,
+      "overall_ms": 202000,
+      "section_times_ms": [
+        49376,
+        57833,
+        41291,
+        53500
+      ],
+      "provenance": "User-selected Bidno Moorland / 2000s target after an imperfect 204891 ms Subaru Impreza 2001 run; not historical RaceNet data."
+    },
+    "coefficients": {
+      "turn_log_per_100_deg_km": 0.035,
+      "straight_log_per_fraction": -0.18,
+      "climb_log_per_grade": 1.5,
+      "power_to_weight_saturation": 0.4,
+      "power_weight_technical": 0.16,
+      "power_weight_straight": 0.32
+    },
+    "surface_time_factor": {
+      "tarmac": 0.94,
+      "gravel": 1.0,
+      "snow": 1.08
+    },
+    "regional_residual_time_factor": {
+      "2": 0.906812,
+      "3": 0.909318,
+      "5": 0.989267,
+      "13": 0.82957,
+      "14": 0.875105
+    },
+    "regional_residual_note": "Low-confidence multiplicative corrections applied after geometry. Region2 Greece: one Koryfi penalty-free observation; region3 Wales: one clean Pant observation, with absolute Bidno anchor exempt; region5 Germany: one Flugzeugring observation at half weight; region13 Finland: geometric mean of Iso Oksjarvi and Kakaristo raw-result residuals; region14 Sweden: one Ostra observation with substantial reported mistakes. Untested Monte Carlo remains1.0. These are experimental interpolation aids, not recovered Community Delta values.",
+    "traction_time_factor": {
+      "tarmac": {
+        "1": 1.0,
+        "2": 1.015,
+        "3": 0.995
+      },
+      "gravel": {
+        "1": 1.07,
+        "2": 1.06,
+        "3": 1.0
+      },
+      "snow": {
+        "1": 1.1,
+        "2": 1.07,
+        "3": 1.0
+      }
+    },
+    "class_handling_time_factor": {
+      "69": 1.0,
+      "70": 1.045,
+      "71": 1.035,
+      "72": 1.01,
+      "73": 1.04,
+      "74": 1.055,
+      "76": 0.985,
+      "77": 1.0,
+      "85": 1.02,
+      "86": 1.0
+    },
+    "handling_note": "Manual low-confidence class-level proxy for agility/stability not explained by power-to-weight or drivetrain. Class69 was reduced from1.08 to1.00 after one average-driver, non-clean Mini result beat the demanding target by7.926s; this is an experimental single-observation correction, not measured vehicle physics. Replace with paired clean runs or a validated AI-statistic mapping.",
+    "condition_time_factor": {
+      "tarmac": {
+        "dry": 1.0,
+        "wet": 1.08,
+        "severe": 1.14
+      },
+      "gravel": {
+        "dry": 1.0,
+        "wet": 1.04,
+        "severe": 1.08
+      },
+      "snow": {
+        "dry": 1.0,
+        "wet": 1.03,
+        "severe": 1.07
+      }
+    },
+    "challenge_factor": {
+      "relaxed": 1.08,
+      "standard": 1.0,
+      "demanding": 0.96
+    },
+    "wr_calibration": {
+      "schema_version": 1,
+      "provenance": "Calibrated from 137 verified Speedrun.com DiRT Rally IGT runs (all 6 rally countries x 10 classes, plus Pikes Peak Full Tarmac/Mixed/Gravel) with 0.93 endurance-to-single-stage WR factor for 12-stage rally marathons and 1.00 for single-stage Pikes Peak WRs.",
+      "wr_offset_percent": 3.0,
+      "rally_anchor": {
+        "track_model_id": 441,
+        "vehicle_class_id": 77,
+        "overall_ms": 202000
+      },
+      "coefficients": {
+        "turn_log_per_100_deg_km": 0.065,
+        "straight_log_per_fraction": -0.25,
+        "climb_log_per_grade": 0.9,
+        "power_to_weight_saturation": 0.4,
+        "power_weight_technical": 0.16,
+        "power_weight_straight": 0.32
+      },
+      "surface_time_factor": {
+        "tarmac": 0.94,
+        "gravel": 1.0,
+        "snow": 1.08,
+        "mixed": 1.0
+      },
+      "traction_time_factor": {
+        "tarmac": {
+          "1": 1.0,
+          "2": 1.01,
+          "3": 0.995
+        },
+        "gravel": {
+          "1": 1.025,
+          "2": 1.02,
+          "3": 1.0
+        },
+        "snow": {
+          "1": 1.07,
+          "2": 1.05,
+          "3": 1.0
+        },
+        "mixed": {
+          "1": 1.025,
+          "2": 1.02,
+          "3": 1.0
+        }
+      },
+      "class_handling_time_factor": {
+        "69": 0.985,
+        "70": 1.035,
+        "71": 1.045,
+        "72": 1.02,
+        "73": 1.045,
+        "74": 1.055,
+        "76": 0.995,
+        "77": 1.0,
+        "85": 0.995,
+        "86": 1.01
+      },
+      "regional_wr_scale": {
+        "2": 0.821283,
+        "3": 0.861738,
+        "4": 0.854577,
+        "5": 0.907215,
+        "13": 0.751161,
+        "14": 0.91791
+      },
+      "hillclimb_anchors": {
+        "6": {
+          "anchor_track_model_id": 474,
+          "surface": "tarmac",
+          "wr_overall_ms_by_class": {
+            "83": 491213,
+            "91": 441032
+          }
+        },
+        "12": {
+          "anchor_track_model_id": 485,
+          "surface": "mixed",
+          "wr_overall_ms_by_class": {
+            "83": 511679,
+            "91": 465628
+          }
+        },
+        "15": {
+          "anchor_track_model_id": 529,
+          "surface": "gravel",
+          "wr_overall_ms_by_class": {
+            "83": 487680,
+            "91": 448666
+          }
+        }
+      },
+      "condition_time_factor": {
+        "tarmac": {
+          "dry": 1.0,
+          "wet": 1.08,
+          "severe": 1.13
+        },
+        "gravel": {
+          "dry": 1.0,
+          "wet": 1.04,
+          "severe": 1.08
+        },
+        "snow": {
+          "dry": 1.0,
+          "wet": 1.03,
+          "severe": 1.07
+        },
+        "mixed": {
+          "dry": 1.0,
+          "wet": 1.05,
+          "severe": 1.09
+        }
+      },
+      "weather_id_condition": {
+        "0": "dry",
+        "1": "dry",
+        "2": "wet",
+        "3": "severe",
+        "4": "wet",
+        "5": "wet",
+        "6": "wet"
+      },
+      "lighting_id_factor": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.01,
+        "3": 1.03,
+        "4": 1.02,
+        "5": 1.02
+      }
+    },
+    "reviewed_targets": [
+      {
+        "track_model_id": 441,
+        "vehicle_class_id": 77,
+        "overall_ms": 193920,
+        "standard_reference_ms": 202000,
+        "challenge_factor": 0.96,
+        "status": "live_checked_nonclean_repeats_pending_clean_calibration",
+        "confidence": "medium-low",
+        "provenance": "demanding live target selected after four same-driver finishes 207308, 204891, 202991 and 198992 ms; latest controlled repeats had reported incidents and zero penalties; 193920 is the explicit 0.96 challenge factor applied to the 202000 standard reference; not a historical Community Delta"
+      },
+      {
+        "track_model_id": 441,
+        "vehicle_class_id": 69,
+        "overall_ms": 222222,
+        "standard_reference_ms": 231482,
+        "challenge_factor": 0.96,
+        "status": "single_nonclean_live_check_recalibrated_pending_repeat",
+        "confidence": "low",
+        "provenance": "experimental demanding target; class69 handling proxy revised after a 232074 ms non-clean average-driver Mini run beat the former240000 target; 0.96 challenge factor applied to revised231482 ms standard estimate; earlier256023 ms finish had a reported13s penalty and unresolved inclusion semantics"
+      },
+      {
+        "track_model_id": 441,
+        "vehicle_class_id": 73,
+        "overall_ms": 182724,
+        "standard_reference_ms": 190338,
+        "challenge_factor": 0.96,
+        "status": "penalized_live_check_pending_clean_repeat",
+        "confidence": "low",
+        "provenance": "experimental demanding target; 0.96 challenge factor applied to190338 ms standard estimate; user submitted209258 ms including confirmed15000 ms penalty and estimated clean potential near189258 ms"
+      },
+      {
+        "track_model_id": 439,
+        "vehicle_class_id": 77,
+        "overall_ms": 173017,
+        "standard_reference_ms": 180226,
+        "challenge_factor": 0.96,
+        "status": "model_v2_demanding_target_after_clean_fit",
+        "confidence": "medium-low",
+        "provenance": "model v2 demanding target; clean180226 ms average-driver finish defines low-confidence regional residual; earlier196042 ms finish had crashes/mistakes"
+      },
+      {
+        "track_model_id": 497,
+        "vehicle_class_id": 77,
+        "overall_ms": 166441,
+        "standard_reference_ms": 173376,
+        "challenge_factor": 0.96,
+        "status": "model_v2_demanding_target_after_half_weight_fit",
+        "confidence": "low",
+        "provenance": "model v2 demanding target;173376 ms clean run included reported3s mistake and defines a half-weight Germany residual"
+      },
+      {
+        "track_model_id": 463,
+        "vehicle_class_id": 77,
+        "overall_ms": 182632,
+        "standard_reference_ms": 190241,
+        "challenge_factor": 0.96,
+        "status": "model_v2_demanding_target_after_penalty_free_fit",
+        "confidence": "low",
+        "provenance": "model v2 demanding target;205242 ms included confirmed15000 ms penalty, so190242 ms penalty-free component defines low-confidence Greece residual; additional incident estimate remains subjective"
+      },
+      {
+        "track_model_id": 527,
+        "vehicle_class_id": 77,
+        "overall_ms": 153498,
+        "standard_reference_ms": 159893,
+        "challenge_factor": 0.96,
+        "status": "model_v2_demanding_target_after_nonclean_fit",
+        "confidence": "low",
+        "provenance": "model v2 demanding target;159893 ms run with reported15s mistakes defines a deliberately conservative low-confidence Sweden residual"
+      },
+      {
+        "track_model_id": 513,
+        "vehicle_class_id": 77,
+        "overall_ms": 218858,
+        "standard_reference_ms": 227977,
+        "challenge_factor": 0.96,
+        "status": "model_v2_demanding_target_after_failed_holdout",
+        "confidence": "low",
+        "provenance": "model v2 demanding target; pre-calibration holdout failed at21.18% error; Finland residual later derived from Iso and Kakaristo geometric-mean residual"
+      },
+      {
+        "track_model_id": 511,
+        "vehicle_class_id": 77,
+        "overall_ms": 439984,
+        "standard_reference_ms": 458316,
+        "challenge_factor": 0.96,
+        "status": "model_v2_demanding_target_after_failed_holdout",
+        "confidence": "low",
+        "provenance": "model v2 demanding target; pre-calibration holdout failed at19.92% error; Finland residual later derived from Iso and Kakaristo geometric-mean residual; exact captured result460714 ms"
+      }
+    ],
+    "observations": [
+      {
+        "track_model_id": 441,
+        "vehicle_class_id": 77,
+        "car": "Subaru Impreza 2001",
+        "overall_ms": 207308,
+        "quality": "unknown",
+        "penalty_ms": null
+      },
+      {
+        "track_model_id": 441,
+        "vehicle_class_id": 77,
+        "car": "Subaru Impreza 2001",
+        "overall_ms": 204891,
+        "quality": "imperfect",
+        "penalty_ms": null
+      },
+      {
+        "track_model_id": 441,
+        "vehicle_class_id": 69,
+        "car": "Mini Cooper S",
+        "overall_ms": 256023,
+        "quality": "penalized",
+        "penalty_ms": 13000,
+        "penalty_inclusion": "unverified"
+      },
+      {
+        "track_model_id": 439,
+        "vehicle_class_id": 77,
+        "car": "Subaru Impreza 2001",
+        "overall_ms": 196042,
+        "quality": "crashes_or_mistakes",
+        "penalty_ms": null
+      },
+      {
+        "track_model_id": 441,
+        "vehicle_class_id": 77,
+        "car": "Subaru Impreza 2001",
+        "event_id": 127,
+        "overall_ms": 202991,
+        "quality": "nonclean_reported_incidents",
+        "penalty_ms": 0,
+        "minor_incidents_reported": "3-4",
+        "medium_incidents_reported": 2,
+        "crashes_reported": 0,
+        "subjective_loss_range_ms": [
+          7000,
+          16000
+        ],
+        "setup": "no setup changes",
+        "driver_self_assessment": "approximately average",
+        "fit_eligible": false
+      },
+      {
+        "track_model_id": 441,
+        "vehicle_class_id": 77,
+        "car": "Subaru Impreza 2001",
+        "event_id": 128,
+        "overall_ms": 198992,
+        "quality": "nonclean_reported_incidents",
+        "penalty_ms": 0,
+        "minor_incidents_reported": 0,
+        "medium_incidents_reported": 2,
+        "crashes_reported": 0,
+        "subjective_loss_range_ms": [
+          4000,
+          8000
+        ],
+        "setup": "no setup changes",
+        "driver_self_assessment": "approximately average",
+        "fit_eligible": false
+      },
+      {
+        "track_model_id": 441,
+        "vehicle_class_id": 69,
+        "car": "Mini Cooper S",
+        "event_id": 129,
+        "overall_ms": 232074,
+        "quality": "nonclean_reported_incidents",
+        "penalty_ms": null,
+        "penalty_note": "no penalty value reported",
+        "incidents_reported": "two smaller incidents, each described as losing a few seconds",
+        "setup": "no setup changes",
+        "driver_familiarity": "somewhat familiar",
+        "driver_self_assessment": "approximately average",
+        "fit_eligible": false
+      },
+      {
+        "track_model_id": 441,
+        "vehicle_class_id": 73,
+        "car": "Lancia Delta S4",
+        "event_id": 130,
+        "overall_ms": 209258,
+        "quality": "penalized_nonclean_unfamiliar_car",
+        "penalty_ms": 15000,
+        "penalty_inclusion": "included_in_overall_user_confirmed",
+        "penalty_free_component_ms": 194258,
+        "incidents_reported": "a few minor incidents",
+        "subjective_clean_improvement_ms": 20000,
+        "subjective_clean_improvement_note": "driver was quite confident a clean run could be about20s faster",
+        "setup": "no setup changes",
+        "driver_familiarity": "not used to this car; more familiar with Impreza and somewhat more familiar with Mini",
+        "driver_self_assessment": "approximately average",
+        "fit_eligible": false
+      },
+      {
+        "track_model_id": 439,
+        "vehicle_class_id": 77,
+        "car": "Subaru Impreza 2001",
+        "event_id": 584,
+        "overall_ms": 180226,
+        "observed_split_times_ms": [
+          49577,
+          42474,
+          38012,
+          50178
+        ],
+        "observed_split_sum_minus_overall_ms": 15,
+        "quality": "clean_decent_pace",
+        "penalty_ms": null,
+        "penalty_note": "no penalty reported; driver described the run as clean",
+        "pace_note": "driver stated it could definitely be done faster",
+        "setup": "no setup changes",
+        "using_assists": false,
+        "using_wheel": false,
+        "upgrade_level_telemetry": 5,
+        "driver_self_assessment": "approximately average",
+        "fit_eligible": true,
+        "fit_weight": 1.0,
+        "capture_provenance": [
+          "20260919-150738-1789823258507891500.json",
+          "20260919-150749-1789823269417075600.json"
+        ]
+      },
+      {
+        "track_model_id": 497,
+        "vehicle_class_id": 77,
+        "car": "Subaru Impreza 2001",
+        "event_id": 585,
+        "overall_ms": 173376,
+        "observed_split_times_ms": [
+          43705,
+          40928,
+          48958,
+          39800
+        ],
+        "observed_split_sum_minus_overall_ms": 15,
+        "quality": "clean_with_reported_pace_mistake",
+        "penalty_ms": null,
+        "penalty_note": "no penalty reported; driver described the run as clean",
+        "subjective_loss_ms": 3000,
+        "pace_note": "driver reported about3s lost to a mistake and said overall pace could be higher",
+        "setup": "no setup changes",
+        "using_assists": false,
+        "using_wheel": false,
+        "upgrade_level_telemetry": 5,
+        "driver_self_assessment": "approximately average",
+        "fit_eligible": true,
+        "fit_weight": 0.5,
+        "capture_provenance": [
+          "20260919-151846-1789823926049486700.json",
+          "20260919-152002-1789824002338883000.json"
+        ]
+      },
+      {
+        "track_model_id": 463,
+        "vehicle_class_id": 77,
+        "car": "Subaru Impreza 2001",
+        "event_id": 586,
+        "overall_ms": 205242,
+        "observed_split_times_ms": [
+          40151,
+          55376,
+          43825,
+          65893
+        ],
+        "observed_split_sum_minus_overall_ms": 3,
+        "quality": "penalized_with_additional_incident",
+        "penalty_ms": 15000,
+        "penalty_inclusion": "included_in_overall_user_confirmed",
+        "penalty_free_component_ms": 190242,
+        "subjective_additional_loss_ms": 5000,
+        "pace_note": "otherwise fairly clean",
+        "setup": "no setup changes",
+        "using_assists": false,
+        "using_wheel": false,
+        "fit_eligible": true,
+        "fit_value_ms": 190242,
+        "fit_weight": 0.75,
+        "capture_provenance": [
+          "20260921-234607-1790027167494196200.json",
+          "20260921-234719-1790027239835917800.json"
+        ]
+      },
+      {
+        "track_model_id": 527,
+        "vehicle_class_id": 77,
+        "car": "Subaru Impreza 2001",
+        "event_id": 587,
+        "overall_ms": 159893,
+        "observed_split_times_ms": [
+          38227,
+          41951,
+          39355,
+          40375
+        ],
+        "observed_split_sum_minus_overall_ms": 15,
+        "quality": "nonclean_slow_pace",
+        "penalty_ms": 0,
+        "subjective_loss_ms": 15000,
+        "pace_note": "driver described a sort of slow run and said pace could be higher",
+        "setup": "no setup changes",
+        "using_assists": false,
+        "using_wheel": false,
+        "fit_eligible": true,
+        "fit_value_ms": 159893,
+        "fit_weight": 0.5,
+        "capture_provenance": [
+          "20260921-235222-1790027542047693500.json",
+          "20260921-235328-1790027608292684400.json"
+        ]
+      },
+      {
+        "track_model_id": 513,
+        "vehicle_class_id": 77,
+        "car": "Subaru Impreza 2001",
+        "event_id": 588,
+        "stage_id": 1,
+        "overall_ms": 226790,
+        "observed_split_times_ms": [
+          53350,
+          55775,
+          60136,
+          57537
+        ],
+        "observed_split_sum_minus_overall_ms": 8,
+        "quality": "nonclean_holdout",
+        "penalty_ms": 0,
+        "subjective_loss_ms": 15000,
+        "pace_note": "otherwise fairly clean with okay pace",
+        "setup": "no setup changes",
+        "using_assists": false,
+        "using_wheel": false,
+        "fit_eligible": false,
+        "holdout_evaluation": "pre-calibration standard prediction was21.18% slower than observed; failed10% maximum-error gate",
+        "capture_provenance": [
+          "20260921-235857-1790027937191493300.json",
+          "20260921-235945-1790027985838229400.json"
+        ]
+      },
+      {
+        "track_model_id": 511,
+        "vehicle_class_id": 77,
+        "car": "Subaru Impreza 2001",
+        "event_id": 588,
+        "stage_id": 2,
+        "overall_ms": 460714,
+        "user_reported_time_text": "07:40.17",
+        "observed_split_times_ms": [
+          54472,
+          54576,
+          54328,
+          56670,
+          62411,
+          56697,
+          53578,
+          67986
+        ],
+        "observed_split_sum_minus_overall_ms": 4,
+        "quality": "spin_holdout",
+        "penalty_ms": 0,
+        "subjective_loss_range_ms": [
+          5000,
+          6000
+        ],
+        "pace_note": "otherwise clean; okay but not maximum pace",
+        "setup": "no setup changes",
+        "using_assists": false,
+        "using_wheel": false,
+        "fit_eligible": false,
+        "holdout_evaluation": "pre-calibration standard prediction was19.92% slower than observed; failed10% maximum-error gate",
+        "capture_note": "durable result store and two independent raw captures agree on460714 ms; used instead of abbreviated user time text",
+        "capture_provenance": [
+          "20260922-001112-1790028672953772600.json",
+          "20260922-001225-1790028745560283000.json"
+        ]
+      }
+    ]
+  },
+  "stages": {
+    "435": {
+      "name": "Pra d\u2019Alart",
+      "track_model_id": 435,
+      "catalogue_length_m": 9840.0,
+      "asset_route": "france/col_de_turini_rally_01/route_0",
+      "region": 4,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 10071.17,
+      "gate_count": 805,
+      "straight_fraction": 0.176542,
+      "turn_deg_per_km": 755.487942,
+      "elevation_gain_m": 482.279,
+      "elevation_loss_m": 12.599,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.12999,
+        0.251669,
+        0.375088,
+        0.498698,
+        0.619751,
+        0.739019,
+        0.863689
+      ]
+    },
+    "437": {
+      "name": "Sweet Lamb",
+      "track_model_id": 437,
+      "catalogue_length_m": 9900.0,
+      "asset_route": "uk/hafren_rally_01/route_0",
+      "region": 3,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 10196.66,
+      "gate_count": 843,
+      "straight_fraction": 0.198268,
+      "turn_deg_per_km": 516.884688,
+      "elevation_gain_m": 279.627,
+      "elevation_loss_m": 304.957,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.131533,
+        0.253102,
+        0.375427,
+        0.496614,
+        0.619371,
+        0.741973,
+        0.862988
+      ]
+    },
+    "438": {
+      "name": "Geufron Forest",
+      "track_model_id": 438,
+      "catalogue_length_m": 10000.0,
+      "asset_route": "uk/hafren_rally_01/route_1",
+      "region": 3,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 10313.71,
+      "gate_count": 852,
+      "straight_fraction": 0.195849,
+      "turn_deg_per_km": 512.62961,
+      "elevation_gain_m": 318.905,
+      "elevation_loss_m": 282.455,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.13247,
+        0.253857,
+        0.375361,
+        0.498081,
+        0.620509,
+        0.742802,
+        0.862895
+      ]
+    },
+    "439": {
+      "name": "Pant Mawr",
+      "track_model_id": 439,
+      "catalogue_length_m": 4700.0,
+      "asset_route": "uk/hafren_rally_01/route_2",
+      "region": 3,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 5035.28,
+      "gate_count": 411,
+      "straight_fraction": 0.145289,
+      "turn_deg_per_km": 497.539021,
+      "elevation_gain_m": 167.945,
+      "elevation_loss_m": 124.905,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.25703,
+        0.494674,
+        0.731908
+      ]
+    },
+    "440": {
+      "name": "Pant Mawr Reverse",
+      "track_model_id": 440,
+      "catalogue_length_m": 4800.0,
+      "asset_route": "uk/hafren_rally_01/route_3",
+      "region": 3,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 5059.74,
+      "gate_count": 411,
+      "straight_fraction": 0.149358,
+      "turn_deg_per_km": 487.881949,
+      "elevation_gain_m": 139.118,
+      "elevation_loss_m": 167.458,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.254659,
+        0.493907,
+        0.731785
+      ]
+    },
+    "441": {
+      "name": "Bidno Moorland",
+      "track_model_id": 441,
+      "catalogue_length_m": 4900.0,
+      "asset_route": "uk/hafren_rally_01/route_4",
+      "region": 3,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 5246.63,
+      "gate_count": 442,
+      "straight_fraction": 0.246791,
+      "turn_deg_per_km": 537.881759,
+      "elevation_gain_m": 112.131,
+      "elevation_loss_m": 180.111,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.257975,
+        0.493389,
+        0.733722
+      ]
+    },
+    "442": {
+      "name": "Bidno Moorland Reverse",
+      "track_model_id": 442,
+      "catalogue_length_m": 5100.0,
+      "asset_route": "uk/hafren_rally_01/route_5",
+      "region": 3,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 5418.31,
+      "gate_count": 453,
+      "straight_fraction": 0.238184,
+      "turn_deg_per_km": 529.496997,
+      "elevation_gain_m": 183.269,
+      "elevation_loss_m": 115.759,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.25806,
+        0.496315,
+        0.734783
+      ]
+    },
+    "443": {
+      "name": "River Severn Valley",
+      "track_model_id": 443,
+      "catalogue_length_m": 11400.0,
+      "asset_route": "uk/hafren_rally_02/route_0",
+      "region": 3,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 11446.92,
+      "gate_count": 906,
+      "straight_fraction": 0.374076,
+      "turn_deg_per_km": 370.04846,
+      "elevation_gain_m": 267.735,
+      "elevation_loss_m": 314.965,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.123773,
+        0.249674,
+        0.375481,
+        0.501019,
+        0.626249,
+        0.751931,
+        0.877317
+      ]
+    },
+    "444": {
+      "name": "Bronfelen",
+      "track_model_id": 444,
+      "catalogue_length_m": 11400.0,
+      "asset_route": "uk/hafren_rally_02/route_1",
+      "region": 3,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 11435.55,
+      "gate_count": 923,
+      "straight_fraction": 0.345075,
+      "turn_deg_per_km": 368.96879,
+      "elevation_gain_m": 314.607,
+      "elevation_loss_m": 267.347,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.120194,
+        0.246442,
+        0.372091,
+        0.497899,
+        0.623932,
+        0.750053,
+        0.876708
+      ]
+    },
+    "445": {
+      "name": "Fferm Wynt",
+      "track_model_id": 445,
+      "catalogue_length_m": 5700.0,
+      "asset_route": "uk/hafren_rally_02/route_2",
+      "region": 3,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 6027.74,
+      "gate_count": 488,
+      "straight_fraction": 0.367887,
+      "turn_deg_per_km": 356.020568,
+      "elevation_gain_m": 155.122,
+      "elevation_loss_m": 137.132,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.263684,
+        0.50078,
+        0.736865
+      ]
+    },
+    "446": {
+      "name": "Fferm Wynt Reverse",
+      "track_model_id": 446,
+      "catalogue_length_m": 5700.0,
+      "asset_route": "uk/hafren_rally_02/route_3",
+      "region": 3,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 6027.74,
+      "gate_count": 488,
+      "straight_fraction": 0.346967,
+      "turn_deg_per_km": 354.372064,
+      "elevation_gain_m": 136.243,
+      "elevation_loss_m": 154.233,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.263135,
+        0.49922,
+        0.736317
+      ]
+    },
+    "447": {
+      "name": "Dyffryn Afon",
+      "track_model_id": 447,
+      "catalogue_length_m": 5700.0,
+      "asset_route": "uk/hafren_rally_02/route_4",
+      "region": 3,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 6029.96,
+      "gate_count": 469,
+      "straight_fraction": 0.322024,
+      "turn_deg_per_km": 397.246884,
+      "elevation_gain_m": 124.895,
+      "elevation_loss_m": 189.995,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.262096,
+        0.499032,
+        0.736725
+      ]
+    },
+    "448": {
+      "name": "Dyffryn Afon Reverse",
+      "track_model_id": 448,
+      "catalogue_length_m": 5700.0,
+      "asset_route": "uk/hafren_rally_02/route_5",
+      "region": 3,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 6029.96,
+      "gate_count": 469,
+      "straight_fraction": 0.34553,
+      "turn_deg_per_km": 398.01431,
+      "elevation_gain_m": 188.662,
+      "elevation_loss_m": 123.562,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.263275,
+        0.500968,
+        0.737904
+      ]
+    },
+    "449": {
+      "name": "Col de Turini D\u00e9part",
+      "track_model_id": 449,
+      "catalogue_length_m": 9840.0,
+      "asset_route": "france/col_de_turini_rally_01/route_1",
+      "region": 4,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 10012.95,
+      "gate_count": 801,
+      "straight_fraction": 0.175431,
+      "turn_deg_per_km": 763.745499,
+      "elevation_gain_m": 11.27,
+      "elevation_loss_m": 482.88,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.131289,
+        0.256683,
+        0.376645,
+        0.498402,
+        0.622731,
+        0.746868,
+        0.869253
+      ]
+    },
+    "450": {
+      "name": "Gordolon - Courte mont\u00e9e",
+      "track_model_id": 450,
+      "catalogue_length_m": 5180.0,
+      "asset_route": "france/col_de_turini_rally_01/route_2",
+      "region": 4,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 5400.43,
+      "gate_count": 428,
+      "straight_fraction": 0.191083,
+      "turn_deg_per_km": 733.075146,
+      "elevation_gain_m": 260.936,
+      "elevation_loss_m": 6.816,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.254676,
+        0.491503,
+        0.734077
+      ]
+    },
+    "451": {
+      "name": "Col de Turini - Descente",
+      "track_model_id": 451,
+      "catalogue_length_m": 5180.0,
+      "asset_route": "france/col_de_turini_rally_01/route_3",
+      "region": 4,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 5345.56,
+      "gate_count": 424,
+      "straight_fraction": 0.19563,
+      "turn_deg_per_km": 716.506852,
+      "elevation_gain_m": 6.685,
+      "elevation_loss_m": 257.225,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.25839,
+        0.503453,
+        0.74271
+      ]
+    },
+    "452": {
+      "name": "Col de Turini - Sprint en mont\u00e9e",
+      "track_model_id": 452,
+      "catalogue_length_m": 4010.0,
+      "asset_route": "france/col_de_turini_rally_01/route_4",
+      "region": 4,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 4969.64,
+      "gate_count": 403,
+      "straight_fraction": 0.153349,
+      "turn_deg_per_km": 785.178846,
+      "elevation_gain_m": 234.015,
+      "elevation_loss_m": 7.255,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.257745,
+        0.492223,
+        0.732816
+      ]
+    },
+    "453": {
+      "name": "Col de Turini - Sprint en descente",
+      "track_model_id": 453,
+      "catalogue_length_m": 4730.0,
+      "asset_route": "france/col_de_turini_rally_01/route_5",
+      "region": 4,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 4973.93,
+      "gate_count": 405,
+      "straight_fraction": 0.149058,
+      "turn_deg_per_km": 804.303765,
+      "elevation_gain_m": 4.957,
+      "elevation_loss_m": 235.077,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.255243,
+        0.49563,
+        0.729904
+      ]
+    },
+    "454": {
+      "name": "Vall\u00e9e descendante",
+      "track_model_id": 454,
+      "catalogue_length_m": 10870.0,
+      "asset_route": "france/col_de_turini_rally_02/route_0",
+      "region": 4,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 11088.96,
+      "gate_count": 1013,
+      "straight_fraction": 0.198791,
+      "turn_deg_per_km": 660.386348,
+      "elevation_gain_m": 8.967,
+      "elevation_loss_m": 489.207,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.12611,
+        0.251438,
+        0.376828,
+        0.503091,
+        0.629511,
+        0.755207,
+        0.875375
+      ]
+    },
+    "455": {
+      "name": "Route de Turini",
+      "track_model_id": 455,
+      "catalogue_length_m": 10810.0,
+      "asset_route": "france/col_de_turini_rally_02/route_1",
+      "region": 4,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 11088.96,
+      "gate_count": 1013,
+      "straight_fraction": 0.158202,
+      "turn_deg_per_km": 666.454198,
+      "elevation_gain_m": 488.827,
+      "elevation_loss_m": 8.587,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.124467,
+        0.245876,
+        0.371752,
+        0.498168,
+        0.623173,
+        0.748563,
+        0.87389
+      ]
+    },
+    "456": {
+      "name": "Col de Turini - D\u00e9part en descente",
+      "track_model_id": 456,
+      "catalogue_length_m": 6800.0,
+      "asset_route": "france/col_de_turini_rally_02/route_2",
+      "region": 4,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 7061.46,
+      "gate_count": 631,
+      "straight_fraction": 0.190613,
+      "turn_deg_per_km": 650.574163,
+      "elevation_gain_m": 5.155,
+      "elevation_loss_m": 327.585,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.250883,
+        0.493572,
+        0.736859
+      ]
+    },
+    "457": {
+      "name": "Route de Turini Mont\u00e9e",
+      "track_model_id": 457,
+      "catalogue_length_m": 6800.0,
+      "asset_route": "france/col_de_turini_rally_02/route_3",
+      "region": 4,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 7061.46,
+      "gate_count": 631,
+      "straight_fraction": 0.15374,
+      "turn_deg_per_km": 650.632504,
+      "elevation_gain_m": 327.345,
+      "elevation_loss_m": 4.915,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.263141,
+        0.506428,
+        0.749117
+      ]
+    },
+    "458": {
+      "name": "Route de Turini Descente",
+      "track_model_id": 458,
+      "catalogue_length_m": 4200.0,
+      "asset_route": "france/col_de_turini_rally_02/route_4",
+      "region": 4,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 4318.26,
+      "gate_count": 419,
+      "straight_fraction": 0.188779,
+      "turn_deg_per_km": 668.692382,
+      "elevation_gain_m": 3.694,
+      "elevation_loss_m": 176.344,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.265679,
+        0.501146,
+        0.731366
+      ]
+    },
+    "459": {
+      "name": "Approche du Col de Turini - Mont\u00e9e",
+      "track_model_id": 459,
+      "catalogue_length_m": 3950.0,
+      "asset_route": "france/col_de_turini_rally_02/route_5",
+      "region": 4,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 4318.26,
+      "gate_count": 419,
+      "straight_fraction": 0.194758,
+      "turn_deg_per_km": 676.182136,
+      "elevation_gain_m": 176.403,
+      "elevation_loss_m": 3.753,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.277434,
+        0.508341,
+        0.737797
+      ]
+    },
+    "460": {
+      "name": "Kathodo Leontiou",
+      "track_model_id": 460,
+      "catalogue_length_m": 9600.0,
+      "asset_route": "greece/ghymno_rally_01/route_1",
+      "region": 2,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 9897.95,
+      "gate_count": 857,
+      "straight_fraction": 0.151118,
+      "turn_deg_per_km": 603.444464,
+      "elevation_gain_m": 236.923,
+      "elevation_loss_m": 650.103,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.131805,
+        0.25412,
+        0.373466,
+        0.496231,
+        0.618624,
+        0.740884,
+        0.862543
+      ]
+    },
+    "461": {
+      "name": "Pomona \u00c9krixi",
+      "track_model_id": 461,
+      "catalogue_length_m": 5090.0,
+      "asset_route": "greece/ghymno_rally_01/route_2",
+      "region": 2,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 5329.08,
+      "gate_count": 454,
+      "straight_fraction": 0.140609,
+      "turn_deg_per_km": 626.513165,
+      "elevation_gain_m": 326.377,
+      "elevation_loss_m": 122.907,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.254839,
+        0.49487,
+        0.732408
+      ]
+    },
+    "462": {
+      "name": "Ampelonas Ormi",
+      "track_model_id": 462,
+      "catalogue_length_m": 4800.0,
+      "asset_route": "greece/ghymno_rally_01/route_3",
+      "region": 2,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 5091.27,
+      "gate_count": 447,
+      "straight_fraction": 0.134499,
+      "turn_deg_per_km": 624.351702,
+      "elevation_gain_m": 129.743,
+      "elevation_loss_m": 308.623,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.254447,
+        0.489381,
+        0.729629
+      ]
+    },
+    "463": {
+      "name": "Koryfi Dafni",
+      "track_model_id": 463,
+      "catalogue_length_m": 4500.0,
+      "asset_route": "greece/ghymno_rally_01/route_4",
+      "region": 2,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 4914.17,
+      "gate_count": 416,
+      "straight_fraction": 0.171136,
+      "turn_deg_per_km": 583.4583,
+      "elevation_gain_m": 346.606,
+      "elevation_loss_m": 111.406,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.269451,
+        0.501993,
+        0.734633
+      ]
+    },
+    "464": {
+      "name": "Fourk\u00e9ta Kourva",
+      "track_model_id": 464,
+      "catalogue_length_m": 4500.0,
+      "asset_route": "greece/ghymno_rally_01/route_5",
+      "region": 2,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 4866.67,
+      "gate_count": 416,
+      "straight_fraction": 0.167418,
+      "turn_deg_per_km": 581.770392,
+      "elevation_gain_m": 107.866,
+      "elevation_loss_m": 351.536,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.248346,
+        0.479153,
+        0.712752
+      ]
+    },
+    "465": {
+      "name": "Perasma Platani",
+      "track_model_id": 465,
+      "catalogue_length_m": 10690.0,
+      "asset_route": "greece/ghymno_rally_02/route_0",
+      "region": 2,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 10925.54,
+      "gate_count": 882,
+      "straight_fraction": 0.240851,
+      "turn_deg_per_km": 444.474673,
+      "elevation_gain_m": 163.487,
+      "elevation_loss_m": 600.047,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.12827,
+        0.252522,
+        0.374812,
+        0.498051,
+        0.61933,
+        0.741156,
+        0.86353
+      ]
+    },
+    "466": {
+      "name": "Tsiristra Th\u00e9a",
+      "track_model_id": 466,
+      "catalogue_length_m": 10360.0,
+      "asset_route": "greece/ghymno_rally_02/route_1",
+      "region": 2,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 10591.88,
+      "gate_count": 857,
+      "straight_fraction": 0.225482,
+      "turn_deg_per_km": 440.88412,
+      "elevation_gain_m": 587.511,
+      "elevation_loss_m": 148.821,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.129621,
+        0.252829,
+        0.374529,
+        0.496896,
+        0.61844,
+        0.739515,
+        0.862654
+      ]
+    },
+    "467": {
+      "name": "Ourea Spevsi",
+      "track_model_id": 467,
+      "catalogue_length_m": 5740.0,
+      "asset_route": "greece/ghymno_rally_02/route_2",
+      "region": 2,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 5981.15,
+      "gate_count": 490,
+      "straight_fraction": 0.290733,
+      "turn_deg_per_km": 434.836466,
+      "elevation_gain_m": 157.887,
+      "elevation_loss_m": 103.627,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.253687,
+        0.494654,
+        0.734474
+      ]
+    },
+    "468": {
+      "name": "Ypsona tou Dasos",
+      "track_model_id": 468,
+      "catalogue_length_m": 5380.0,
+      "asset_route": "greece/ghymno_rally_02/route_3",
+      "region": 2,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 5618.17,
+      "gate_count": 462,
+      "straight_fraction": 0.233061,
+      "turn_deg_per_km": 439.247555,
+      "elevation_gain_m": 103.111,
+      "elevation_loss_m": 136.661,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.253597,
+        0.493606,
+        0.733054
+      ]
+    },
+    "469": {
+      "name": "Abies Koil\u00e1da",
+      "track_model_id": 469,
+      "catalogue_length_m": 7090.0,
+      "asset_route": "greece/ghymno_rally_02/route_4",
+      "region": 2,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 7325.35,
+      "gate_count": 587,
+      "straight_fraction": 0.211426,
+      "turn_deg_per_km": 435.327794,
+      "elevation_gain_m": 33.453,
+      "elevation_loss_m": 560.343,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.252178,
+        0.494554,
+        0.736866
+      ]
+    },
+    "470": {
+      "name": "Pedines Epidaxi",
+      "track_model_id": 470,
+      "catalogue_length_m": 6590.0,
+      "asset_route": "greece/ghymno_rally_02/route_5",
+      "region": 2,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 6830.34,
+      "gate_count": 551,
+      "straight_fraction": 0.217456,
+      "turn_deg_per_km": 437.05856,
+      "elevation_gain_m": 527.347,
+      "elevation_loss_m": 33.687,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.254825,
+        0.493775,
+        0.737183
+      ]
+    },
+    "471": {
+      "name": "Anodou Farmakas",
+      "track_model_id": 471,
+      "catalogue_length_m": 9600.0,
+      "asset_route": "greece/ghymno_rally_01/route_0",
+      "region": 2,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 9907.31,
+      "gate_count": 839,
+      "straight_fraction": 0.156065,
+      "turn_deg_per_km": 603.442212,
+      "elevation_gain_m": 648.859,
+      "elevation_loss_m": 233.369,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.130779,
+        0.252733,
+        0.374158,
+        0.496929,
+        0.619028,
+        0.740123,
+        0.862386
+      ]
+    },
+    "472": {
+      "name": "Oberstein",
+      "track_model_id": 472,
+      "catalogue_length_m": 11670.0,
+      "asset_route": "germany/panzerplatte_rally_01/route_0",
+      "region": 5,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 11979.44,
+      "gate_count": 775,
+      "straight_fraction": 0.426919,
+      "turn_deg_per_km": 383.518405,
+      "elevation_gain_m": 375.964,
+      "elevation_loss_m": 280.104,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.133531,
+        0.254443,
+        0.37631,
+        0.499085,
+        0.620147,
+        0.743363,
+        0.864602
+      ]
+    },
+    "480": {
+      "name": "Hammerstein",
+      "track_model_id": 480,
+      "catalogue_length_m": 10810.0,
+      "asset_route": "germany/panzerplatte_rally_02/route_0",
+      "region": 5,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 11103.67,
+      "gate_count": 1348,
+      "straight_fraction": 0.442112,
+      "turn_deg_per_km": 475.392336,
+      "elevation_gain_m": 285.891,
+      "elevation_loss_m": 272.711,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.121825,
+        0.244261,
+        0.366152,
+        0.48739,
+        0.608014,
+        0.729924,
+        0.851497
+      ]
+    },
+    "489": {
+      "name": "Frauenberg",
+      "track_model_id": 489,
+      "catalogue_length_m": 11670.0,
+      "asset_route": "germany/panzerplatte_rally_01/route_1",
+      "region": 5,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 11979.51,
+      "gate_count": 776,
+      "straight_fraction": 0.439414,
+      "turn_deg_per_km": 379.356058,
+      "elevation_gain_m": 280.727,
+      "elevation_loss_m": 376.587,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.135403,
+        0.256639,
+        0.379852,
+        0.500913,
+        0.623687,
+        0.745554,
+        0.866463
+      ]
+    },
+    "490": {
+      "name": "Waldaufstieg",
+      "track_model_id": 490,
+      "catalogue_length_m": 5390.0,
+      "asset_route": "germany/panzerplatte_rally_01/route_2",
+      "region": 5,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 5678.84,
+      "gate_count": 414,
+      "straight_fraction": 0.323837,
+      "turn_deg_per_km": 482.445327,
+      "elevation_gain_m": 204.548,
+      "elevation_loss_m": 168.538,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.262665,
+        0.497691,
+        0.735367
+      ]
+    },
+    "491": {
+      "name": "Waldabstieg",
+      "track_model_id": 491,
+      "catalogue_length_m": 6010.0,
+      "asset_route": "germany/panzerplatte_rally_01/route_3",
+      "region": 5,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 6252.63,
+      "gate_count": 511,
+      "straight_fraction": 0.354546,
+      "turn_deg_per_km": 456.190397,
+      "elevation_gain_m": 176.314,
+      "elevation_loss_m": 212.244,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.259089,
+        0.496637,
+        0.738369
+      ]
+    },
+    "492": {
+      "name": "Kreuzungsring",
+      "track_model_id": 492,
+      "catalogue_length_m": 6310.0,
+      "asset_route": "germany/panzerplatte_rally_01/route_4",
+      "region": 5,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 6546.77,
+      "gate_count": 496,
+      "straight_fraction": 0.554884,
+      "turn_deg_per_km": 290.952568,
+      "elevation_gain_m": 178.416,
+      "elevation_loss_m": 115.366,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.255158,
+        0.495365,
+        0.737752
+      ]
+    },
+    "493": {
+      "name": "Kreuzungsring Reverse",
+      "track_model_id": 493,
+      "catalogue_length_m": 5680.0,
+      "asset_route": "germany/panzerplatte_rally_01/route_5",
+      "region": 5,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 5990.74,
+      "gate_count": 345,
+      "straight_fraction": 0.538322,
+      "turn_deg_per_km": 294.529517,
+      "elevation_gain_m": 110.407,
+      "elevation_loss_m": 168.507,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.263752,
+        0.499846,
+        0.738558
+      ]
+    },
+    "494": {
+      "name": "Ruschberg",
+      "track_model_id": 494,
+      "catalogue_length_m": 10700.0,
+      "asset_route": "germany/panzerplatte_rally_02/route_1",
+      "region": 5,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 10723.96,
+      "gate_count": 1323,
+      "straight_fraction": 0.447446,
+      "turn_deg_per_km": 486.608922,
+      "elevation_gain_m": 269.946,
+      "elevation_loss_m": 271.586,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.12677,
+        0.252556,
+        0.37716,
+        0.500739,
+        0.625301,
+        0.749235,
+        0.875056
+      ]
+    },
+    "495": {
+      "name": "Verbundsring",
+      "track_model_id": 495,
+      "catalogue_length_m": 5850.0,
+      "asset_route": "germany/panzerplatte_rally_02/route_2",
+      "region": 5,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 5898.25,
+      "gate_count": 482,
+      "straight_fraction": 0.370671,
+      "turn_deg_per_km": 495.362768,
+      "elevation_gain_m": 172.416,
+      "elevation_loss_m": 158.706,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.249572,
+        0.499082,
+        0.748015
+      ]
+    },
+    "496": {
+      "name": "Verbundsring Reverse",
+      "track_model_id": 496,
+      "catalogue_length_m": 5560.0,
+      "asset_route": "germany/panzerplatte_rally_02/route_3",
+      "region": 5,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 5924.46,
+      "gate_count": 467,
+      "straight_fraction": 0.381757,
+      "turn_deg_per_km": 488.342731,
+      "elevation_gain_m": 160.791,
+      "elevation_loss_m": 173.771,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.242562,
+        0.476614,
+        0.709668
+      ]
+    },
+    "497": {
+      "name": "Flugzeugring",
+      "track_model_id": 497,
+      "catalogue_length_m": 4940.0,
+      "asset_route": "germany/panzerplatte_rally_02/route_4",
+      "region": 5,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 5287.96,
+      "gate_count": 416,
+      "straight_fraction": 0.537227,
+      "turn_deg_per_km": 449.718512,
+      "elevation_gain_m": 113.589,
+      "elevation_loss_m": 115.249,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.239191,
+        0.473022,
+        0.709143
+      ]
+    },
+    "498": {
+      "name": "Flugzeugring Reverse",
+      "track_model_id": 498,
+      "catalogue_length_m": 5130.0,
+      "asset_route": "germany/panzerplatte_rally_02/route_5",
+      "region": 5,
+      "surface": "tarmac",
+      "discipline": "rally",
+      "asset_distance_m": 5287.86,
+      "gate_count": 413,
+      "straight_fraction": 0.547092,
+      "turn_deg_per_km": 441.899488,
+      "elevation_gain_m": 115.563,
+      "elevation_loss_m": 113.553,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.264926,
+        0.509732,
+        0.752855
+      ]
+    },
+    "505": {
+      "name": "Kontinj\u00e4rvi",
+      "track_model_id": 505,
+      "catalogue_length_m": 15050.0,
+      "asset_route": "finland/ouninpohja_rally_01/route_0",
+      "region": 13,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 15041.48,
+      "gate_count": 1014,
+      "straight_fraction": 0.398141,
+      "turn_deg_per_km": 218.995967,
+      "elevation_gain_m": 296.477,
+      "elevation_loss_m": 308.177,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.125321,
+        0.250539,
+        0.374528,
+        0.500419,
+        0.625743,
+        0.750481,
+        0.875649
+      ]
+    },
+    "506": {
+      "name": "H\u00e4melahti",
+      "track_model_id": 506,
+      "catalogue_length_m": 14960.0,
+      "asset_route": "finland/ouninpohja_rally_01/route_1",
+      "region": 13,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 15242.47,
+      "gate_count": 1025,
+      "straight_fraction": 0.399778,
+      "turn_deg_per_km": 216.136575,
+      "elevation_gain_m": 310.792,
+      "elevation_loss_m": 296.832,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.141734,
+        0.264399,
+        0.386573,
+        0.509393,
+        0.63127,
+        0.753944,
+        0.877381
+      ]
+    },
+    "507": {
+      "name": "Kailaj\u00e4rvi",
+      "track_model_id": 507,
+      "catalogue_length_m": 7510.0,
+      "asset_route": "finland/ouninpohja_rally_01/route_2",
+      "region": 13,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 7509.38,
+      "gate_count": 530,
+      "straight_fraction": 0.379937,
+      "turn_deg_per_km": 235.256983,
+      "elevation_gain_m": 150.584,
+      "elevation_loss_m": 138.454,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.247961,
+        0.501816,
+        0.754855
+      ]
+    },
+    "508": {
+      "name": "Paskuri",
+      "track_model_id": 508,
+      "catalogue_length_m": 7550.0,
+      "asset_route": "finland/ouninpohja_rally_01/route_3",
+      "region": 13,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 7553.46,
+      "gate_count": 518,
+      "straight_fraction": 0.400508,
+      "turn_deg_per_km": 230.536662,
+      "elevation_gain_m": 143.134,
+      "elevation_loss_m": 148.994,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.247504,
+        0.500467,
+        0.751154
+      ]
+    },
+    "509": {
+      "name": "Naaraj\u00e4rvi",
+      "track_model_id": 509,
+      "catalogue_length_m": 7430.0,
+      "asset_route": "finland/ouninpohja_rally_01/route_4",
+      "region": 13,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 7457.68,
+      "gate_count": 504,
+      "straight_fraction": 0.395939,
+      "turn_deg_per_km": 204.331384,
+      "elevation_gain_m": 145.891,
+      "elevation_loss_m": 170.991,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.260255,
+        0.51882,
+        0.780916
+      ]
+    },
+    "510": {
+      "name": "Jyrkysj\u00e4rvi",
+      "track_model_id": 510,
+      "catalogue_length_m": 7340.0,
+      "asset_route": "finland/ouninpohja_rally_01/route_5",
+      "region": 13,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 7625.13,
+      "gate_count": 511,
+      "straight_fraction": 0.386526,
+      "turn_deg_per_km": 202.661617,
+      "elevation_gain_m": 166.93,
+      "elevation_loss_m": 147.84,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.248457,
+        0.501265,
+        0.752851
+      ]
+    },
+    "511": {
+      "name": "Kakaristo",
+      "track_model_id": 511,
+      "catalogue_length_m": 16200.0,
+      "asset_route": "finland/ouninpohja_rally_02/route_0",
+      "region": 13,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 16504.77,
+      "gate_count": 1152,
+      "straight_fraction": 0.395769,
+      "turn_deg_per_km": 219.206471,
+      "elevation_gain_m": 335.446,
+      "elevation_loss_m": 319.196,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.134845,
+        0.257496,
+        0.380194,
+        0.502827,
+        0.625866,
+        0.748202,
+        0.871148
+      ]
+    },
+    "512": {
+      "name": "Pitk\u00e4j\u00e4rvi",
+      "track_model_id": 512,
+      "catalogue_length_m": 16200.0,
+      "asset_route": "finland/ouninpohja_rally_02/route_1",
+      "region": 13,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 16535.08,
+      "gate_count": 1152,
+      "straight_fraction": 0.395696,
+      "turn_deg_per_km": 219.660119,
+      "elevation_gain_m": 319.33,
+      "elevation_loss_m": 335.76,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.12975,
+        0.252181,
+        0.374777,
+        0.496743,
+        0.619698,
+        0.741687,
+        0.864538
+      ]
+    },
+    "513": {
+      "name": "Iso Oksj\u00e4rvi",
+      "track_model_id": 513,
+      "catalogue_length_m": 8040.0,
+      "asset_route": "finland/ouninpohja_rally_02/route_2",
+      "region": 13,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 8327.84,
+      "gate_count": 584,
+      "straight_fraction": 0.40507,
+      "turn_deg_per_km": 187.281464,
+      "elevation_gain_m": 161.358,
+      "elevation_loss_m": 164.898,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.265201,
+        0.506949,
+        0.749628
+      ]
+    },
+    "514": {
+      "name": "Oksala",
+      "track_model_id": 514,
+      "catalogue_length_m": 8050.0,
+      "asset_route": "finland/ouninpohja_rally_02/route_3",
+      "region": 13,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 8327.84,
+      "gate_count": 581,
+      "straight_fraction": 0.399047,
+      "turn_deg_per_km": 188.127763,
+      "elevation_gain_m": 165.303,
+      "elevation_loss_m": 162.483,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.249398,
+        0.491358,
+        0.732627
+      ]
+    },
+    "515": {
+      "name": "Kotaj\u00e4rvi",
+      "track_model_id": 515,
+      "catalogue_length_m": 8100.0,
+      "asset_route": "finland/ouninpohja_rally_02/route_4",
+      "region": 13,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 8349.23,
+      "gate_count": 610,
+      "straight_fraction": 0.358151,
+      "turn_deg_per_km": 251.305904,
+      "elevation_gain_m": 175.152,
+      "elevation_loss_m": 159.462,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.252906,
+        0.498581,
+        0.74091
+      ]
+    },
+    "516": {
+      "name": "J\u00e4rvenkyl\u00e4",
+      "track_model_id": 516,
+      "catalogue_length_m": 8100.0,
+      "asset_route": "finland/ouninpohja_rally_02/route_5",
+      "region": 13,
+      "surface": "gravel",
+      "discipline": "rally",
+      "asset_distance_m": 8350.04,
+      "gate_count": 616,
+      "straight_fraction": 0.363548,
+      "turn_deg_per_km": 251.45985,
+      "elevation_gain_m": 159.889,
+      "elevation_loss_m": 175.619,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.257875,
+        0.50156,
+        0.747693
+      ]
+    },
+    "517": {
+      "name": "Ransbys\u00e4ter",
+      "track_model_id": 517,
+      "catalogue_length_m": 11900.0,
+      "asset_route": "sweden/vargasen_rally_01/route_0",
+      "region": 14,
+      "surface": "snow",
+      "discipline": "rally",
+      "asset_distance_m": 11920.28,
+      "gate_count": 928,
+      "straight_fraction": 0.259261,
+      "turn_deg_per_km": 359.904931,
+      "elevation_gain_m": 190.197,
+      "elevation_loss_m": 277.947,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.12362,
+        0.249329,
+        0.374167,
+        0.499649,
+        0.625163,
+        0.749823,
+        0.875064
+      ]
+    },
+    "518": {
+      "name": "Norraskoga",
+      "track_model_id": 518,
+      "catalogue_length_m": 11500.0,
+      "asset_route": "sweden/vargasen_rally_01/route_1",
+      "region": 14,
+      "surface": "snow",
+      "discipline": "rally",
+      "asset_distance_m": 11500.72,
+      "gate_count": 863,
+      "straight_fraction": 0.269719,
+      "turn_deg_per_km": 364.931806,
+      "elevation_gain_m": 270.632,
+      "elevation_loss_m": 181.812,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.123929,
+        0.24913,
+        0.374911,
+        0.499497,
+        0.624325,
+        0.749689,
+        0.875274
+      ]
+    },
+    "519": {
+      "name": "\u00c4lgsj\u00f6n Sprint",
+      "track_model_id": 519,
+      "catalogue_length_m": 5240.0,
+      "asset_route": "sweden/vargasen_rally_01/route_2",
+      "region": 14,
+      "surface": "snow",
+      "discipline": "rally",
+      "asset_distance_m": 5247.46,
+      "gate_count": 418,
+      "straight_fraction": 0.211387,
+      "turn_deg_per_km": 441.60971,
+      "elevation_gain_m": 43.834,
+      "elevation_loss_m": 191.554,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.249191,
+        0.497942,
+        0.749395
+      ]
+    },
+    "520": {
+      "name": "Skogsrallyt",
+      "track_model_id": 520,
+      "catalogue_length_m": 4800.0,
+      "asset_route": "sweden/vargasen_rally_01/route_3",
+      "region": 14,
+      "surface": "snow",
+      "discipline": "rally",
+      "asset_distance_m": 4802.46,
+      "gate_count": 400,
+      "straight_fraction": 0.202133,
+      "turn_deg_per_km": 455.730856,
+      "elevation_gain_m": 184.292,
+      "elevation_loss_m": 34.532,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.24882,
+        0.499733,
+        0.750828
+      ]
+    },
+    "521": {
+      "name": "Stor-jangen Sprint",
+      "track_model_id": 521,
+      "catalogue_length_m": 6600.0,
+      "asset_route": "sweden/vargasen_rally_01/route_4",
+      "region": 14,
+      "surface": "snow",
+      "discipline": "rally",
+      "asset_distance_m": 6666.28,
+      "gate_count": 471,
+      "straight_fraction": 0.312291,
+      "turn_deg_per_km": 296.755864,
+      "elevation_gain_m": 146.704,
+      "elevation_loss_m": 86.604,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.250282,
+        0.500566,
+        0.749475
+      ]
+    },
+    "522": {
+      "name": "Stor-jangen Sprint Reverse",
+      "track_model_id": 522,
+      "catalogue_length_m": 6600.0,
+      "asset_route": "sweden/vargasen_rally_01/route_5",
+      "region": 14,
+      "surface": "snow",
+      "discipline": "rally",
+      "asset_distance_m": 6692.24,
+      "gate_count": 484,
+      "straight_fraction": 0.326241,
+      "turn_deg_per_km": 301.568069,
+      "elevation_gain_m": 86.711,
+      "elevation_loss_m": 148.071,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.248867,
+        0.499961,
+        0.749535
+      ]
+    },
+    "523": {
+      "name": "Hamra",
+      "track_model_id": 523,
+      "catalogue_length_m": 12100.0,
+      "asset_route": "sweden/vargasen_rally_02/route_0",
+      "region": 14,
+      "surface": "snow",
+      "discipline": "rally",
+      "asset_distance_m": 12122.2,
+      "gate_count": 1042,
+      "straight_fraction": 0.35802,
+      "turn_deg_per_km": 257.456211,
+      "elevation_gain_m": 240.223,
+      "elevation_loss_m": 204.853,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.127856,
+        0.257997,
+        0.386667,
+        0.515764,
+        0.644748,
+        0.774075,
+        0.904061
+      ]
+    },
+    "524": {
+      "name": "Lysvik",
+      "track_model_id": 524,
+      "catalogue_length_m": 12100.0,
+      "asset_route": "sweden/vargasen_rally_02/route_1",
+      "region": 14,
+      "surface": "snow",
+      "discipline": "rally",
+      "asset_distance_m": 12122.01,
+      "gate_count": 1019,
+      "straight_fraction": 0.353997,
+      "turn_deg_per_km": 258.798164,
+      "elevation_gain_m": 205.036,
+      "elevation_loss_m": 240.426,
+      "section_count": 8,
+      "checkpoint_fractions": [
+        0.122992,
+        0.248245,
+        0.374363,
+        0.499617,
+        0.625613,
+        0.749616,
+        0.875766
+      ]
+    },
+    "525": {
+      "name": "Elgsj\u00f6n",
+      "track_model_id": 525,
+      "catalogue_length_m": 7000.0,
+      "asset_route": "sweden/vargasen_rally_02/route_2",
+      "region": 14,
+      "surface": "snow",
+      "discipline": "rally",
+      "asset_distance_m": 7057.25,
+      "gate_count": 540,
+      "straight_fraction": 0.366581,
+      "turn_deg_per_km": 277.836242,
+      "elevation_gain_m": 85.946,
+      "elevation_loss_m": 170.426,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.250062,
+        0.502998,
+        0.754025
+      ]
+    },
+    "526": {
+      "name": "\u00c4lgsj\u00f6n",
+      "track_model_id": 526,
+      "catalogue_length_m": 7000.0,
+      "asset_route": "sweden/vargasen_rally_02/route_3",
+      "region": 14,
+      "surface": "snow",
+      "discipline": "rally",
+      "asset_distance_m": 7054.83,
+      "gate_count": 643,
+      "straight_fraction": 0.370015,
+      "turn_deg_per_km": 278.776903,
+      "elevation_gain_m": 170.767,
+      "elevation_loss_m": 86.267,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.250607,
+        0.499282,
+        0.750543
+      ]
+    },
+    "527": {
+      "name": "\u00d6stra Hinnsj\u00f6n",
+      "track_model_id": 527,
+      "catalogue_length_m": 4900.0,
+      "asset_route": "sweden/vargasen_rally_02/route_4",
+      "region": 14,
+      "surface": "snow",
+      "discipline": "rally",
+      "asset_distance_m": 4911.23,
+      "gate_count": 338,
+      "straight_fraction": 0.341443,
+      "turn_deg_per_km": 228.574242,
+      "elevation_gain_m": 150.954,
+      "elevation_loss_m": 34.124,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.252065,
+        0.503668,
+        0.754448
+      ]
+    },
+    "528": {
+      "name": "Bj\u00f6rklangen",
+      "track_model_id": 528,
+      "catalogue_length_m": 4900.0,
+      "asset_route": "sweden/vargasen_rally_02/route_5",
+      "region": 14,
+      "surface": "snow",
+      "discipline": "rally",
+      "asset_distance_m": 4932.34,
+      "gate_count": 348,
+      "straight_fraction": 0.329196,
+      "turn_deg_per_km": 231.704794,
+      "elevation_gain_m": 34.545,
+      "elevation_loss_m": 152.815,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.24875,
+        0.502551,
+        0.754518
+      ]
+    },
+    "474": {
+      "name": "Pikes Peak - Full Course",
+      "track_model_id": 474,
+      "catalogue_length_m": 19900.0,
+      "asset_route": "usa/pikes_peak/route_0",
+      "region": 6,
+      "surface": "tarmac",
+      "discipline": "hillclimb",
+      "asset_distance_m": 19786.3,
+      "gate_count": 1503,
+      "straight_fraction": 0.296537,
+      "turn_deg_per_km": 443.346829,
+      "elevation_gain_m": 1483.305,
+      "elevation_loss_m": 65.565,
+      "section_count": 10,
+      "checkpoint_fractions": [
+        0.109396,
+        0.208198,
+        0.307413,
+        0.406123,
+        0.50478,
+        0.60401,
+        0.702451,
+        0.801942,
+        0.900033
+      ]
+    },
+    "482": {
+      "name": "Pikes Peak - Sector 1",
+      "track_model_id": 482,
+      "catalogue_length_m": 6300.0,
+      "asset_route": "usa/pikes_peak/route_2",
+      "region": 6,
+      "surface": "tarmac",
+      "discipline": "hillclimb",
+      "asset_distance_m": 6628.39,
+      "gate_count": 717,
+      "straight_fraction": 0.256602,
+      "turn_deg_per_km": 417.959202,
+      "elevation_gain_m": 406.403,
+      "elevation_loss_m": 13.233,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.270553,
+        0.511537,
+        0.750015
+      ]
+    },
+    "483": {
+      "name": "Pikes Peak - Sector 2",
+      "track_model_id": 483,
+      "catalogue_length_m": 6400.0,
+      "asset_route": "usa/pikes_peak/route_4",
+      "region": 6,
+      "surface": "tarmac",
+      "discipline": "hillclimb",
+      "asset_distance_m": 6843.51,
+      "gate_count": 549,
+      "straight_fraction": 0.262282,
+      "turn_deg_per_km": 542.660181,
+      "elevation_gain_m": 618.657,
+      "elevation_loss_m": 0.197,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.282227,
+        0.518712,
+        0.75499
+      ]
+    },
+    "484": {
+      "name": "Pikes Peak - Sector 3",
+      "track_model_id": 484,
+      "catalogue_length_m": 7800.0,
+      "asset_route": "usa/pikes_peak/route_6",
+      "region": 6,
+      "surface": "tarmac",
+      "discipline": "hillclimb",
+      "asset_distance_m": 7482.72,
+      "gate_count": 577,
+      "straight_fraction": 0.367175,
+      "turn_deg_per_km": 396.788359,
+      "elevation_gain_m": 568.268,
+      "elevation_loss_m": 52.148,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.27896,
+        0.514803,
+        0.75033
+      ]
+    },
+    "485": {
+      "name": "Pikes Peak (Mixed Surface) - Full Course",
+      "track_model_id": 485,
+      "catalogue_length_m": 19900.0,
+      "asset_route": "usa/pikes_peak_historic/route_0",
+      "region": 12,
+      "surface": "mixed",
+      "discipline": "hillclimb",
+      "asset_distance_m": 19786.33,
+      "gate_count": 1503,
+      "straight_fraction": 0.296536,
+      "turn_deg_per_km": 443.35252,
+      "elevation_gain_m": 1483.283,
+      "elevation_loss_m": 65.583,
+      "section_count": 10,
+      "checkpoint_fractions": [
+        0.109396,
+        0.208197,
+        0.307413,
+        0.406123,
+        0.50478,
+        0.60401,
+        0.702452,
+        0.801943,
+        0.900033
+      ]
+    },
+    "486": {
+      "name": "Pikes Peak (Mixed Surface) - Sector 1",
+      "track_model_id": 486,
+      "catalogue_length_m": 6300.0,
+      "asset_route": "usa/pikes_peak_historic/route_2",
+      "region": 12,
+      "surface": "mixed",
+      "discipline": "hillclimb",
+      "asset_distance_m": 6628.39,
+      "gate_count": 717,
+      "straight_fraction": 0.256602,
+      "turn_deg_per_km": 417.959644,
+      "elevation_gain_m": 406.343,
+      "elevation_loss_m": 13.233,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.270553,
+        0.511537,
+        0.750015
+      ]
+    },
+    "487": {
+      "name": "Pikes Peak (Mixed Surface) - Sector 2",
+      "track_model_id": 487,
+      "catalogue_length_m": 6400.0,
+      "asset_route": "usa/pikes_peak_historic/route_4",
+      "region": 12,
+      "surface": "mixed",
+      "discipline": "hillclimb",
+      "asset_distance_m": 6843.53,
+      "gate_count": 549,
+      "straight_fraction": 0.262281,
+      "turn_deg_per_km": 542.641342,
+      "elevation_gain_m": 618.726,
+      "elevation_loss_m": 0.226,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.282227,
+        0.518712,
+        0.75499
+      ]
+    },
+    "488": {
+      "name": "Pikes Peak (Mixed Surface) - Sector 3",
+      "track_model_id": 488,
+      "catalogue_length_m": 7800.0,
+      "asset_route": "usa/pikes_peak_historic/route_6",
+      "region": 12,
+      "surface": "mixed",
+      "discipline": "hillclimb",
+      "asset_distance_m": 7482.73,
+      "gate_count": 577,
+      "straight_fraction": 0.367174,
+      "turn_deg_per_km": 396.790505,
+      "elevation_gain_m": 568.21,
+      "elevation_loss_m": 52.15,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.278961,
+        0.514804,
+        0.75033
+      ]
+    },
+    "529": {
+      "name": "Pikes Peak (Gravel) - Full Course",
+      "track_model_id": 529,
+      "catalogue_length_m": 19900.0,
+      "asset_route": "usa/pikes_peak_historic_02/route_0",
+      "region": 15,
+      "surface": "gravel",
+      "discipline": "hillclimb",
+      "asset_distance_m": 19786.33,
+      "gate_count": 1503,
+      "straight_fraction": 0.296538,
+      "turn_deg_per_km": 443.354409,
+      "elevation_gain_m": 1483.281,
+      "elevation_loss_m": 65.581,
+      "section_count": 10,
+      "checkpoint_fractions": [
+        0.109396,
+        0.208197,
+        0.307413,
+        0.406123,
+        0.50478,
+        0.60401,
+        0.702452,
+        0.801942,
+        0.900033
+      ]
+    },
+    "530": {
+      "name": "Pikes Peak (Gravel) - Sector 1",
+      "track_model_id": 530,
+      "catalogue_length_m": 6300.0,
+      "asset_route": "usa/pikes_peak_historic_02/route_2",
+      "region": 15,
+      "surface": "gravel",
+      "discipline": "hillclimb",
+      "asset_distance_m": 6628.39,
+      "gate_count": 717,
+      "straight_fraction": 0.256603,
+      "turn_deg_per_km": 417.959995,
+      "elevation_gain_m": 406.343,
+      "elevation_loss_m": 13.233,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.270553,
+        0.511537,
+        0.750015
+      ]
+    },
+    "531": {
+      "name": "Pikes Peak (Gravel) - Sector 2",
+      "track_model_id": 531,
+      "catalogue_length_m": 6400.0,
+      "asset_route": "usa/pikes_peak_historic_02/route_4",
+      "region": 15,
+      "surface": "gravel",
+      "discipline": "hillclimb",
+      "asset_distance_m": 6843.53,
+      "gate_count": 549,
+      "straight_fraction": 0.26228,
+      "turn_deg_per_km": 542.637273,
+      "elevation_gain_m": 618.733,
+      "elevation_loss_m": 0.233,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.282227,
+        0.518712,
+        0.754989
+      ]
+    },
+    "532": {
+      "name": "Pikes Peak (Gravel) - Sector 3",
+      "track_model_id": 532,
+      "catalogue_length_m": 7800.0,
+      "asset_route": "usa/pikes_peak_historic_02/route_6",
+      "region": 15,
+      "surface": "gravel",
+      "discipline": "hillclimb",
+      "asset_distance_m": 7482.73,
+      "gate_count": 577,
+      "straight_fraction": 0.367174,
+      "turn_deg_per_km": 396.790505,
+      "elevation_gain_m": 568.21,
+      "elevation_loss_m": 52.15,
+      "section_count": 4,
+      "checkpoint_fractions": [
+        0.278961,
+        0.514804,
+        0.75033
+      ]
+    }
+  },
+  "classes": {
+    "69": {
+      "class_name": "rally_1960s",
+      "car_count": 3,
+      "median_bhp": 132,
+      "median_weight_kg": 700,
+      "median_bhp_per_kg": 0.165,
+      "drive_type_id": 2,
+      "source": "installed database.bin catalogue"
+    },
+    "70": {
+      "class_name": "rally_1970s",
+      "car_count": 4,
+      "median_bhp": 235.0,
+      "median_weight_kg": 995.0,
+      "median_bhp_per_kg": 0.23074074074074075,
+      "drive_type_id": 1,
+      "source": "installed database.bin catalogue"
+    },
+    "71": {
+      "class_name": "rally_1980s_rwd",
+      "car_count": 3,
+      "median_bhp": 295,
+      "median_weight_kg": 1075,
+      "median_bhp_per_kg": 0.2744186046511628,
+      "drive_type_id": 1,
+      "source": "installed database.bin catalogue"
+    },
+    "72": {
+      "class_name": "rally_grp_a",
+      "car_count": 3,
+      "median_bhp": 300,
+      "median_weight_kg": 1200,
+      "median_bhp_per_kg": 0.24583333333333332,
+      "drive_type_id": 3,
+      "source": "installed database.bin catalogue"
+    },
+    "73": {
+      "class_name": "rally_grp_b_4wd",
+      "car_count": 5,
+      "median_bhp": 450,
+      "median_weight_kg": 1085,
+      "median_bhp_per_kg": 0.40963855421686746,
+      "drive_type_id": 3,
+      "source": "installed database.bin catalogue"
+    },
+    "74": {
+      "class_name": "rally_grp_b_rwd",
+      "car_count": 2,
+      "median_bhp": 292.5,
+      "median_weight_kg": 991.5,
+      "median_bhp_per_kg": 0.29561419583409687,
+      "drive_type_id": 1,
+      "source": "installed database.bin catalogue"
+    },
+    "76": {
+      "class_name": "rally_wrc_2010s",
+      "car_count": 4,
+      "median_bhp": 300.0,
+      "median_weight_kg": 1200.0,
+      "median_bhp_per_kg": 0.25,
+      "drive_type_id": 3,
+      "source": "installed database.bin catalogue"
+    },
+    "77": {
+      "class_name": "rally_wrc_2000s",
+      "car_count": 4,
+      "median_bhp": 300.0,
+      "median_weight_kg": 1230.0,
+      "median_bhp_per_kg": 0.24390243902439024,
+      "drive_type_id": 3,
+      "source": "installed database.bin catalogue"
+    },
+    "85": {
+      "class_name": "rally_r_4",
+      "car_count": 2,
+      "median_bhp": 288.5,
+      "median_weight_kg": 1340.0,
+      "median_bhp_per_kg": 0.21531295690315394,
+      "drive_type_id": 3,
+      "source": "installed database.bin catalogue"
+    },
+    "86": {
+      "class_name": "rally_kitcar",
+      "car_count": 2,
+      "median_bhp": 275.0,
+      "median_weight_kg": 970.0,
+      "median_bhp_per_kg": 0.2835884353741497,
+      "drive_type_id": 2,
+      "source": "installed database.bin catalogue"
+    },
+    "83": {
+      "class_name": "hillclimb_clas",
+      "car_count": 3,
+      "median_bhp": 598,
+      "median_weight_kg": 940.0,
+      "median_bhp_per_kg": 0.6399090909090909,
+      "drive_type_id": 3,
+      "source": "installed database.bin catalogue"
+    },
+    "91": {
+      "class_name": "hillclimb_mod",
+      "car_count": 1,
+      "median_bhp": 600,
+      "median_weight_kg": 880,
+      "median_bhp_per_kg": 0.6818181818181818,
+      "drive_type_id": 3,
+      "source": "installed database.bin catalogue"
+    }
+  }
+}

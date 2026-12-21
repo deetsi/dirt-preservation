@@ -1,0 +1,2 @@
+# Development tools only; the local server does not require Black.
+black==26.5.1

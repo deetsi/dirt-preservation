@@ -1,0 +1,702 @@
+{
+  "checked": "2026-09-17",
+  "app_id": 310560,
+  "source": "Local Steam public achievement-definition schema, cross-checked against Steam global achievements; no player unlock data",
+  "schema_sha256": "c25e4bb69e1af025ba38735872b4761436b19065ab92e536912702fcba061242",
+  "steam_url": "https://steamcommunity.com/stats/310560/achievements",
+  "scope_note": "Includes service-dependent Single Event delta achievements, not just online multiplayer. IDs are Steam API names, not internal award keys.",
+  "achievements": [
+    {
+      "steam_api_name": "44",
+      "name": "Gotta Get Me One of These",
+      "description": "Complete a Daily Event.",
+      "category": "scheduled_events"
+    },
+    {
+      "steam_api_name": "45",
+      "name": "Any Given Sunday",
+      "description": "Complete a Weekly Event.",
+      "category": "scheduled_events"
+    },
+    {
+      "steam_api_name": "46",
+      "name": "Dependable",
+      "description": "Complete a Monthly Event.",
+      "category": "scheduled_events"
+    },
+    {
+      "steam_api_name": "47",
+      "name": "Easier Said than Done",
+      "description": "Finish in the Top Tier of an Online Event. ",
+      "category": "scheduled_events"
+    },
+    {
+      "steam_api_name": "123",
+      "name": "Circuit Trained",
+      "description": "Finish in the top tier of a Rallycross Online Event.",
+      "category": "scheduled_events"
+    },
+    {
+      "steam_api_name": "155",
+      "name": "The Only Way Is Up",
+      "description": "Finish in the Top Tier of a Hillclimb Daily in Online Events.",
+      "category": "scheduled_events"
+    },
+    {
+      "steam_api_name": "156",
+      "name": "Turtley Awesome",
+      "description": "Beat the Delta Time in a Delta Daily in Online Events.",
+      "category": "scheduled_events"
+    },
+    {
+      "steam_api_name": "157",
+      "name": "Owned",
+      "description": "Finish in the Top Tier of the Owners Club Daily in Online Events.",
+      "category": "scheduled_events"
+    },
+    {
+      "steam_api_name": "158",
+      "name": "A Whole Lot of Cheddar",
+      "description": "Win the maximum return on your stake in a Wager Event in Online Events.",
+      "category": "scheduled_events"
+    },
+    {
+      "steam_api_name": "137",
+      "name": "My Ball, My Rules",
+      "description": "Create a League.",
+      "category": "leagues"
+    },
+    {
+      "steam_api_name": "138",
+      "name": "Room for a Small One?",
+      "description": "Join a League.",
+      "category": "leagues"
+    },
+    {
+      "steam_api_name": "139",
+      "name": "GG",
+      "description": "Complete a Season in Leagues.",
+      "category": "leagues"
+    },
+    {
+      "steam_api_name": "125",
+      "name": "Pedal to the Mettle",
+      "description": "Win a 3-event championship in Championship Playlist.",
+      "category": "pvp"
+    },
+    {
+      "steam_api_name": "126",
+      "name": "The Fun Starts Here",
+      "description": "Compete in an Event in PVP.",
+      "category": "pvp"
+    },
+    {
+      "steam_api_name": "127",
+      "name": "MVP",
+      "description": "Win an Event in PVP.",
+      "category": "pvp"
+    },
+    {
+      "steam_api_name": "128",
+      "name": "Investment Vehicle",
+      "description": "Win an Event in PvP with a car that you own.",
+      "category": "pvp"
+    },
+    {
+      "steam_api_name": "129",
+      "name": "I Made This!",
+      "description": "Create and complete an Online Rallycross Championship.",
+      "category": "pvp"
+    },
+    {
+      "steam_api_name": "130",
+      "name": "Whose House?",
+      "description": "Win an Online Custom Championship in PVP.",
+      "category": "pvp"
+    },
+    {
+      "steam_api_name": "131",
+      "name": "Mr. Steady",
+      "description": "Complete a PVP Event with a Very Clean rating.",
+      "category": "pvp"
+    },
+    {
+      "steam_api_name": "132",
+      "name": "So Serious",
+      "description": "Complete a Joker Lap in PVP without losing a position.",
+      "category": "pvp"
+    },
+    {
+      "steam_api_name": "134",
+      "name": "#HappyStreet",
+      "description": "Be in a full Rallycross PVP lobby where every other player is your friend.",
+      "category": "pvp"
+    },
+    {
+      "steam_api_name": "56",
+      "name": "The Feeling of Traction as You Launch",
+      "description": "Beat the Delta Time at a Single Event at Pikes Peak - Full Course.",
+      "category": "single_event_delta",
+      "stage": "Pikes Peak - Full Course"
+    },
+    {
+      "steam_api_name": "57",
+      "name": "The Twists and Turns of the Tarmac",
+      "description": "Beat the Delta Time at a Single Event at Pikes Peak - Sector 1.",
+      "category": "single_event_delta",
+      "stage": "Pikes Peak - Sector 1"
+    },
+    {
+      "steam_api_name": "58",
+      "name": "The Sun Bursting through the Trees",
+      "description": "Beat the Delta Time at a Single Event at Pikes Peak - Sector 2.",
+      "category": "single_event_delta",
+      "stage": "Pikes Peak - Sector 2"
+    },
+    {
+      "steam_api_name": "59",
+      "name": "The Sheer Drop Back down the Mountain",
+      "description": "Beat the Delta Time at a Single Event at Pikes Peak - Sector 3.",
+      "category": "single_event_delta",
+      "stage": "Pikes Peak - Sector 3"
+    },
+    {
+      "steam_api_name": "60",
+      "name": "The Dance of the Car through the Hairpins",
+      "description": "Beat the Delta Time at a Single Event at Pikes Peak (Mixed Surface) - Full Course.",
+      "category": "single_event_delta",
+      "stage": "Pikes Peak (Mixed Surface) - Full Course"
+    },
+    {
+      "steam_api_name": "61",
+      "name": "The Curls of Dust Swirling in the Breeze",
+      "description": "Beat the Delta Time at a Single Event at Pikes Peak (Mixed Surface) - Sector 1.",
+      "category": "single_event_delta",
+      "stage": "Pikes Peak (Mixed Surface) - Sector 1"
+    },
+    {
+      "steam_api_name": "62",
+      "name": "The Unnerving Loss of Traction as You Hit the Gravel",
+      "description": "Beat the Delta Time at a Single Event at Pikes Peak (Mixed Surface) - Sector 2.",
+      "category": "single_event_delta",
+      "stage": "Pikes Peak (Mixed Surface) - Sector 2"
+    },
+    {
+      "steam_api_name": "63",
+      "name": "The Blinding Sun Piercing the Cockpit",
+      "description": "Beat the Delta Time at a Single Event at Pikes Peak (Mixed Surface) - Sector 3.",
+      "category": "single_event_delta",
+      "stage": "Pikes Peak (Mixed Surface) - Sector 3"
+    },
+    {
+      "steam_api_name": "64",
+      "name": "The Searing Heat of the Desert",
+      "description": "Beat the Delta Time at a Single Event at Anodou Farmakas.",
+      "category": "single_event_delta",
+      "stage": "Anodou Farmakas"
+    },
+    {
+      "steam_api_name": "65",
+      "name": "Cut Corners as Much as You Dare",
+      "description": "Beat the Delta Time at a Single Event at Kathodo Leontiou.",
+      "category": "single_event_delta",
+      "stage": "Kathodo Leontiou"
+    },
+    {
+      "steam_api_name": "66",
+      "name": "The Condition of the Road You're on Is Heavily Influenced by How Many Cars Went before You",
+      "description": "Beat the Delta Time at a Single Event at Pomona Ékrixi.",
+      "category": "single_event_delta",
+      "stage": "Pomona Ékrixi"
+    },
+    {
+      "steam_api_name": "67",
+      "name": "The Pressure Comes from the Intangible, but Weighty Passage of Time",
+      "description": "Beat the Delta Time at a Single Event at Ampelonas Ormi.",
+      "category": "single_event_delta",
+      "stage": "Ampelonas Ormi"
+    },
+    {
+      "steam_api_name": "68",
+      "name": "The Relation and Trust between Driver and Co-Driver Is Unsurpassed",
+      "description": "Beat the Delta Time at a Single Event at Koryfi Dafni.",
+      "category": "single_event_delta",
+      "stage": "Koryfi Dafni"
+    },
+    {
+      "steam_api_name": "69",
+      "name": "The Sound of Engines Grumbling in the Distance",
+      "description": "Beat the Delta Time at a Single Event at Fourkéta Kourva.",
+      "category": "single_event_delta",
+      "stage": "Fourkéta Kourva"
+    },
+    {
+      "steam_api_name": "70",
+      "name": "The Slight Breeze",
+      "description": "Beat the Delta Time at a Single Event at Perasma Platani.",
+      "category": "single_event_delta",
+      "stage": "Perasma Platani"
+    },
+    {
+      "steam_api_name": "71",
+      "name": "The Haze of Falling Kick Up",
+      "description": "Beat the Delta Time at a Single Event at Tsiristra Théa.",
+      "category": "single_event_delta",
+      "stage": "Tsiristra Théa"
+    },
+    {
+      "steam_api_name": "72",
+      "name": "The Quiet & Anticipation",
+      "description": "Beat the Delta Time at a Single Event at Ourea Spevsi.",
+      "category": "single_event_delta",
+      "stage": "Ourea Spevsi"
+    },
+    {
+      "steam_api_name": "73",
+      "name": "The Camera Drones Hovering Overhead",
+      "description": "Beat the Delta Time at a Single Event at Ypsona tou Dasos.",
+      "category": "single_event_delta",
+      "stage": "Ypsona tou Dasos"
+    },
+    {
+      "steam_api_name": "74",
+      "name": "The Clouds of Gravel & Dust Launched from the Rear Wheels",
+      "description": "Beat the Delta Time at a Single Event at Abies Koiláda.",
+      "category": "single_event_delta",
+      "stage": "Abies Koiláda"
+    },
+    {
+      "steam_api_name": "75",
+      "name": "The Euphoria of Reaching the Summit",
+      "description": "Beat the Delta Time at a Single Event at Pedines Epidaxi.",
+      "category": "single_event_delta",
+      "stage": "Pedines Epidaxi"
+    },
+    {
+      "steam_api_name": "76",
+      "name": "The Cold, Biting Chill of the Mountain",
+      "description": "Beat the Delta Time at a Single Event at Pra d’Alart.",
+      "category": "single_event_delta",
+      "stage": "Pra d’Alart"
+    },
+    {
+      "steam_api_name": "77",
+      "name": "How Late Can You Brake When You Don't Know How Much Grip There Will Be?",
+      "description": "Beat the Delta Time at a Single Event at Col de Turini Départ.",
+      "category": "single_event_delta",
+      "stage": "Col de Turini Départ"
+    },
+    {
+      "steam_api_name": "78",
+      "name": "Constant Sound of Gravel Hitting Metal",
+      "description": "Beat the Delta Time at a Single Event at Gordolon - Courte montée.",
+      "category": "single_event_delta",
+      "stage": "Gordolon - Courte montée"
+    },
+    {
+      "steam_api_name": "79",
+      "name": "Driving Sideways Is Good",
+      "description": "Beat the Delta Time at a Single Event at Col de Turini - Descente.",
+      "category": "single_event_delta",
+      "stage": "Col de Turini - Descente"
+    },
+    {
+      "steam_api_name": "80",
+      "name": "The Sense of Lightness as You Drive over a Crest",
+      "description": "Beat the Delta Time at a Single Event at Col de Turini - Sprint en montée.",
+      "category": "single_event_delta",
+      "stage": "Col de Turini - Sprint en montée"
+    },
+    {
+      "steam_api_name": "81",
+      "name": "The Buzz of the Service Areas",
+      "description": "Beat the Delta Time at a Single Event at Col de Turini - Sprint en descente.",
+      "category": "single_event_delta",
+      "stage": "Col de Turini - Sprint en descente"
+    },
+    {
+      "steam_api_name": "82",
+      "name": "The Sense of Flow into and out of a Corner",
+      "description": "Beat the Delta Time at a Single Event at Vallée descendante.",
+      "category": "single_event_delta",
+      "stage": "Vallée descendante"
+    },
+    {
+      "steam_api_name": "83",
+      "name": "The Bounce as the Car Enters a Rut on the Way into a Corner",
+      "description": "Beat the Delta Time at a Single Event at Route de Turini.",
+      "category": "single_event_delta",
+      "stage": "Route de Turini"
+    },
+    {
+      "steam_api_name": "84",
+      "name": "The Change of Engine Note When the Anti-Lag Switch Is Flicked On",
+      "description": "Beat the Delta Time at a Single Event at Col de Turini - Départ en descente.",
+      "category": "single_event_delta",
+      "stage": "Col de Turini - Départ en descente"
+    },
+    {
+      "steam_api_name": "85",
+      "name": "Threading the Car between Trees, Banks and Ditches",
+      "description": "Beat the Delta Time at a Single Event at Route de Turini Montée.",
+      "category": "single_event_delta",
+      "stage": "Route de Turini Montée"
+    },
+    {
+      "steam_api_name": "86",
+      "name": "The Noticeable Difference between Braking into a Downhill Corner Compared to an Uphill Corner",
+      "description": "Beat the Delta Time at a Single Event at Route de Turini Descente.",
+      "category": "single_event_delta",
+      "stage": "Route de Turini Descente"
+    },
+    {
+      "steam_api_name": "87",
+      "name": "The Absolute Explosion of Noise, Roughness and Power as the Car Leaves the Line",
+      "description": "Beat the Delta Time at a Single Event at Approche du Col de Turini - Montée.",
+      "category": "single_event_delta",
+      "stage": "Approche du Col de Turini - Montée"
+    },
+    {
+      "steam_api_name": "88",
+      "name": "The Damp, Mugginess of the Forest",
+      "description": "Beat the Delta Time at a Single Event at Sweet Lamb.",
+      "category": "single_event_delta",
+      "stage": "Sweet Lamb"
+    },
+    {
+      "steam_api_name": "89",
+      "name": "The Sound of the Anti-Lag",
+      "description": "Beat the Delta Time at a Single Event at Geufron Forest.",
+      "category": "single_event_delta",
+      "stage": "Geufron Forest"
+    },
+    {
+      "steam_api_name": "90",
+      "name": "The Sound of Gravel",
+      "description": "Beat the Delta Time at a Single Event at Pant Mawr.",
+      "category": "single_event_delta",
+      "stage": "Pant Mawr"
+    },
+    {
+      "steam_api_name": "91",
+      "name": "The Sound of Turbo Chirps",
+      "description": "Beat the Delta Time at a Single Event at Pant Mawr Reverse.",
+      "category": "single_event_delta",
+      "stage": "Pant Mawr Reverse"
+    },
+    {
+      "steam_api_name": "92",
+      "name": "The Sound of Dirt Thrown from under the Passing Racer...sideways",
+      "description": "Beat the Delta Time at a Single Event at Bidno Moorland.",
+      "category": "single_event_delta",
+      "stage": "Bidno Moorland"
+    },
+    {
+      "steam_api_name": "93",
+      "name": "The Clumping of Mud in the Arches",
+      "description": "Beat the Delta Time at a Single Event at Bidno Moorland Reverse.",
+      "category": "single_event_delta",
+      "stage": "Bidno Moorland Reverse"
+    },
+    {
+      "steam_api_name": "94",
+      "name": "Don't Make Your pace Notes Too Cautious or You Won't Be Fast",
+      "description": "Beat the Delta Time at a Single Event at River Severn Valley.",
+      "category": "single_event_delta",
+      "stage": "River Severn Valley"
+    },
+    {
+      "steam_api_name": "95",
+      "name": "Whatever It Takes to Get to the End of a Stage/Leg/Rally/Championship. Perseverance",
+      "description": "Beat the Delta Time at a Single Event at Bronfelen.",
+      "category": "single_event_delta",
+      "stage": "Bronfelen"
+    },
+    {
+      "steam_api_name": "96",
+      "name": "The Throaty Roar of the Engines",
+      "description": "Beat the Delta Time at a Single Event at Fferm Wynt.",
+      "category": "single_event_delta",
+      "stage": "Fferm Wynt"
+    },
+    {
+      "steam_api_name": "97",
+      "name": "It's about Wilderness Rather than Track",
+      "description": "Beat the Delta Time at a Single Event at Fferm Wynt Reverse.",
+      "category": "single_event_delta",
+      "stage": "Fferm Wynt Reverse"
+    },
+    {
+      "steam_api_name": "98",
+      "name": "Roads Carved through Forests and Mountains",
+      "description": "Beat the Delta Time at a Single Event at Dyffryn Afon.",
+      "category": "single_event_delta",
+      "stage": "Dyffryn Afon"
+    },
+    {
+      "steam_api_name": "99",
+      "name": "The Robustness of Cars Built to Be Able to Cope with the Attrition of off Road Racing",
+      "description": "Beat the Delta Time at a Single Event at Dyffryn Afon Reverse.",
+      "category": "single_event_delta",
+      "stage": "Dyffryn Afon Reverse"
+    },
+    {
+      "steam_api_name": "100",
+      "name": "Once the Rally Starts the Clock Is Ticking until the End, Even between Stages",
+      "description": "Beat the Delta Time at a Single Event at Oberstein.",
+      "category": "single_event_delta",
+      "stage": "Oberstein"
+    },
+    {
+      "steam_api_name": "101",
+      "name": "Driving Flat out into the Unknown Is about Confidence in Your Car and in Yourself",
+      "description": "Beat the Delta Time at a Single Event at Frauenberg.",
+      "category": "single_event_delta",
+      "stage": "Frauenberg"
+    },
+    {
+      "steam_api_name": "102",
+      "name": "The Cars Are Brutal and Savage but a Car That Is Being Driven Well Feels so Balletic",
+      "description": "Beat the Delta Time at a Single Event at Waldaufstieg.",
+      "category": "single_event_delta",
+      "stage": "Waldaufstieg"
+    },
+    {
+      "steam_api_name": "103",
+      "name": "Once You're on the Start Line It's Just You, Your Co-Driver, Your Car and the Road",
+      "description": "Beat the Delta Time at a Single Event at Waldabstieg.",
+      "category": "single_event_delta",
+      "stage": "Waldabstieg"
+    },
+    {
+      "steam_api_name": "104",
+      "name": "A Driver Who Is Confident in Their Co-Driver Will Often Follow Instructions Blindly",
+      "description": "Beat the Delta Time at a Single Event at Kreuzungsring.",
+      "category": "single_event_delta",
+      "stage": "Kreuzungsring"
+    },
+    {
+      "steam_api_name": "105",
+      "name": "It's All about Weight Transfer",
+      "description": "Beat the Delta Time at a Single Event at Kreuzungsring Reverse.",
+      "category": "single_event_delta",
+      "stage": "Kreuzungsring Reverse"
+    },
+    {
+      "steam_api_name": "106",
+      "name": "It's Not about Fame and Fortune",
+      "description": "Beat the Delta Time at a Single Event at Hammerstein.",
+      "category": "single_event_delta",
+      "stage": "Hammerstein"
+    },
+    {
+      "steam_api_name": "107",
+      "name": "The Fine Spray of Mud That Covers Much of the Car",
+      "description": "Beat the Delta Time at a Single Event at Ruschberg.",
+      "category": "single_event_delta",
+      "stage": "Ruschberg"
+    },
+    {
+      "steam_api_name": "108",
+      "name": "Improvising Fixes in the Service Area before the next Stage",
+      "description": "Beat the Delta Time at a Single Event at Verbundsring.",
+      "category": "single_event_delta",
+      "stage": "Verbundsring"
+    },
+    {
+      "steam_api_name": "109",
+      "name": "Understeer Is Bad",
+      "description": "Beat the Delta Time at a Single Event at Verbundsring Reverse.",
+      "category": "single_event_delta",
+      "stage": "Verbundsring Reverse"
+    },
+    {
+      "steam_api_name": "110",
+      "name": "Unpredictable Surface & Grip Level",
+      "description": "Beat the Delta Time at a Single Event at Flugzeugring.",
+      "category": "single_event_delta",
+      "stage": "Flugzeugring"
+    },
+    {
+      "steam_api_name": "111",
+      "name": "The Pockets of Expectant Fans Waiting throughout the Stage",
+      "description": "Beat the Delta Time at a Single Event at Flugzeugring Reverse.",
+      "category": "single_event_delta",
+      "stage": "Flugzeugring Reverse"
+    },
+    {
+      "steam_api_name": "142",
+      "name": "That's a Lot of Lakes",
+      "description": "Beat the Delta Time at a Single Event at Kontinjärvi.",
+      "category": "single_event_delta",
+      "stage": "Kontinjärvi"
+    },
+    {
+      "steam_api_name": "143",
+      "name": "Many Jumps, Many over Crest Corners, Many High Speed Corners",
+      "description": "Beat the Delta Time at a Single Event at Hämelahti.",
+      "category": "single_event_delta",
+      "stage": "Hämelahti"
+    },
+    {
+      "steam_api_name": "144",
+      "name": "Everybody knows it’s very fast with very wide roads",
+      "description": "Beat the Delta Time at a Single Event at Kailajärvi.",
+      "category": "single_event_delta",
+      "stage": "Kailajärvi"
+    },
+    {
+      "steam_api_name": "145",
+      "name": "There Are Some Narrow and Rough Sections",
+      "description": "Beat the Delta Time at a Single Event at Paskuri.",
+      "category": "single_event_delta",
+      "stage": "Paskuri"
+    },
+    {
+      "steam_api_name": "146",
+      "name": "The Average Speed Is Very High",
+      "description": "Beat the Delta Time at a Single Event at Naarajärvi.",
+      "category": "single_event_delta",
+      "stage": "Naarajärvi"
+    },
+    {
+      "steam_api_name": "147",
+      "name": "There's No Fun in Driving Slowly",
+      "description": "Beat the Delta Time at a Single Event at Jyrkysjärvi.",
+      "category": "single_event_delta",
+      "stage": "Jyrkysjärvi"
+    },
+    {
+      "steam_api_name": "148",
+      "name": "It's a Really Big Challenge to Go Fast without Making a Mistake",
+      "description": "Beat the Delta Time at a Single Event at Kakaristo.",
+      "category": "single_event_delta",
+      "stage": "Kakaristo"
+    },
+    {
+      "steam_api_name": "149",
+      "name": "The Sensations Are Extreme on These Stages",
+      "description": "Beat the Delta Time at a Single Event at Pitkäjärvi.",
+      "category": "single_event_delta",
+      "stage": "Pitkäjärvi"
+    },
+    {
+      "steam_api_name": "150",
+      "name": "The Roads Are so Fast, They're Always Going up and down like a Rollercoaster",
+      "description": "Beat the Delta Time at a Single Event at Iso Oksjärvi.",
+      "category": "single_event_delta",
+      "stage": "Iso Oksjärvi"
+    },
+    {
+      "steam_api_name": "151",
+      "name": "You Feel like Your Heart Is Going up and down with the Road Sometimes",
+      "description": "Beat the Delta Time at a Single Event at Oksala.",
+      "category": "single_event_delta",
+      "stage": "Oksala"
+    },
+    {
+      "steam_api_name": "152",
+      "name": "You'll Need Bravery, Precision and Complete Confidence",
+      "description": "Beat the Delta Time at a Single Event at Kotajärvi.",
+      "category": "single_event_delta",
+      "stage": "Kotajärvi"
+    },
+    {
+      "steam_api_name": "153",
+      "name": "Your Heart Will Be in Your Throat over Some of These Jumps",
+      "description": "Beat the Delta Time at a Single Event at Järvenkylä.",
+      "category": "single_event_delta",
+      "stage": "Järvenkylä"
+    },
+    {
+      "steam_api_name": "159",
+      "name": "It's Hugely Different to an Asphalt Rally",
+      "description": "Beat the Delta Time at a Single Event at Ransbysäter.",
+      "category": "single_event_delta",
+      "stage": "Ransbysäter"
+    },
+    {
+      "steam_api_name": "160",
+      "name": "It's Almost Easier When the Conditions Stay Icy so the Grip Levels Are Consistent",
+      "description": "Beat the Delta Time at a Single Event at Norraskoga.",
+      "category": "single_event_delta",
+      "stage": "Norraskoga"
+    },
+    {
+      "steam_api_name": "161",
+      "name": "Experience of Driving on Snow Is Crucial",
+      "description": "Beat the Delta Time at a Single Event at Älgsjön Sprint.",
+      "category": "single_event_delta",
+      "stage": "Älgsjön Sprint"
+    },
+    {
+      "steam_api_name": "162",
+      "name": "There Are a Lot of Long Straights",
+      "description": "Beat the Delta Time at a Single Event at Skogsrallyt.",
+      "category": "single_event_delta",
+      "stage": "Skogsrallyt"
+    },
+    {
+      "steam_api_name": "163",
+      "name": "It Takes a Special Driver to Win",
+      "description": "Beat the Delta Time at a Single Event at Stor-jangen Sprint.",
+      "category": "single_event_delta",
+      "stage": "Stor-jangen Sprint"
+    },
+    {
+      "steam_api_name": "164",
+      "name": "Your Tyres Are Built to Really Dig into the Ice",
+      "description": "Beat the Delta Time at a Single Event at Stor-jangen Sprint Reverse.",
+      "category": "single_event_delta",
+      "stage": "Stor-jangen Sprint Reverse"
+    },
+    {
+      "steam_api_name": "165",
+      "name": "The Gravel Can Wear Away the Studs on Your Snow Tyres",
+      "description": "Beat the Delta Time at a Single Event at Hamra.",
+      "category": "single_event_delta",
+      "stage": "Hamra"
+    },
+    {
+      "steam_api_name": "166",
+      "name": "The Snow Banks Can Give You Safety and Can Keep You on the Roads",
+      "description": "Beat the Delta Time at a Single Event at Lysvik.",
+      "category": "single_event_delta",
+      "stage": "Lysvik"
+    },
+    {
+      "steam_api_name": "167",
+      "name": "Hitting a Snow Bank Too Fast Can Cause You a Lot of Trouble",
+      "description": "Beat the Delta Time at a Single Event at Elgsjön.",
+      "category": "single_event_delta",
+      "stage": "Elgsjön"
+    },
+    {
+      "steam_api_name": "168",
+      "name": "Keep Calm and Drive a Clean Line",
+      "description": "Beat the Delta Time at a Single Event at Älgsjön.",
+      "category": "single_event_delta",
+      "stage": "Älgsjön"
+    },
+    {
+      "steam_api_name": "169",
+      "name": "It's All down to Strategy",
+      "description": "Beat the Delta Time at a Single Event at Ostra Hinnsjon.",
+      "category": "single_event_delta",
+      "stage": "Ostra Hinnsjon"
+    },
+    {
+      "steam_api_name": "170",
+      "name": "There Can Be a Lot of Gravel amongst the Snow and Ice Runs",
+      "description": "Beat the Delta Time at a Single Event at Bjorklangen.",
+      "category": "single_event_delta",
+      "stage": "Bjorklangen"
+    },
+    {
+      "steam_api_name": "133",
+      "name": "There's No Pulse...",
+      "description": "Get beaten by the Delta on any stage.",
+      "category": "single_event_delta_loss"
+    }
+  ]
+}

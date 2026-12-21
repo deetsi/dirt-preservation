@@ -1,0 +1,110 @@
+{
+  "69": {
+    "class_name": "rally_1960s",
+    "car_count": 3,
+    "median_bhp": 132,
+    "median_weight_kg": 700,
+    "median_bhp_per_kg": 0.165,
+    "drive_type_id": 2,
+    "source": "installed database.bin catalogue"
+  },
+  "70": {
+    "class_name": "rally_1970s",
+    "car_count": 4,
+    "median_bhp": 235.0,
+    "median_weight_kg": 995.0,
+    "median_bhp_per_kg": 0.23074074074074075,
+    "drive_type_id": 1,
+    "source": "installed database.bin catalogue"
+  },
+  "71": {
+    "class_name": "rally_1980s_rwd",
+    "car_count": 3,
+    "median_bhp": 295,
+    "median_weight_kg": 1075,
+    "median_bhp_per_kg": 0.2744186046511628,
+    "drive_type_id": 1,
+    "source": "installed database.bin catalogue"
+  },
+  "72": {
+    "class_name": "rally_grp_a",
+    "car_count": 3,
+    "median_bhp": 300,
+    "median_weight_kg": 1200,
+    "median_bhp_per_kg": 0.24583333333333332,
+    "drive_type_id": 3,
+    "source": "installed database.bin catalogue"
+  },
+  "73": {
+    "class_name": "rally_grp_b_4wd",
+    "car_count": 5,
+    "median_bhp": 450,
+    "median_weight_kg": 1085,
+    "median_bhp_per_kg": 0.40963855421686746,
+    "drive_type_id": 3,
+    "source": "installed database.bin catalogue"
+  },
+  "74": {
+    "class_name": "rally_grp_b_rwd",
+    "car_count": 2,
+    "median_bhp": 292.5,
+    "median_weight_kg": 991.5,
+    "median_bhp_per_kg": 0.29561419583409687,
+    "drive_type_id": 1,
+    "source": "installed database.bin catalogue"
+  },
+  "76": {
+    "class_name": "rally_wrc_2010s",
+    "car_count": 4,
+    "median_bhp": 300.0,
+    "median_weight_kg": 1200.0,
+    "median_bhp_per_kg": 0.25,
+    "drive_type_id": 3,
+    "source": "installed database.bin catalogue"
+  },
+  "77": {
+    "class_name": "rally_wrc_2000s",
+    "car_count": 4,
+    "median_bhp": 300.0,
+    "median_weight_kg": 1230.0,
+    "median_bhp_per_kg": 0.24390243902439024,
+    "drive_type_id": 3,
+    "source": "installed database.bin catalogue"
+  },
+  "85": {
+    "class_name": "rally_r_4",
+    "car_count": 2,
+    "median_bhp": 288.5,
+    "median_weight_kg": 1340.0,
+    "median_bhp_per_kg": 0.21531295690315394,
+    "drive_type_id": 3,
+    "source": "installed database.bin catalogue"
+  },
+  "86": {
+    "class_name": "rally_kitcar",
+    "car_count": 2,
+    "median_bhp": 275.0,
+    "median_weight_kg": 970.0,
+    "median_bhp_per_kg": 0.2835884353741497,
+    "drive_type_id": 2,
+    "source": "installed database.bin catalogue"
+  },
+  "83": {
+    "class_name": "hillclimb_clas",
+    "car_count": 3,
+    "median_bhp": 598,
+    "median_weight_kg": 940.0,
+    "median_bhp_per_kg": 0.6399090909090909,
+    "drive_type_id": 3,
+    "source": "installed database.bin catalogue"
+  },
+  "91": {
+    "class_name": "hillclimb_mod",
+    "car_count": 1,
+    "median_bhp": 600,
+    "median_weight_kg": 880,
+    "median_bhp_per_kg": 0.6818181818181818,
+    "drive_type_id": 3,
+    "source": "installed database.bin catalogue"
+  }
+}

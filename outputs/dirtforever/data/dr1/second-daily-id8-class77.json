@@ -1,0 +1,90 @@
+{
+  "status": "intentional-finish-test",
+  "notes": "Restricted second Daily test. Native filter capture paired Subaru vehicle490 with restriction class77. Enforcement awaits live check.",
+  "intendedStage": "Pant Mawr (Sprint), Powys, Wales; Midday / Cloudy",
+  "EventMeta": {
+    "EventId": 8,
+    "Name": "DR1 Pant Mawr 2000s",
+    "PromoEventAd": "",
+    "TextureString": "",
+    "GameModeId": 27,
+    "ExpiryTime": 1893456000,
+    "UnlockEventId": -1,
+    "EventType": 4,
+    "SponsorIDs": [],
+    "EventStatus": 0,
+    "EventRestart": true,
+    "StageRestart": true,
+    "EventCompType": 0,
+    "GameOptions": 3
+  },
+  "StageData": {
+    "CountryDBID": 2,
+    "TotalStages": 1,
+    "AvailableStages": 1,
+    "Stages": [
+      {
+        "StageId": 1,
+        "TrackModelId": 439,
+        "TimeOfDayId": 3,
+        "WeatherId": 2,
+        "HasServiceArea": true,
+        "StageBest": 176000,
+        "Difficulty": 0,
+        "HeatLaps": 0,
+        "SemiLaps": 0,
+        "FinalLaps": 0,
+        "TargetTime": {
+          "OverallTime": 176000,
+          "Split1": 46569,
+          "Split2": 37868,
+          "Split3": 45188,
+          "Split4": 46375,
+          "Split5": 0,
+          "Split6": 0,
+          "Split7": 0,
+          "Split8": 0,
+          "Split9": 0,
+          "Split10": 0
+        },
+        "GameOptions": 0
+      }
+    ]
+  },
+  "Restrictions": {
+    "VehicleIDs": [],
+    "VehicleClassIDs": [
+      77
+    ],
+    "MftrCountryIDs": [],
+    "DriveTrainIDs": [],
+    "ManufacturerIDs": [],
+    "MaxBHP": 0
+  },
+  "Rewards": {
+    "TierRewards": []
+  },
+  "sourceEvidence": "../../DR1-pilot-results.md",
+  "testPolicy": "Fresh event8 avoids reentry state from attempted event7. Allow2000s class77; verify Subaru selectable and1960s excluded. Original event6 unchanged.",
+  "Delta": {
+    "Match": {
+      "TrackId": 439,
+      "VehicleClassId": 77,
+      "WeatherId": 1,
+      "LightingId": 1
+    },
+    "OverallTimeMs": 176000,
+    "SplitTimesMs": [
+      46569,
+      37868,
+      45188,
+      46375,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

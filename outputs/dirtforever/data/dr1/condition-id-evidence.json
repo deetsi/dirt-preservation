@@ -1,0 +1,75 @@
+{
+  "capture": "capture-20260916-210049",
+  "observerVersion": 2,
+  "observerErrorCount": 0,
+  "mappings": [
+    {
+      "utc": "2026-09-16T19:02:18.311817+00:00",
+      "kind": "stage-condition-id",
+      "domain": "lighting",
+      "name": "day",
+      "enumValue": 0,
+      "databaseId": 2,
+      "callerRva": "0x34f838"
+    },
+    {
+      "utc": "2026-09-16T19:02:18.312367+00:00",
+      "kind": "stage-condition-id",
+      "domain": "weather",
+      "name": "dry",
+      "enumValue": 0,
+      "databaseId": 1,
+      "callerRva": "0x34f846"
+    },
+    {
+      "utc": "2026-09-16T19:02:18.312690+00:00",
+      "kind": "stage-condition-id",
+      "domain": "lighting",
+      "name": "day_alt",
+      "enumValue": 1,
+      "databaseId": 3,
+      "callerRva": "0x34f838"
+    },
+    {
+      "utc": "2026-09-16T19:02:18.313018+00:00",
+      "kind": "stage-condition-id",
+      "domain": "lighting",
+      "name": "wet",
+      "enumValue": 2,
+      "databaseId": 4,
+      "callerRva": "0x34f838"
+    },
+    {
+      "utc": "2026-09-16T19:02:18.313314+00:00",
+      "kind": "stage-condition-id",
+      "domain": "weather",
+      "name": "wet",
+      "enumValue": 1,
+      "databaseId": 2,
+      "callerRva": "0x34f846"
+    },
+    {
+      "utc": "2026-09-16T19:02:18.313598+00:00",
+      "kind": "stage-condition-id",
+      "domain": "weather",
+      "name": "heavy_rain",
+      "enumValue": 3,
+      "databaseId": 4,
+      "callerRva": "0x34f846"
+    }
+  ],
+  "loadedStage": {
+    "trackModelId": 441,
+    "trackId": 132,
+    "route": "uk/hafren_rally_01/route_4",
+    "lightingAssetSuffix": "day_alt",
+    "lightingDatabaseId": 3
+  },
+  "limits": [
+    "Mappings observed while menu enumerated conditions, not proof each was selected.",
+    "Loaded day_alt assets correlate to lighting DB ID 3.",
+    "Selected weather DB ID is not proven by these menu enumeration records.",
+    "RPC TimeOfDayId/WeatherId mapping still requires tracing; draft fields remain null.",
+    "CountryDBID remains unresolved."
+  ]
+}

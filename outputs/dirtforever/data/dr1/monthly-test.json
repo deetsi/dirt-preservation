@@ -1,0 +1,273 @@
+{
+  "status": "intentional-finish-test",
+  "notes": "Monthly pilot, 2010s class76. Static condition conversions; live varied-weather and country transitions pending. CountryDBID9 is extracted mixed-country header candidate, not a proven conversion.",
+  "intendedStage": "Six stages: Wales, Greece, Sweden (two per location)",
+  "EventMeta": {
+    "EventId": 11,
+    "Name": "DR1 Three Rally Monthly",
+    "PromoEventAd": "",
+    "TextureString": "",
+    "GameModeId": 27,
+    "ExpiryTime": 1893456000,
+    "UnlockEventId": -1,
+    "EventType": 2,
+    "SponsorIDs": [],
+    "EventStatus": 0,
+    "EventRestart": true,
+    "StageRestart": true,
+    "EventCompType": 0,
+    "GameOptions": 3
+  },
+  "StageData": {
+    "CountryDBID": 9,
+    "TotalStages": 6,
+    "AvailableStages": 6,
+    "Stages": [
+      {
+        "StageId": 1,
+        "TrackModelId": 439,
+        "TimeOfDayId": 3,
+        "WeatherId": 2,
+        "HasServiceArea": true,
+        "StageBest": 0,
+        "Difficulty": 0,
+        "HeatLaps": 0,
+        "SemiLaps": 0,
+        "FinalLaps": 0,
+        "TargetTime": {
+          "OverallTime": 0,
+          "Split1": 0,
+          "Split2": 0,
+          "Split3": 0,
+          "Split4": 0,
+          "Split5": 0,
+          "Split6": 0,
+          "Split7": 0,
+          "Split8": 0,
+          "Split9": 0,
+          "Split10": 0
+        },
+        "GameOptions": 0
+      },
+      {
+        "StageId": 2,
+        "TrackModelId": 441,
+        "TimeOfDayId": 4,
+        "WeatherId": 6,
+        "HasServiceArea": true,
+        "StageBest": 0,
+        "Difficulty": 0,
+        "HeatLaps": 0,
+        "SemiLaps": 0,
+        "FinalLaps": 0,
+        "TargetTime": {
+          "OverallTime": 0,
+          "Split1": 0,
+          "Split2": 0,
+          "Split3": 0,
+          "Split4": 0,
+          "Split5": 0,
+          "Split6": 0,
+          "Split7": 0,
+          "Split8": 0,
+          "Split9": 0,
+          "Split10": 0
+        },
+        "GameOptions": 0
+      },
+      {
+        "StageId": 3,
+        "TrackModelId": 463,
+        "TimeOfDayId": 2,
+        "WeatherId": 1,
+        "HasServiceArea": true,
+        "StageBest": 0,
+        "Difficulty": 0,
+        "HeatLaps": 0,
+        "SemiLaps": 0,
+        "FinalLaps": 0,
+        "TargetTime": {
+          "OverallTime": 0,
+          "Split1": 0,
+          "Split2": 0,
+          "Split3": 0,
+          "Split4": 0,
+          "Split5": 0,
+          "Split6": 0,
+          "Split7": 0,
+          "Split8": 0,
+          "Split9": 0,
+          "Split10": 0
+        },
+        "GameOptions": 0
+      },
+      {
+        "StageId": 4,
+        "TrackModelId": 464,
+        "TimeOfDayId": 2,
+        "WeatherId": 1,
+        "HasServiceArea": true,
+        "StageBest": 0,
+        "Difficulty": 0,
+        "HeatLaps": 0,
+        "SemiLaps": 0,
+        "FinalLaps": 0,
+        "TargetTime": {
+          "OverallTime": 0,
+          "Split1": 0,
+          "Split2": 0,
+          "Split3": 0,
+          "Split4": 0,
+          "Split5": 0,
+          "Split6": 0,
+          "Split7": 0,
+          "Split8": 0,
+          "Split9": 0,
+          "Split10": 0
+        },
+        "GameOptions": 0
+      },
+      {
+        "StageId": 5,
+        "TrackModelId": 520,
+        "TimeOfDayId": 7,
+        "WeatherId": 7,
+        "HasServiceArea": true,
+        "StageBest": 0,
+        "Difficulty": 0,
+        "HeatLaps": 0,
+        "SemiLaps": 0,
+        "FinalLaps": 0,
+        "TargetTime": {
+          "OverallTime": 0,
+          "Split1": 0,
+          "Split2": 0,
+          "Split3": 0,
+          "Split4": 0,
+          "Split5": 0,
+          "Split6": 0,
+          "Split7": 0,
+          "Split8": 0,
+          "Split9": 0,
+          "Split10": 0
+        },
+        "GameOptions": 0
+      },
+      {
+        "StageId": 6,
+        "TrackModelId": 527,
+        "TimeOfDayId": 7,
+        "WeatherId": 8,
+        "HasServiceArea": true,
+        "StageBest": 0,
+        "Difficulty": 0,
+        "HeatLaps": 0,
+        "SemiLaps": 0,
+        "FinalLaps": 0,
+        "TargetTime": {
+          "OverallTime": 0,
+          "Split1": 0,
+          "Split2": 0,
+          "Split3": 0,
+          "Split4": 0,
+          "Split5": 0,
+          "Split6": 0,
+          "Split7": 0,
+          "Split8": 0,
+          "Split9": 0,
+          "Split10": 0
+        },
+        "GameOptions": 0
+      }
+    ]
+  },
+  "Restrictions": {
+    "VehicleIDs": [],
+    "VehicleClassIDs": [
+      76
+    ],
+    "MftrCountryIDs": [],
+    "DriveTrainIDs": [],
+    "ManufacturerIDs": [],
+    "MaxBHP": 0
+  },
+  "Rewards": {
+    "TierRewards": []
+  },
+  "sourceEvidence": "../../DR1-pilot-results.md",
+  "testPolicy": "Finish six stages in one session; verify country transitions, weather, allowed cars and completion. No calibrated 2010s delta targets; no schedule or resume persistence.",
+  "stagePlan": [
+    {
+      "stage": 1,
+      "name": "Pant Mawr",
+      "track_model_id": 439,
+      "country_raw_id": 4,
+      "region_raw_id": 3,
+      "native_location_enum": 1,
+      "weather_db_id": 2,
+      "lighting_type_id": 2,
+      "WeatherId": 2,
+      "TimeOfDayId": 3
+    },
+    {
+      "stage": 2,
+      "name": "Bidno Moorland",
+      "track_model_id": 441,
+      "country_raw_id": 4,
+      "region_raw_id": 3,
+      "native_location_enum": 1,
+      "weather_db_id": 4,
+      "lighting_type_id": 3,
+      "WeatherId": 6,
+      "TimeOfDayId": 4
+    },
+    {
+      "stage": 3,
+      "name": "Koryfi Dafni",
+      "track_model_id": 463,
+      "country_raw_id": 2,
+      "region_raw_id": 2,
+      "native_location_enum": 0,
+      "weather_db_id": 1,
+      "lighting_type_id": 1,
+      "WeatherId": 1,
+      "TimeOfDayId": 2
+    },
+    {
+      "stage": 4,
+      "name": "Fourkéta Kourva",
+      "track_model_id": 464,
+      "country_raw_id": 2,
+      "region_raw_id": 2,
+      "native_location_enum": 0,
+      "weather_db_id": 1,
+      "lighting_type_id": 1,
+      "WeatherId": 1,
+      "TimeOfDayId": 2
+    },
+    {
+      "stage": 5,
+      "name": "Skogsrallyt",
+      "track_model_id": 520,
+      "country_raw_id": 13,
+      "region_raw_id": 14,
+      "native_location_enum": 10,
+      "weather_db_id": 9,
+      "lighting_type_id": 5,
+      "WeatherId": 7,
+      "TimeOfDayId": 7
+    },
+    {
+      "stage": 6,
+      "name": "Östra Hinnsjön",
+      "track_model_id": 527,
+      "country_raw_id": 13,
+      "region_raw_id": 14,
+      "native_location_enum": 10,
+      "weather_db_id": 6,
+      "lighting_type_id": 5,
+      "WeatherId": 8,
+      "TimeOfDayId": 7
+    }
+  ]
+}

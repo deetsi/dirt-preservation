@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "status": "experimental_opt_in_not_for_live_generation",
+  "anchor": {
+    "track_model_id": 441,
+    "vehicle_class_id": 77,
+    "overall_ms": 202000,
+    "section_times_ms": [49376, 57833, 41291, 53500],
+    "provenance": "User-selected Bidno Moorland / 2000s target after an imperfect 204891 ms Subaru Impreza 2001 run; not historical RaceNet data."
+  },
+  "coefficients": {
+    "turn_log_per_100_deg_km": 0.035,
+    "straight_log_per_fraction": -0.18,
+    "climb_log_per_grade": 1.5,
+    "power_to_weight_saturation": 0.4,
+    "power_weight_technical": 0.16,
+    "power_weight_straight": 0.32
+  },
+  "surface_time_factor": {
+    "tarmac": 0.94,
+    "gravel": 1.0,
+    "snow": 1.08
+  },
+  "regional_residual_time_factor": {
+    "2": 0.906812,
+    "3": 0.909318,
+    "5": 0.989267,
+    "13": 0.82957,
+    "14": 0.875105
+  },
+  "regional_residual_note": "Low-confidence multiplicative corrections applied after geometry. Region2 Greece: one Koryfi penalty-free observation; region3 Wales: one clean Pant observation, with absolute Bidno anchor exempt; region5 Germany: one Flugzeugring observation at half weight; region13 Finland: geometric mean of Iso Oksjarvi and Kakaristo raw-result residuals; region14 Sweden: one Ostra observation with substantial reported mistakes. Untested Monte Carlo remains1.0. These are experimental interpolation aids, not recovered Community Delta values.",
+  "traction_time_factor": {
+    "tarmac": {"1": 1.0, "2": 1.015, "3": 0.995},
+    "gravel": {"1": 1.07, "2": 1.06, "3": 1.0},
+    "snow": {"1": 1.1, "2": 1.07, "3": 1.0}
+  },
+  "class_handling_time_factor": {
+    "69": 1.0,
+    "70": 1.045,
+    "71": 1.035,
+    "72": 1.01,
+    "73": 1.04,
+    "74": 1.055,
+    "76": 0.985,
+    "77": 1.0,
+    "85": 1.02,
+    "86": 1.0
+  },
+  "handling_note": "Manual low-confidence class-level proxy for agility/stability not explained by power-to-weight or drivetrain. Class69 was reduced from1.08 to1.00 after one average-driver, non-clean Mini result beat the demanding target by7.926s; this is an experimental single-observation correction, not measured vehicle physics. Replace with paired clean runs or a validated AI-statistic mapping.",
+  "condition_time_factor": {
+    "tarmac": {"dry": 1.0, "wet": 1.08, "severe": 1.14},
+    "gravel": {"dry": 1.0, "wet": 1.04, "severe": 1.08},
+    "snow": {"dry": 1.0, "wet": 1.03, "severe": 1.07}
+  },
+  "challenge_factor": {
+    "relaxed": 1.08,
+    "standard": 1.0,
+    "demanding": 0.96
+  },
+  "wr_calibration": {
+    "schema_version": 1,
+    "provenance": "Calibrated from 137 verified Speedrun.com DiRT Rally IGT runs (all 6 rally countries x 10 classes, plus Pikes Peak Full Tarmac/Mixed/Gravel) with 0.93 endurance-to-single-stage WR factor for 12-stage rally marathons and 1.00 for single-stage Pikes Peak WRs.",
+    "wr_offset_percent": 3.0,
+    "rally_anchor": {
+      "track_model_id": 441,
+      "vehicle_class_id": 77,
+      "overall_ms": 202000
+    },
+    "coefficients": {
+      "turn_log_per_100_deg_km": 0.065,
+      "straight_log_per_fraction": -0.25,
+      "climb_log_per_grade": 0.9,
+      "power_to_weight_saturation": 0.4,
+      "power_weight_technical": 0.16,
+      "power_weight_straight": 0.32
+    },
+    "surface_time_factor": {
+      "tarmac": 0.94,
+      "gravel": 1.0,
+      "snow": 1.08,
+      "mixed": 1.0
+    },
+    "traction_time_factor": {
+      "tarmac": {"1": 1.0, "2": 1.01, "3": 0.995},
+      "gravel": {"1": 1.025, "2": 1.02, "3": 1.0},
+      "snow": {"1": 1.07, "2": 1.05, "3": 1.0},
+      "mixed": {"1": 1.025, "2": 1.02, "3": 1.0}
+    },
+    "class_handling_time_factor": {
+      "69": 0.985,
+      "70": 1.035,
+      "71": 1.045,
+      "72": 1.02,
+      "73": 1.045,
+      "74": 1.055,
+      "76": 0.995,
+      "77": 1.0,
+      "85": 0.995,
+      "86": 1.01
+    },
+    "regional_wr_scale": {
+      "2": 0.821283,
+      "3": 0.861738,
+      "4": 0.854577,
+      "5": 0.907215,
+      "13": 0.751161,
+      "14": 0.91791
+    },
+    "hillclimb_anchors": {
+      "6": {
+        "anchor_track_model_id": 474,
+        "surface": "tarmac",
+        "wr_overall_ms_by_class": {
+          "83": 491213,
+          "91": 441032
+        }
+      },
+      "12": {
+        "anchor_track_model_id": 485,
+        "surface": "mixed",
+        "wr_overall_ms_by_class": {
+          "83": 511679,
+          "91": 465628
+        }
+      },
+      "15": {
+        "anchor_track_model_id": 529,
+        "surface": "gravel",
+        "wr_overall_ms_by_class": {
+          "83": 487680,
+          "91": 448666
+        }
+      }
+    },
+    "condition_time_factor": {
+      "tarmac": {"dry": 1.0, "wet": 1.08, "severe": 1.13},
+      "gravel": {"dry": 1.0, "wet": 1.04, "severe": 1.08},
+      "snow": {"dry": 1.0, "wet": 1.03, "severe": 1.07},
+      "mixed": {"dry": 1.0, "wet": 1.05, "severe": 1.09}
+    },
+    "weather_id_condition": {
+      "0": "dry",
+      "1": "dry",
+      "2": "wet",
+      "3": "severe",
+      "4": "wet",
+      "5": "wet",
+      "6": "wet"
+    },
+    "lighting_id_factor": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.01,
+      "3": 1.03,
+      "4": 1.02,
+      "5": 1.02
+    }
+  },
+  "reviewed_targets": [
+    {
+      "track_model_id": 441,
+      "vehicle_class_id": 77,
+      "overall_ms": 193920,
+      "standard_reference_ms": 202000,
+      "challenge_factor": 0.96,
+      "status": "live_checked_nonclean_repeats_pending_clean_calibration",
+      "confidence": "medium-low",
+      "provenance": "demanding live target selected after four same-driver finishes 207308, 204891, 202991 and 198992 ms; latest controlled repeats had reported incidents and zero penalties; 193920 is the explicit 0.96 challenge factor applied to the 202000 standard reference; not a historical Community Delta"
+    },
+    {
+      "track_model_id": 441,
+      "vehicle_class_id": 69,
+      "overall_ms": 222222,
+      "standard_reference_ms": 231482,
+      "challenge_factor": 0.96,
+      "status": "single_nonclean_live_check_recalibrated_pending_repeat",
+      "confidence": "low",
+      "provenance": "experimental demanding target; class69 handling proxy revised after a 232074 ms non-clean average-driver Mini run beat the former240000 target; 0.96 challenge factor applied to revised231482 ms standard estimate; earlier256023 ms finish had a reported13s penalty and unresolved inclusion semantics"
+    },
+    {
+      "track_model_id": 441,
+      "vehicle_class_id": 73,
+      "overall_ms": 182724,
+      "standard_reference_ms": 190338,
+      "challenge_factor": 0.96,
+      "status": "penalized_live_check_pending_clean_repeat",
+      "confidence": "low",
+      "provenance": "experimental demanding target; 0.96 challenge factor applied to190338 ms standard estimate; user submitted209258 ms including confirmed15000 ms penalty and estimated clean potential near189258 ms"
+    },
+    {
+      "track_model_id": 439,
+      "vehicle_class_id": 77,
+      "overall_ms": 173017,
+      "standard_reference_ms": 180226,
+      "challenge_factor": 0.96,
+      "status": "model_v2_demanding_target_after_clean_fit",
+      "confidence": "medium-low",
+      "provenance": "model v2 demanding target; clean180226 ms average-driver finish defines low-confidence regional residual; earlier196042 ms finish had crashes/mistakes"
+    },
+    {
+      "track_model_id": 497,
+      "vehicle_class_id": 77,
+      "overall_ms": 166441,
+      "standard_reference_ms": 173376,
+      "challenge_factor": 0.96,
+      "status": "model_v2_demanding_target_after_half_weight_fit",
+      "confidence": "low",
+      "provenance": "model v2 demanding target;173376 ms clean run included reported3s mistake and defines a half-weight Germany residual"
+    },
+    {
+      "track_model_id": 463,
+      "vehicle_class_id": 77,
+      "overall_ms": 182632,
+      "standard_reference_ms": 190241,
+      "challenge_factor": 0.96,
+      "status": "model_v2_demanding_target_after_penalty_free_fit",
+      "confidence": "low",
+      "provenance": "model v2 demanding target;205242 ms included confirmed15000 ms penalty, so190242 ms penalty-free component defines low-confidence Greece residual; additional incident estimate remains subjective"
+    },
+    {
+      "track_model_id": 527,
+      "vehicle_class_id": 77,
+      "overall_ms": 153498,
+      "standard_reference_ms": 159893,
+      "challenge_factor": 0.96,
+      "status": "model_v2_demanding_target_after_nonclean_fit",
+      "confidence": "low",
+      "provenance": "model v2 demanding target;159893 ms run with reported15s mistakes defines a deliberately conservative low-confidence Sweden residual"
+    },
+    {
+      "track_model_id": 513,
+      "vehicle_class_id": 77,
+      "overall_ms": 218858,
+      "standard_reference_ms": 227977,
+      "challenge_factor": 0.96,
+      "status": "model_v2_demanding_target_after_failed_holdout",
+      "confidence": "low",
+      "provenance": "model v2 demanding target; pre-calibration holdout failed at21.18% error; Finland residual later derived from Iso and Kakaristo geometric-mean residual"
+    },
+    {
+      "track_model_id": 511,
+      "vehicle_class_id": 77,
+      "overall_ms": 439984,
+      "standard_reference_ms": 458316,
+      "challenge_factor": 0.96,
+      "status": "model_v2_demanding_target_after_failed_holdout",
+      "confidence": "low",
+      "provenance": "model v2 demanding target; pre-calibration holdout failed at19.92% error; Finland residual later derived from Iso and Kakaristo geometric-mean residual; exact captured result460714 ms"
+    }
+  ],
+  "observations": [
+    {"track_model_id": 441, "vehicle_class_id": 77, "car": "Subaru Impreza 2001", "overall_ms": 207308, "quality": "unknown", "penalty_ms": null},
+    {"track_model_id": 441, "vehicle_class_id": 77, "car": "Subaru Impreza 2001", "overall_ms": 204891, "quality": "imperfect", "penalty_ms": null},
+    {"track_model_id": 441, "vehicle_class_id": 69, "car": "Mini Cooper S", "overall_ms": 256023, "quality": "penalized", "penalty_ms": 13000, "penalty_inclusion": "unverified"},
+    {"track_model_id": 439, "vehicle_class_id": 77, "car": "Subaru Impreza 2001", "overall_ms": 196042, "quality": "crashes_or_mistakes", "penalty_ms": null},
+    {
+      "track_model_id": 441,
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "event_id": 127,
+      "overall_ms": 202991,
+      "quality": "nonclean_reported_incidents",
+      "penalty_ms": 0,
+      "minor_incidents_reported": "3-4",
+      "medium_incidents_reported": 2,
+      "crashes_reported": 0,
+      "subjective_loss_range_ms": [7000, 16000],
+      "setup": "no setup changes",
+      "driver_self_assessment": "approximately average",
+      "fit_eligible": false
+    },
+    {
+      "track_model_id": 441,
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "event_id": 128,
+      "overall_ms": 198992,
+      "quality": "nonclean_reported_incidents",
+      "penalty_ms": 0,
+      "minor_incidents_reported": 0,
+      "medium_incidents_reported": 2,
+      "crashes_reported": 0,
+      "subjective_loss_range_ms": [4000, 8000],
+      "setup": "no setup changes",
+      "driver_self_assessment": "approximately average",
+      "fit_eligible": false
+    },
+    {
+      "track_model_id": 441,
+      "vehicle_class_id": 69,
+      "car": "Mini Cooper S",
+      "event_id": 129,
+      "overall_ms": 232074,
+      "quality": "nonclean_reported_incidents",
+      "penalty_ms": null,
+      "penalty_note": "no penalty value reported",
+      "incidents_reported": "two smaller incidents, each described as losing a few seconds",
+      "setup": "no setup changes",
+      "driver_familiarity": "somewhat familiar",
+      "driver_self_assessment": "approximately average",
+      "fit_eligible": false
+    },
+    {
+      "track_model_id": 441,
+      "vehicle_class_id": 73,
+      "car": "Lancia Delta S4",
+      "event_id": 130,
+      "overall_ms": 209258,
+      "quality": "penalized_nonclean_unfamiliar_car",
+      "penalty_ms": 15000,
+      "penalty_inclusion": "included_in_overall_user_confirmed",
+      "penalty_free_component_ms": 194258,
+      "incidents_reported": "a few minor incidents",
+      "subjective_clean_improvement_ms": 20000,
+      "subjective_clean_improvement_note": "driver was quite confident a clean run could be about20s faster",
+      "setup": "no setup changes",
+      "driver_familiarity": "not used to this car; more familiar with Impreza and somewhat more familiar with Mini",
+      "driver_self_assessment": "approximately average",
+      "fit_eligible": false
+    },
+    {
+      "track_model_id": 439,
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "event_id": 584,
+      "overall_ms": 180226,
+      "observed_split_times_ms": [49577, 42474, 38012, 50178],
+      "observed_split_sum_minus_overall_ms": 15,
+      "quality": "clean_decent_pace",
+      "penalty_ms": null,
+      "penalty_note": "no penalty reported; driver described the run as clean",
+      "pace_note": "driver stated it could definitely be done faster",
+      "setup": "no setup changes",
+      "using_assists": false,
+      "using_wheel": false,
+      "upgrade_level_telemetry": 5,
+      "driver_self_assessment": "approximately average",
+      "fit_eligible": true,
+      "fit_weight": 1.0,
+      "capture_provenance": ["20260919-150738-1789823258507891500.json", "20260919-150749-1789823269417075600.json"]
+    },
+    {
+      "track_model_id": 497,
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "event_id": 585,
+      "overall_ms": 173376,
+      "observed_split_times_ms": [43705, 40928, 48958, 39800],
+      "observed_split_sum_minus_overall_ms": 15,
+      "quality": "clean_with_reported_pace_mistake",
+      "penalty_ms": null,
+      "penalty_note": "no penalty reported; driver described the run as clean",
+      "subjective_loss_ms": 3000,
+      "pace_note": "driver reported about3s lost to a mistake and said overall pace could be higher",
+      "setup": "no setup changes",
+      "using_assists": false,
+      "using_wheel": false,
+      "upgrade_level_telemetry": 5,
+      "driver_self_assessment": "approximately average",
+      "fit_eligible": true,
+      "fit_weight": 0.5,
+      "capture_provenance": ["20260919-151846-1789823926049486700.json", "20260919-152002-1789824002338883000.json"]
+    },
+    {
+      "track_model_id": 463,
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "event_id": 586,
+      "overall_ms": 205242,
+      "observed_split_times_ms": [40151, 55376, 43825, 65893],
+      "observed_split_sum_minus_overall_ms": 3,
+      "quality": "penalized_with_additional_incident",
+      "penalty_ms": 15000,
+      "penalty_inclusion": "included_in_overall_user_confirmed",
+      "penalty_free_component_ms": 190242,
+      "subjective_additional_loss_ms": 5000,
+      "pace_note": "otherwise fairly clean",
+      "setup": "no setup changes",
+      "using_assists": false,
+      "using_wheel": false,
+      "fit_eligible": true,
+      "fit_value_ms": 190242,
+      "fit_weight": 0.75,
+      "capture_provenance": ["20260921-234607-1790027167494196200.json", "20260921-234719-1790027239835917800.json"]
+    },
+    {
+      "track_model_id": 527,
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "event_id": 587,
+      "overall_ms": 159893,
+      "observed_split_times_ms": [38227, 41951, 39355, 40375],
+      "observed_split_sum_minus_overall_ms": 15,
+      "quality": "nonclean_slow_pace",
+      "penalty_ms": 0,
+      "subjective_loss_ms": 15000,
+      "pace_note": "driver described a sort of slow run and said pace could be higher",
+      "setup": "no setup changes",
+      "using_assists": false,
+      "using_wheel": false,
+      "fit_eligible": true,
+      "fit_value_ms": 159893,
+      "fit_weight": 0.5,
+      "capture_provenance": ["20260921-235222-1790027542047693500.json", "20260921-235328-1790027608292684400.json"]
+    },
+    {
+      "track_model_id": 513,
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "event_id": 588,
+      "stage_id": 1,
+      "overall_ms": 226790,
+      "observed_split_times_ms": [53350, 55775, 60136, 57537],
+      "observed_split_sum_minus_overall_ms": 8,
+      "quality": "nonclean_holdout",
+      "penalty_ms": 0,
+      "subjective_loss_ms": 15000,
+      "pace_note": "otherwise fairly clean with okay pace",
+      "setup": "no setup changes",
+      "using_assists": false,
+      "using_wheel": false,
+      "fit_eligible": false,
+      "holdout_evaluation": "pre-calibration standard prediction was21.18% slower than observed; failed10% maximum-error gate",
+      "capture_provenance": ["20260921-235857-1790027937191493300.json", "20260921-235945-1790027985838229400.json"]
+    },
+    {
+      "track_model_id": 511,
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "event_id": 588,
+      "stage_id": 2,
+      "overall_ms": 460714,
+      "user_reported_time_text": "07:40.17",
+      "observed_split_times_ms": [54472, 54576, 54328, 56670, 62411, 56697, 53578, 67986],
+      "observed_split_sum_minus_overall_ms": 4,
+      "quality": "spin_holdout",
+      "penalty_ms": 0,
+      "subjective_loss_range_ms": [5000, 6000],
+      "pace_note": "otherwise clean; okay but not maximum pace",
+      "setup": "no setup changes",
+      "using_assists": false,
+      "using_wheel": false,
+      "fit_eligible": false,
+      "holdout_evaluation": "pre-calibration standard prediction was19.92% slower than observed; failed10% maximum-error gate",
+      "capture_note": "durable result store and two independent raw captures agree on460714 ms; used instead of abbreviated user time text",
+      "capture_provenance": ["20260922-001112-1790028672953772600.json", "20260922-001225-1790028745560283000.json"]
+    }
+  ]
+}

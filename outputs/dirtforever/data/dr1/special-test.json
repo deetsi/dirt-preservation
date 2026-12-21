@@ -1,0 +1,83 @@
+{
+  "status": "intentional-finish-test",
+  "notes": "Opt-in Special Events slot3 pilot. Static title routing confirmed; entry and completion unverified.",
+  "intendedStage": "Pant Mawr, Wales; Midday / Cloudy; Subaru Impreza 2001",
+  "EventMeta": {
+    "EventId": 12,
+    "Name": "DR1 Special Rally Test",
+    "PromoEventAd": "",
+    "TextureString": "",
+    "GameModeId": 27,
+    "ExpiryTime": 1893456000,
+    "UnlockEventId": -1,
+    "EventType": 3,
+    "SponsorIDs": [],
+    "EventStatus": 0,
+    "EventRestart": true,
+    "StageRestart": true,
+    "EventCompType": 0,
+    "GameOptions": 3
+  },
+  "StageData": {
+    "CountryDBID": 2,
+    "TotalStages": 1,
+    "AvailableStages": 1,
+    "Stages": [
+      {
+        "StageId": 1,
+        "TrackModelId": 439,
+        "TimeOfDayId": 3,
+        "WeatherId": 2,
+        "HasServiceArea": true,
+        "StageBest": 0,
+        "Difficulty": 0,
+        "HeatLaps": 0,
+        "SemiLaps": 0,
+        "FinalLaps": 0,
+        "TargetTime": {
+          "OverallTime": 0,
+          "Split1": 0,
+          "Split2": 0,
+          "Split3": 0,
+          "Split4": 0,
+          "Split5": 0,
+          "Split6": 0,
+          "Split7": 0,
+          "Split8": 0,
+          "Split9": 0,
+          "Split10": 0
+        },
+        "GameOptions": 0
+      }
+    ]
+  },
+  "Restrictions": {
+    "VehicleIDs": [
+      490
+    ],
+    "VehicleClassIDs": [],
+    "MftrCountryIDs": [],
+    "DriveTrainIDs": [],
+    "ManufacturerIDs": [],
+    "MaxBHP": 0
+  },
+  "Rewards": {
+    "TierRewards": []
+  },
+  "sourceEvidence": "../../DR1-special-events-research.md",
+  "testPolicy": "Verify Special Events tile and stage entry. No new delta target or reward settlement. Do not replace active Monthly.",
+  "stagePlan": [
+    {
+      "stage": 1,
+      "name": "Pant Mawr",
+      "track_model_id": 439,
+      "country_raw_id": 4,
+      "region_raw_id": 3,
+      "native_location_enum": 1,
+      "weather_db_id": 2,
+      "lighting_type_id": 2,
+      "WeatherId": 2,
+      "TimeOfDayId": 3
+    }
+  ]
+}

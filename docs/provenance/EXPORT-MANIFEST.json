@@ -1,0 +1,1952 @@
+{
+  "upstream": "https://github.com/winrid/dirtforever",
+  "upstreamCommit": "2a3f1895aa41401714f3bdc89116b334f7af0773",
+  "files": [
+    {
+      "path": "outputs/dirtforever/.gitignore",
+      "sha256": "a2e072450c59cdfcf9d500e90061f541b06a459801f4ca65a82a9b47ebc352a7"
+    },
+    {
+      "path": "outputs/dirtforever/HANDOFF.md",
+      "sha256": "c3ab39ad72c2c9c3a4398357b55c2ac16382888a140e97cf1d6bc9c9fdbdab01"
+    },
+    {
+      "path": "outputs/dirtforever/PENDING_VERIFICATION.txt",
+      "sha256": "8c2964868ef9fb73c0648dd56570995aecd9d23dc36f5fade835c97a6586100d"
+    },
+    {
+      "path": "outputs/dirtforever/README.md",
+      "sha256": "88d35d8261349121f501af82f3115b8ebbfab4b347320e53ed1eb48e9e92c121"
+    },
+    {
+      "path": "outputs/dirtforever/VERSION",
+      "sha256": "6ad9613a455798d6d92e5f5f390ab4baa70596bc869ed6b17f5cdd2b28635f06"
+    },
+    {
+      "path": "outputs/dirtforever/build.sh",
+      "sha256": "d595963881755796676f50721e63d9a8120e0a3d24746c9fef7cd00d52bbc5bb"
+    },
+    {
+      "path": "outputs/dirtforever/build_exe.py",
+      "sha256": "a2c04efac9cb2d2148e618ac599f8ebb2faf842fce7c39a466bac68b920e64af"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/README.md",
+      "sha256": "d9d6988d0bf7ab8ee79d8b4aad8fafccd2ac90082f5bb15f928631d252169ce4"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/condition-id-evidence.json",
+      "sha256": "ff77a0350f9b36baab7ae41636d740ca6115af8a1d25c68651941b3792367b34"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/country-conversion-evidence.json",
+      "sha256": "423c34868e0bb49078fad5b695c12142782760e45bfc3e55ff42f3961f8b0785"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/delta-settings.draft.json",
+      "sha256": "3479a9eeba311ccc8d6b5919371e22c954571caf836665c0654e7dd1bee12809"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/stage-441-country-evidence.json",
+      "sha256": "0c1855440413ca9a2033233100f9d1233fd277a301bebc69feede05d053b309d"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/stage-441-evidence.json",
+      "sha256": "75e23917d605de2e3dd205621b00a232668cfe09536bd9c8cf14f1045894480e"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/stage-441-selected-state.json",
+      "sha256": "f52b57debe2e90063404119e8ddfe71ed476aa70e2fef2c7533939f0a7a55896"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/stage-444-evidence.json",
+      "sha256": "7109564681b3975e5bc616af54506151e295e11479559bf6e2006d20ce63ea25"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/test-event-id1-before-reentry.json",
+      "sha256": "69d8472ef230cb7fcad063131ffeb0417a57d1e302599d32c4603e0e6d7ff62d"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/test-event-id2-before-reentry.json",
+      "sha256": "a553700b091fd7bf8a10130353156ce8ee947e26eb065d619bac6fa4f4375052"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/test-event-id3-before-delta.json",
+      "sha256": "cc64fc6ef433293cd62cf28d0ecb5dc7a8245795db302293e48a965ed758e13f"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/test-event-id4-before-finish.json",
+      "sha256": "b529940c84fae0e29817165777fe0aa876035b022ff8ecb634ec7bb6ab833d99"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/test-event-id5-success.json",
+      "sha256": "9506b77f082fd1dba42458a3774ea2277618f2f7d5113432c3b04d4f1c76acf1"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/test-event.draft.json",
+      "sha256": "56c176bef9281632a0b5a0e9d8152e9b980981e16c02c671f5911c6c911d2327"
+    },
+    {
+      "path": "outputs/dirtforever/data/dr1/test-event.json",
+      "sha256": "1df64a5c9495196340ee996125e477a2eabcaca2dbab5b0c62e78ad2d3d54507"
+    },
+    {
+      "path": "outputs/dirtforever/data/verified/condition_labels.json",
+      "sha256": "70886ed19225aa54d923df60b7d5bc41e0d3c3e2c346503ce1766d8fe5e689ac"
+    },
+    {
+      "path": "outputs/dirtforever/data/verified/conditions_by_location.json",
+      "sha256": "9fe855a720056d3936f71cad671f362fcf3fdbcec340b41ebcae529b2969d086"
+    },
+    {
+      "path": "outputs/dirtforever/data/verified/resolved_ids.json",
+      "sha256": "6581495ea67dde02a51c65ce3f6b0691ee63be5616c9708a90c5963db1cd9bcf"
+    },
+    {
+      "path": "outputs/dirtforever/data/verified/rx_track_ids.json",
+      "sha256": "1099dea879ab6bffd6e78ee1e691cd31a2fc59d8526a33d9c6e7310311d64687"
+    },
+    {
+      "path": "outputs/dirtforever/dirtforever-web.service",
+      "sha256": "0c9421d998d6017cca4ae1042bbf2a1fae901d32049e90d9b9904b4eb1ea9e76"
+    },
+    {
+      "path": "outputs/dirtforever/dirtforever.py",
+      "sha256": "6bae1c10fc3ab9cc9ee37242a5e62c490be183eeee1eae7c1991b70d22ea3f05"
+    },
+    {
+      "path": "outputs/dirtforever/dr1server/__init__.py",
+      "sha256": "8b5ded7532cb1a847029f3fff91e05d7aabd10b3daf38dfa32d4f6b6b8f7ddcc"
+    },
+    {
+      "path": "outputs/dirtforever/dr1server/delta.py",
+      "sha256": "0f6eef15296e2a9a5087f82a762315c5b56632e25443f8ecba77e14175c9e147"
+    },
+    {
+      "path": "outputs/dirtforever/dr1server/events.py",
+      "sha256": "6a32fa2a8fc248d05f577778a60587784e9eeac4a318f7f07b91a8dc3fa4c677"
+    },
+    {
+      "path": "outputs/dirtforever/dr1server/leaderboard.py",
+      "sha256": "9fa02edfa0c26b9e4c837f1d1d7b25f3fa95ff78b9b467853fc00055e288eb5a"
+    },
+    {
+      "path": "outputs/dirtforever/dr1server/server.py",
+      "sha256": "080c3dcb1a417f9544281b29b7ed2fd319d3c78f44956dd3411f8150f5d626b1"
+    },
+    {
+      "path": "outputs/dirtforever/dr1server/submissions.py",
+      "sha256": "7915f9f55da233c07f4274eb3848139dc072dd9a90f7a998106b41aae70c4559"
+    },
+    {
+      "path": "outputs/dirtforever/dr2server/__init__.py",
+      "sha256": "7aaacd46e738e10b30d9f80b3ff835fc5e7807443ad24ab24ba2b0b7b2e2f3cc"
+    },
+    {
+      "path": "outputs/dirtforever/dr2server/account_store.py",
+      "sha256": "019aeee7c9c79a6bfe68445588bff0553e4fd80aee12c046ae0e452ebf5652f3"
+    },
+    {
+      "path": "outputs/dirtforever/dr2server/api_client.py",
+      "sha256": "eab7b8a2f079dc878b94eeea81502510c77990045fe3c534c8aaf6263cc4ee8b"
+    },
+    {
+      "path": "outputs/dirtforever/dr2server/dispatcher.py",
+      "sha256": "aaf0509d51ea87efcdbfd1ecb18fe5e0d0d0ebb9b5e805d1618c423ac3ae2013"
+    },
+    {
+      "path": "outputs/dirtforever/dr2server/egonet.py",
+      "sha256": "d512e7363f1e80eae59c96788dae55f273ca3c2bd8bdcef8699461c81d0034b6"
+    },
+    {
+      "path": "outputs/dirtforever/dr2server/game_data.py",
+      "sha256": "84269ac86c19178769cf5061c9f22efb8d4d12773862e18d42b0f0a6899218d7"
+    },
+    {
+      "path": "outputs/dirtforever/dr2server/http_body.py",
+      "sha256": "8dd7841c0a36bddd795da35bce39537134fb09e3d02b78fbddacff003c996d17"
+    },
+    {
+      "path": "outputs/dirtforever/dr2server/httpd.py",
+      "sha256": "a6346cff088d3570156ee0d4c4d24b72397925f21b9c2b713dad839ec8c1a261"
+    },
+    {
+      "path": "outputs/dirtforever/dr2server/models.py",
+      "sha256": "111879378121c0ed033ac1807ea13c8010cee5d4643f3ad4f37539521a000199"
+    },
+    {
+      "path": "outputs/dirtforever/dr2server/streaming.py",
+      "sha256": "5f6a6ce5c1dc17e872e1e62970d86ba3ff408c6eac76bd0210f537d4badfebdf"
+    },
+    {
+      "path": "outputs/dirtforever/dr2server/tuning.py",
+      "sha256": "dc0cc047dd3682fe36acc34efb6faa61460b9f5c5be316b41060ab11087d536b"
+    },
+    {
+      "path": "outputs/dirtforever/icon.ico",
+      "sha256": "4c72659a29da98aaf552faed53914b287f753f2cd95495db5c596e2dca5003fe"
+    },
+    {
+      "path": "outputs/dirtforever/notes/DR1-COMPATIBILITY.md",
+      "sha256": "b7bbc1ae52d55d1008e0f96c0f41e85068d1d1b920411f274a12262eb4decee4"
+    },
+    {
+      "path": "outputs/dirtforever/notes/classes.txt",
+      "sha256": "d76685f4572e6ee339096eb234d681c1c8352276b17eb915bd89b05b714ae50f"
+    },
+    {
+      "path": "outputs/dirtforever/notes/conditions.txt",
+      "sha256": "562a77a7ae22fe1bb05561df5f820282d4e199b7d5469ee234068f35aefedae1"
+    },
+    {
+      "path": "outputs/dirtforever/notes/how_to_control_game.md",
+      "sha256": "9469352ee4ba4542bf7a9bef50435f00f0f2247a56248913e5e004035ba50d9e"
+    },
+    {
+      "path": "outputs/dirtforever/notes/locations.txt",
+      "sha256": "85a8ed41194e1d277ae6a8950a1d4cf0f9fbf6573a14e61e92c8d7d2490a548e"
+    },
+    {
+      "path": "outputs/dirtforever/notes/protocol_notes.md",
+      "sha256": "5ad94fafb8e7f8184fa526fcdae09a9d267f637619dfc8a81d0233134c95bdfe"
+    },
+    {
+      "path": "outputs/dirtforever/pyproject.toml",
+      "sha256": "355466851f6b3eb40489a6a86e269d792242914646380293095e006c2ee48f3c"
+    },
+    {
+      "path": "outputs/dirtforever/run.sh",
+      "sha256": "d5fa1f9bdf380a76195830ff0c016d0fd7e1771684623d5c2f4878580425268c"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/_apply_probed_labels.py",
+      "sha256": "e7ab90a4f50f780dcd21ff3ae77a54270c1f8848dd0a8294d3c1a62bd178526a"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/_audit_conditions.py",
+      "sha256": "a59a42da2b1d3bef5154ee1c9a60d8b7d0bcee595729ed0a7da9ff8a51158e42"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/_build_conditions_table.py",
+      "sha256": "7c6e574ab680e18c0187b51e7219882e10733b94815891cb4a6ca754713c0678"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/_check_weak.py",
+      "sha256": "0eee793da8986268231e3b0961cfba7ce62690b1d91a748b0bd8fcfe49c89692"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/_loc_name_map.json",
+      "sha256": "99cf222402aff158d1e666bb3095e9acc293ede0495eb4c55ee86893d8beb3e1"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/_print_twins.py",
+      "sha256": "590e8006fa6c9c5415e6ecb36ccec7fd109cb8a5221005c79b4c94068f5cfc4c"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/_resolve_all_conditions.py",
+      "sha256": "5fd00e5686e5b87e088ce028b25e61424a9a06708994224ec49e64759ac1bc15"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/_resolve_location_ids.py",
+      "sha256": "da217af92b8c45c4f936e9801156ef002eab9825ba9cfac2ec7d998b4773ed2f"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/_resolve_twins.py",
+      "sha256": "17ed7f2d866a973b77a5c60066d1d6849dc7c657f7ad3e5d14d67449829dcc01"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/_twin_hypothesis.py",
+      "sha256": "d2468338a52b4b769d38af679db2829bbcc2fad0bb7a1f6b60af2ed39c67af39"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/_twin_test_plan.py",
+      "sha256": "84ed789358febc763cc62dcb55de83abd0e74a3725f4c3bef9c2ecb1a2fa1c43"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/ahi_devices.txt",
+      "sha256": "bb970584bab3f435409e7d734095ce4c0d6a23332000fd762e18fad44b9ef085"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/apply_track_refactor.py",
+      "sha256": "622333e5e1b842da8d8d466b0fb036fa3ea61b5487ecf8fa7e6226d3ba193dcb"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/backfill_tt_vclass.py",
+      "sha256": "c19e8d5b11abac2cfd1ea130ab367b898cef2dc5dd76ae69f8f3996b034d6635"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/build_batch3.py",
+      "sha256": "27e8f79ce99e95ea41c6f0de2e90bec1f0a41e139239c0330819e750f6d963c1"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/build_batch5.py",
+      "sha256": "caa783c69c6255866dc27d8adaa5c7fbbf28457e08056361366d7472226dede0"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/crop.py",
+      "sha256": "41ad7764fe99b2d3df8662f20bb2965be643c1aebbc782026306fa1894602533"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/dr2_control.ahk",
+      "sha256": "c46a013af6cedda497a6b86adb6e1b74fc59c879c55f0aa8109e4c1846c23b61"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/dump_ahi_devices.ahk",
+      "sha256": "052d53866e74ea98f6b0b69b946a2ca63dad175469aa55574adb56e52b8d06ae"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/emit_new_tracks.py",
+      "sha256": "f1cfa9cde3d426206fb09847a8be703c83eb4d9d959f8243ca3724245484e94d"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/focus_game.ahk",
+      "sha256": "095eb5e58f0230e15cd8fcdfc831c43e2cb461f7a0581bac4fc500348d393ca8"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/gen_track_enum.py",
+      "sha256": "2cb7f7d4a0d7fa0cee391c1b98acc8d4ff2e9c52d6e92572b928e3e36aee711c"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/generate_dev_cert.py",
+      "sha256": "b66637d99fadce2daa730330f38aa5dce6450eec740bf116d4cd5502bf40165a"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/install_dev_cert.ps1",
+      "sha256": "9d3b06403e084322ff48c470591f56310ef66f6d7203fd38061dc42d293e57ba"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/install_pyinstaller_from_source.py",
+      "sha256": "65695eb37225793166b083d210ca83f3151b15ef161a39a2e049b6c70e87844e"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/latest_tt.py",
+      "sha256": "47259df6f7d0bcb0f6ea57422cf3683bdb30fad803223494ec441e8bbd6165c5"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/locid_brute_force.py",
+      "sha256": "2b8f978bbab86d7ddafd314655e1ac91278e21fe00d54e97e505384eeb5ebb37"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/locid_post_ocr.py",
+      "sha256": "3a664996a0178495fb8cf6a644e4b5fd83a11998caac8b32beada653b9c52b1f"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/merge_probes.py",
+      "sha256": "8bc8136405dd139f4dd935ce5115fb68a6c4b0e3db82cf8f6a870a9eb0f12084"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/probe_all_conditions.py",
+      "sha256": "e7e897486473ee9beef6b88bb20bff7da9f9b633010d9c0dcccd1a41afe2870a"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/probe_condition_labels.py",
+      "sha256": "ddfb5ce3e7b596f06b68c17715455d177a0088546e04926b67ca49c203228f86"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/probe_header_loop.py",
+      "sha256": "6a1916d3c72114a8e74d8ecbb27dd46c9769e91554f0d881876d6f6c677c62ce"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/probe_loop.py",
+      "sha256": "4d5b34cd1ba2da22c85d3aa3646261328d71f529b492d75634e7d1cb52e7d7ae"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/probe_tt_conditions.py",
+      "sha256": "2499ab664b84747a3877ea07595a4abb7ac836025d23a36992a676883be9d2bd"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/probe_twin_lighting.py",
+      "sha256": "9510df26af2c9d052656635607464d674305681ee87504322299565d0ffdb931"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/remove_windows_redirect.ps1",
+      "sha256": "da37bd0e841ecc9bef7861c6368f6fbda9252d6bce2d19585eee6971783c4e11"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/run_ahi_probe.ps1",
+      "sha256": "91657ad57e98b57833af6771bb63b4bca30f6821851b955f3a4b593a97e8e769"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/run_game_flow.ps1",
+      "sha256": "3c6fea6f80f3a18643ac9e7a4a21083aa0fa93ec10bbcb28b1f173d4d5115574"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/run_server_debug.sh",
+      "sha256": "7c913b419ca96673c1389fa867998b958097ca99a4213f1688b2d9c2fcb75fb7"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/rx_tt_probe.py",
+      "sha256": "4d1156413042d3368a8cdf1fecbff798587c61c82db049e1ecf0682ff7aba755"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/rxshot.sh",
+      "sha256": "39652d4d90b4c91917bb337ded79adf0fadd59250880120e38168f0bdb15b640"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/sanitize_test_captures.py",
+      "sha256": "e8c1647c256bef18c63655258118fc77fed8358f697318b53f172b49175657f8"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/send_key.ahk",
+      "sha256": "53b0625aa1f4cf6ad85b11607313ee7f4f3ccb20296a2d64fc88b31a8b041527"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/setup_windows_redirect.ps1",
+      "sha256": "9b496e6bdf6ee4421897de2bd7f1d1e7ea96fbf1d2162b2408573f470fae8994"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/shot.sh",
+      "sha256": "cff0e8a7cbd240cc1bafc104030173cc1f24aeaf5d197d318d2acc3361b253e1"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/tt_map_all.py",
+      "sha256": "aa8bc4175561f7324eaa2c62ceace5bb8a3cd002a792570d19aeac264047b2c2"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/tt_smart_probe.py",
+      "sha256": "1052988b79c87620698249227eafed1d5cc3c75f3abeef0e3ffcc407ddf13cf0"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/tt_track_cycle.py",
+      "sha256": "05f50ae38ed951441fa357a0272647e1ebefc0e09f811dd92a43cfa651c87d64"
+    },
+    {
+      "path": "outputs/dirtforever/scripts/watch_testing.py",
+      "sha256": "57e9a52c48996f041f5febdd1fccde90e550055ad5c62292990127036749759f"
+    },
+    {
+      "path": "outputs/dirtforever/server.py",
+      "sha256": "f6d481e1a448382fbacfddd48b3a360a9b0446fd22aa27fa565c86ecd0bdca32"
+    },
+    {
+      "path": "outputs/dirtforever/start.sh",
+      "sha256": "2d43c79a434bcec94d48afd830eeff99216eed2bd93d5b846b7b4b7c1f8bfea1"
+    },
+    {
+      "path": "outputs/dirtforever/tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "outputs/dirtforever/tests/check_dr1_event.py",
+      "sha256": "3e001dc43f88ffee3115e0b028ccd524e9b1e53e20e539b516527823f4b9ca6d"
+    },
+    {
+      "path": "outputs/dirtforever/tests/conftest.py",
+      "sha256": "1a55171edf001c10b3c9e538699e7676f6c08b147b18ee077fdb2098db2323e7"
+    },
+    {
+      "path": "outputs/dirtforever/tests/fixtures/dr1/README.md",
+      "sha256": "45407fcb06874493914af376ca00e57da73986db5872acf127626596fea44b2b"
+    },
+    {
+      "path": "outputs/dirtforever/tests/fixtures/dr1/dr2-version-reference.bin",
+      "sha256": "f1e57ed433cec85c67090990d7500904e201ad690f7618aaf7c4c4a30568f37c"
+    },
+    {
+      "path": "outputs/dirtforever/tests/fixtures/dr1/get-current-version.bin",
+      "sha256": "c685526f66a174287fcc5c41746a1a680fdc9fadefb0279e570bbc7203634af6"
+    },
+    {
+      "path": "outputs/dirtforever/tests/fixtures/dr1/get-current-version.chunked.bin",
+      "sha256": "3aebc0d407f59e8cc279a8e669aee8a5e6756caf020f3ff654cde9b971976703"
+    },
+    {
+      "path": "outputs/dirtforever/tests/integration_admin_helper_exe.py",
+      "sha256": "881af421013a275f5ddc5b684d2d14692adb2604b141af65661681fd579d2f10"
+    },
+    {
+      "path": "outputs/dirtforever/tests/normalize.py",
+      "sha256": "859ef6b6e01957f9f51851c84d90158350b96f99627786d6e53936429910cae8"
+    },
+    {
+      "path": "outputs/dirtforever/tests/replay.py",
+      "sha256": "9582dd550fb8a804e4f185d5d309d75c5e8750f0e6d34f99be196a29be568339"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshot.py",
+      "sha256": "1cc2f60c6029ecbb630546fe1fec4e2ec20d95b2b0cbd5527762ec3420c25fc4"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-205421-1777856061915950157.json",
+      "sha256": "a8784e21d318b0c3fbaa1e898667870c581d0e6be3d7abea216f76114e1e3edc"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-205422-1777856062964941769.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-205442-1777856082521844221.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-205512-1777856112524858187.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-205542-1777856142526855057.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-205612-1777856172526853721.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-205642-1777856202527850757.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-205712-1777856232526864941.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-205742-1777856262528948603.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-205812-1777856292530858432.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-205842-1777856322533845530.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-205912-1777856352535918222.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-205942-1777856382538847047.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210012-1777856412537858871.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210042-1777856442540847356.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210112-1777856472543849252.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210142-1777856502545878155.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210212-1777856532545890275.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210242-1777856562548880680.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210303-1777856583514768794.json",
+      "sha256": "fc4f829c004b12f1d2220ea22c3d48fba00f8ce69d40873b99867bbbea665158"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210304-1777856584498874714.json",
+      "sha256": "5e4505cd7347bdf8feb943a2afa33cb031862499105c242c168eb3ed7adf4e27"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210309-1777856589740877589.json",
+      "sha256": "5e4505cd7347bdf8feb943a2afa33cb031862499105c242c168eb3ed7adf4e27"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210312-1777856592549845463.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210312-1777856592790795216.json",
+      "sha256": "3e536827531b33de789c352614094d87151c4fe50c3315b4c9de9dea117c51ce"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210313-1777856593990941426.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210314-1777856594969927505.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210315-1777856595014878683.json",
+      "sha256": "e43f34a830b5e3c5636c0e26c6216b7cd12fedd9667f9307bab1a02af011f50c"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210315-1777856595063892351.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210315-1777856595146847977.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210342-1777856622549843437.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210412-1777856652556851420.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210434-1777856674246868669.json",
+      "sha256": "07a33831baefafed8fba008a3cfc332b97acfd4ae40b41b54d4c8685cb30fd38"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210435-1777856675300931233.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210442-1777856682557863724.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210512-1777856712559853162.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210542-1777856742560998807.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210612-1777856772561871738.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210642-1777856802564861606.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210712-1777856832566857080.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210742-1777856862567850167.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210812-1777856892569864603.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210842-1777856922570848679.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210912-1777856952571855398.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-210942-1777856982570853027.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211012-1777857012575851238.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211042-1777857042576850475.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211112-1777857072578862317.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211142-1777857102580874339.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211212-1777857132581851510.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211242-1777857162584853226.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211312-1777857192584860575.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211337-1777857217970878625.json",
+      "sha256": "fc4f829c004b12f1d2220ea22c3d48fba00f8ce69d40873b99867bbbea665158"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211338-1777857218841871171.json",
+      "sha256": "3b7e080770cfebf80ce6d8c0ec554dcc759545e5963d75a63255a62b8e123008"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211342-1777857222034990275.json",
+      "sha256": "51f8690defbdfb2e382e9758bfd281997fab787bc5b06588ae8dc8b01562a664"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211343-1777857223233958296.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211343-1777857223282899467.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211344-1777857224260905996.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211344-1777857224320866322.json",
+      "sha256": "e43f34a830b5e3c5636c0e26c6216b7cd12fedd9667f9307bab1a02af011f50c"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211344-1777857224368898943.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211344-1777857224451892008.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211412-1777857252587848784.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211442-1777857282589853760.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211459-1777857299403855023.json",
+      "sha256": "7a4e7818eff07433f83bbb85799f69439b2da0ea6896c9fa4b4b65381d2c4d9d"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211459-1777857299453840235.json",
+      "sha256": "7f9191a483b163a3372baff687840b5d5d64b2f80f694f8819793a9b499eac19"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211459-1777857299883835070.json",
+      "sha256": "3a654a0e53dfd00a87d5611b4e406629982e863e08832a47e6b1ec9719c1e5df"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211512-1777857312632861396.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211532-1777857332014847409.json",
+      "sha256": "b1b789f4b038097937980dd755f91df8fc9643b14393a9aabe46029ca45c8147"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211533-1777857333479856124.json",
+      "sha256": "3b7e080770cfebf80ce6d8c0ec554dcc759545e5963d75a63255a62b8e123008"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211535-1777857335440870144.json",
+      "sha256": "01b43df017f79d602e86a115da69e803fedc085ec72a911a91a1afe525d02005"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211538-1777857338195851518.json",
+      "sha256": "e0b48522ec12455a99afe09b592f122ff7738f58a84ac39951ba6b6e3f7a4d92"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211538-1777857338242869459.json",
+      "sha256": "c6ebc5d95be28320f54663abf3fba71a71912c7fef4f26f52f1eea3be2d00926"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211538-1777857338290861043.json",
+      "sha256": "d1be75b6d72b5b09b459b582f3e21a6ae98bbe316d893e5c01900be55745678f"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/20260503-211542-1777857342640844065.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/events-repairs-quit/_db_state.json",
+      "sha256": "fbfa809e93a3386cad94e4d0b6d124c679a41640c577a5bcda9b751411281500"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210030-1777597230370383657.json",
+      "sha256": "d1be75b6d72b5b09b459b582f3e21a6ae98bbe316d893e5c01900be55745678f"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210040-1777597240177360248.json",
+      "sha256": "74f205593a7c2bb766562ba1efa8c3bd697d5fac5c5c5f4dd955f524117bd7ea"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210040-1777597240259343724.json",
+      "sha256": "808ea66a858069f59acac231dce10d33c02ae90c63cd7114b4fb868725244da4"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210040-1777597240476337614.json",
+      "sha256": "7f9191a483b163a3372baff687840b5d5d64b2f80f694f8819793a9b499eac19"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210040-1777597240923337565.json",
+      "sha256": "695e754d09bc5c17e41a336bae0d9f6fefd47e7b030b568642ebf90aeeee38b3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210040-1777597240970355010.json",
+      "sha256": "32f2fb53be25ecdd74cebfb0ce730963bf5b27596930cc45e444a5e927174859"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210041-1777597241020391213.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210041-1777597241068339059.json",
+      "sha256": "96d6f720044e7cbd3f19c67035d0ee438d4f8d58e6fcd0c4b7ee78713c8e490c"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210041-1777597241117324106.json",
+      "sha256": "95b817cfc04b51fd4b2780ce2c0d3efcefc8d441294efb6207ace104187fba63"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210041-1777597241182339240.json",
+      "sha256": "d9973fb4109895e0951c715f5337005875f0fca137f22eecd675b1373e48716b"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210041-1777597241235321584.json",
+      "sha256": "c6ebc5d95be28320f54663abf3fba71a71912c7fef4f26f52f1eea3be2d00926"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210041-1777597241282312590.json",
+      "sha256": "da634c2970b66e975b5cfb24251334a2a2822f899cf273ccdd48a466858ee679"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210041-1777597241328382985.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210041-1777597241378312798.json",
+      "sha256": "e0b48522ec12455a99afe09b592f122ff7738f58a84ac39951ba6b6e3f7a4d92"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210041-1777597241427335696.json",
+      "sha256": "d1be75b6d72b5b09b459b582f3e21a6ae98bbe316d893e5c01900be55745678f"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210041-1777597241493345932.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210041-1777597241542339424.json",
+      "sha256": "7f9191a483b163a3372baff687840b5d5d64b2f80f694f8819793a9b499eac19"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210041-1777597241989371329.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210042-1777597242037335816.json",
+      "sha256": "e0b48522ec12455a99afe09b592f122ff7738f58a84ac39951ba6b6e3f7a4d92"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210043-1777597243217325862.json",
+      "sha256": "7a4e7818eff07433f83bbb85799f69439b2da0ea6896c9fa4b4b65381d2c4d9d"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210043-1777597243534330951.json",
+      "sha256": "97788ba0809b7faa9d2df427351f942266299074ed5b9c7c6da37a04c0c61784"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210058-1777597258193365789.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210128-1777597288195318790.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210158-1777597318196371616.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210200-1777597320109338261.json",
+      "sha256": "e0b48522ec12455a99afe09b592f122ff7738f58a84ac39951ba6b6e3f7a4d92"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210200-1777597320156343225.json",
+      "sha256": "c6ebc5d95be28320f54663abf3fba71a71912c7fef4f26f52f1eea3be2d00926"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210200-1777597320204353761.json",
+      "sha256": "d1be75b6d72b5b09b459b582f3e21a6ae98bbe316d893e5c01900be55745678f"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210202-1777597322063339446.json",
+      "sha256": "7a4e7818eff07433f83bbb85799f69439b2da0ea6896c9fa4b4b65381d2c4d9d"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210202-1777597322366348716.json",
+      "sha256": "97788ba0809b7faa9d2df427351f942266299074ed5b9c7c6da37a04c0c61784"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210209-1777597329795436070.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210209-1777597329841342210.json",
+      "sha256": "e43f34a830b5e3c5636c0e26c6216b7cd12fedd9667f9307bab1a02af011f50c"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210209-1777597329890427411.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210209-1777597329970403212.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210228-1777597348197500533.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210230-1777597350895415324.json",
+      "sha256": "cd7d2ebe0aed2e5bff5d95fad42674f0e7d9886ebdc87ae6f3e1d4d636981c42"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210231-1777597351555453702.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210258-1777597378198425357.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210328-1777597408202330255.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210358-1777597438203363194.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210428-1777597468202386264.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210458-1777597498205361326.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210528-1777597528206381718.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210558-1777597558207340348.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210628-1777597588208362854.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210658-1777597618212380200.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210728-1777597648213339305.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210758-1777597678215384819.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210828-1777597708215357320.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210858-1777597738218417085.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210928-1777597768218340923.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210931-1777597771649992329.json",
+      "sha256": "fc4f829c004b12f1d2220ea22c3d48fba00f8ce69d40873b99867bbbea665158"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210932-1777597772509338839.json",
+      "sha256": "b26446072ad84d9e33cb2c114252636ef325932580823b882c0b89c6b795a46b"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210942-1777597782900419806.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210946-1777597786605377517.json",
+      "sha256": "b26446072ad84d9e33cb2c114252636ef325932580823b882c0b89c6b795a46b"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-210958-1777597798253368021.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211028-1777597828264352592.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211058-1777597858302381950.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211128-1777597888309337692.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211158-1777597918359413410.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211228-1777597948404352415.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211258-1777597978454350722.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211313-1777597993185026904.json",
+      "sha256": "5b8bb865351cad8a0d6655cc4f102ffda682dca77c32cb7807b2ceac8ccec74c"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211313-1777597993624487073.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211313-1777597993681367063.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211313-1777597993748437046.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211316-1777597996396387664.json",
+      "sha256": "33301cc420b5774b68c02c8ddf3d9c8a7de5a7709950e181157f0cf3ab868ff7"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211328-1777598008471355055.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211358-1777598038507372990.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211428-1777598068546337669.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211458-1777598098593344263.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211528-1777598128608338066.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211530-1777598130288376863.json",
+      "sha256": "33301cc420b5774b68c02c8ddf3d9c8a7de5a7709950e181157f0cf3ab868ff7"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211551-1777598151281513471.json",
+      "sha256": "01b43df017f79d602e86a115da69e803fedc085ec72a911a91a1afe525d02005"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211555-1777598155287406440.json",
+      "sha256": "33301cc420b5774b68c02c8ddf3d9c8a7de5a7709950e181157f0cf3ab868ff7"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211558-1777598158609383143.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211600-1777598160534425791.json",
+      "sha256": "33301cc420b5774b68c02c8ddf3d9c8a7de5a7709950e181157f0cf3ab868ff7"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211601-1777598161588374881.json",
+      "sha256": "01b43df017f79d602e86a115da69e803fedc085ec72a911a91a1afe525d02005"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211628-1777598188660338464.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/20260430-211658-1777598218708417851.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/full-session/_db_state.json",
+      "sha256": "3ee3186a7734801aa3e31f742e4571705c35522b7101bec81ce298c999e25a0d"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/multi-rally/01_lb_rally2_stage1.json",
+      "sha256": "95a672aa6f43ebcc52a99b510119239f2447356acfcf126e43e2fe77441b765f"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/multi-rally/02_lb_rally2_challenge.json",
+      "sha256": "9b75e3ef7e612e5b419b4e2d36c3cde42285e4e4175c82c3a42bdc4386a7197b"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/multi-rally/03_stage_begin_rally2_stage1.json",
+      "sha256": "f0029292e240f08ad3c83b56c4b0fe691e545e12c110a3b487d9c3b9b3b2c905"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/multi-rally/04_stage_complete_rally2_stage1.json",
+      "sha256": "2e62dbf338fda1c315aa86fcbb5cd031d77a5677b352bd3c530afdb9770a3426"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/multi-rally/05_lb_rally2_stage1_after.json",
+      "sha256": "8d716511149a906d99d4cf885588a05e286be2e9756cf5ba15822d683352d216"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/multi-rally/06_stage_begin_rally2_stage2.json",
+      "sha256": "2de8adf9008187407020dce9c9e896948e43585a7a3bbddd13cd0ccf04a14c14"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/multi-rally/07_championship_points.json",
+      "sha256": "f51bd2e948fb5401d1b0fc4a18fe29b479f520b48c8defd0bd23b3700e803ad6"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/multi-rally/_db_state.json",
+      "sha256": "3c5c11deb0baf499168c0a58441b134b2cb27f9b3b6c7c6d571ddda1da23b71e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-205421-1777856061915950157.json",
+      "sha256": "a8784e21d318b0c3fbaa1e898667870c581d0e6be3d7abea216f76114e1e3edc"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-205422-1777856062964941769.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-205442-1777856082521844221.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-205512-1777856112524858187.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-205542-1777856142526855057.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-205612-1777856172526853721.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-205642-1777856202527850757.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-205712-1777856232526864941.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-205742-1777856262528948603.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-205812-1777856292530858432.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-205842-1777856322533845530.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-205912-1777856352535918222.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-205942-1777856382538847047.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210012-1777856412537858871.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210042-1777856442540847356.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210112-1777856472543849252.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210142-1777856502545878155.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210212-1777856532545890275.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210242-1777856562548880680.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210303-1777856583514768794.json",
+      "sha256": "fc4f829c004b12f1d2220ea22c3d48fba00f8ce69d40873b99867bbbea665158"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210304-1777856584498874714.json",
+      "sha256": "5e4505cd7347bdf8feb943a2afa33cb031862499105c242c168eb3ed7adf4e27"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210309-1777856589740877589.json",
+      "sha256": "5e4505cd7347bdf8feb943a2afa33cb031862499105c242c168eb3ed7adf4e27"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210312-1777856592549845463.json",
+      "sha256": "62e7b395b919508bb874e2773280011369caff5f9b0cab877baab8fb7146479e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210312-1777856592790795216.json",
+      "sha256": "3e536827531b33de789c352614094d87151c4fe50c3315b4c9de9dea117c51ce"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210313-1777856593990941426.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210314-1777856594969927505.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210315-1777856595014878683.json",
+      "sha256": "e43f34a830b5e3c5636c0e26c6216b7cd12fedd9667f9307bab1a02af011f50c"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210315-1777856595063892351.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/20260503-210315-1777856595146847977.json",
+      "sha256": "08841012821f573998f2c8c5d27e7e3f2d12bab58fdc9d9fbcee01042e82d5f3"
+    },
+    {
+      "path": "outputs/dirtforever/tests/snapshots/single-event/_db_state.json",
+      "sha256": "f19d044165d4b437809f92958f5bc01232f0114ca1d30b1f8c0d21e7addc0b64"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_admin_helper.py",
+      "sha256": "9a539e0e254613090372d049f8a9c5f4c4478a703b4cc700702b5b5252e7db00"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_championship_dispatch.py",
+      "sha256": "ae49a72f9d6be9d913e78e544812310f9e3159de178c3d268b55d33a4cd7bdb0"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_championship_points.py",
+      "sha256": "60eb173ed8278af7b9ea9409630d41b00ed813812377bfa75d34070fb94e9d1e"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_championship_results.py",
+      "sha256": "02621f3d3d8009dfa6239f3ce905f1865d89d6af9d06518ae7305313ba88ffcb"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_championship_schema.py",
+      "sha256": "a1d22b0bec519ea292ab61d96a4e7d414ec5c8abaf8b72f91fea4c6723b405c6"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_championship_web.py",
+      "sha256": "64350e53b5033f5dd75ee8220280d9d1b1621994f1b45bac018e41c2b521332c"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_club_conditions.py",
+      "sha256": "785fe9615f27e1a49cc74b3dd9d463932457e1163c72a3845effee35e482c6ac"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_club_roles.py",
+      "sha256": "81764980a64a624363e045ba443d55530c92e525e13b3f3bfa82c6716a8aaf53"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_corpus_safety.py",
+      "sha256": "342e3a393594a950a6cb8426e5d254733154994a54680d0017c2d0893304ec0a"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_dr1_delta.py",
+      "sha256": "e63558acb6fb1b5f2398775737890a20d1854d64ab89a6b88f79c4eccd18d608"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_dr1_followups.py",
+      "sha256": "e9dc13e0c961e17798840e69cfd1016019f0d81456dace787c1d23464d74f906"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_dr1_leaderboard.py",
+      "sha256": "6e9d8c49e58c27535503a26b0b6e7f2bfcf75736f990e68e5950e522650443be"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_dr1_login.py",
+      "sha256": "7fc33a214f3d41f52d8257b0a5bc043ed1889854e5f500a4abc14c45141f59a5"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_dr1_protocol.py",
+      "sha256": "f977bd805eae35696bc3b0c6d62452d998d8e5be1d041af5f66a83a6fd6170b5"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_dr1_submissions.py",
+      "sha256": "a26dccd4107b22122044f82291435364419e5b35baefb6c0c5a12b6969af8c37"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_dr1_version_probe.py",
+      "sha256": "5e20eee859b148e39e2ebfea21ebded181a5b1d6f6add05b5904b0c8d50674cd"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_event_ordering.py",
+      "sha256": "57ae29d3d75ac82b00882b6f696d0ce40338c97b6e06a811c356632093aa6abb"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_full_session.py",
+      "sha256": "38756d24256bb9da1a07aeea1465a7b77a242995ad9b7f5b3d8142b6f5219846"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_garage_persistence.py",
+      "sha256": "0e02089e27ee97c1c880580ded05b13ebbe87382f9a7c15f46153dd3ebd15833"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_generator_verified_locations.py",
+      "sha256": "50b3848ea8a8fec099067acc6f580b746ec48913a69a786911c652c3d74146d8"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_leaderboard_cap.py",
+      "sha256": "b00a9a597040a77be881ce12cba6bfc9f62988b85a3272c3ebc14f5c8f7971de"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_migration_rx_track_ids.py",
+      "sha256": "79d56ec452804f8fc8f87319cb0babb9c397cc849ea1193f9cac0f610781e081"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_migrations.py",
+      "sha256": "4e6373494c24f338121721fdceed4729a5a958e0995ed9da5680bbfba3213b3b"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_multi_event_r3.py",
+      "sha256": "009200a20bf9ad48bb20c962b92bb4d72fdb13183fdb5fa9e0936505bc03db20"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_multi_rally_leaderboard.py",
+      "sha256": "ae052c4d969aef12437d1056bbb03a1c3c063f2b1fd12799685dbfed472c577c"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_official_challenges.py",
+      "sha256": "acc62363a66f9f767fb2442b0da2eb2d747db1b7c283f439eabb997219b7f36b"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_overall_standings.py",
+      "sha256": "f1929cb4a534747a1e526ecfd4ac6fd081cfb846325c78641daeb516f60f3dbc"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_rallycross_stage_format.py",
+      "sha256": "4844feeba19ea81d74dba2f4413cac963003fac5c72bc8ed5b5835ef6610fac6"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_rx_track_ids.py",
+      "sha256": "14fbf2231dfc2836c6391185166f78468bafc0db1af59480f2a3fd58c85a0d23"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_streaming_clear.py",
+      "sha256": "73f1a5e37525e3ddf69d5d4727ffddc630e7c9e3f3a5b0a9f7a01034cd43aa8f"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_tt_merge.py",
+      "sha256": "6bcbd5611c605b2d22b1c33abebc673460a5236d9ba3d766773ba2e9c8dee5f8"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_vehicle_class_resolution.py",
+      "sha256": "f36289c2398c1fa033ba62a77bffb7c5002045949eedadbcff026519a5168976"
+    },
+    {
+      "path": "outputs/dirtforever/tests/test_write_method_result_codes.py",
+      "sha256": "af4cec3c97dbeff681886ce311f2a5453b904f8caba75ed837382e4e5b4c596c"
+    },
+    {
+      "path": "outputs/dirtforever/tests/web_app.py",
+      "sha256": "210af37cdfd63e07249fac67c58a88f2ca299aa70f81aa851feb14658e3f8b9a"
+    },
+    {
+      "path": "outputs/dirtforever/uv.lock",
+      "sha256": "28004f25377b11b769808f7cd3c9f76b9e185ba0359fb0ff9e8f2155d2917b80"
+    },
+    {
+      "path": "outputs/dirtforever/web/.env.example",
+      "sha256": "ca2c4372578c0039d147b107956224c66d5299ad97b0fa698439b12b9fafe3cc"
+    },
+    {
+      "path": "outputs/dirtforever/web/CLUB_EVENTS_SPEC.md",
+      "sha256": "4e053cc41ed0ceec422745ce133cb7246645788c8101e8163c482f31067e5688"
+    },
+    {
+      "path": "outputs/dirtforever/web/STYLE_GUIDE.md",
+      "sha256": "95c26c952827d694b665f118861f92ea98833a2b3f86602b020485802f6eff02"
+    },
+    {
+      "path": "outputs/dirtforever/web/dirtforever_web.egg-info/PKG-INFO",
+      "sha256": "d68e02b0b6991a052572330cb7bfa68a7a268810f7793618f6ea42fe5cff114a"
+    },
+    {
+      "path": "outputs/dirtforever/web/dirtforever_web.egg-info/SOURCES.txt",
+      "sha256": "9f938871105d1172452caf306ec6dce67c49b2f4bb51a824e29752cca886f603"
+    },
+    {
+      "path": "outputs/dirtforever/web/dirtforever_web.egg-info/dependency_links.txt",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "outputs/dirtforever/web/dirtforever_web.egg-info/requires.txt",
+      "sha256": "5486961c3675e607b2b637062c95d825629ad6d3e94c86078b7e059a6d7b715d"
+    },
+    {
+      "path": "outputs/dirtforever/web/dirtforever_web.egg-info/top_level.txt",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "outputs/dirtforever/web/events_generator.py",
+      "sha256": "10723b5fdc11303bf6552964d2be543280cb724edb22bf0191ed90ce0ba30de6"
+    },
+    {
+      "path": "outputs/dirtforever/web/migrations/__init__.py",
+      "sha256": "ef6fb30905d780a5f88f5251e78ed5374341815820787b7fe55527379e9a20d5"
+    },
+    {
+      "path": "outputs/dirtforever/web/migrations/__main__.py",
+      "sha256": "55e139025a6835dfc5c8658de68ee473b43cedafcc27d23e14cbbfa821b84ed1"
+    },
+    {
+      "path": "outputs/dirtforever/web/migrations/m0001_per_location_stage_conditions.py",
+      "sha256": "cb425bf907bbc5b65ed15076be25592ac7551fdc3813bbef8eb5a093f35fa945"
+    },
+    {
+      "path": "outputs/dirtforever/web/migrations/m0002_nearest_stage_conditions.py",
+      "sha256": "d585bfd9251ef5d172d6010c107bf1181a39e97c37fbc52e75303948e99188a3"
+    },
+    {
+      "path": "outputs/dirtforever/web/migrations/m0003_rallycross_track_ids.py",
+      "sha256": "6d51a8f56ec71a4f9f2ea5a52e118bc07872c488fa32045809aee54e9257784b"
+    },
+    {
+      "path": "outputs/dirtforever/web/migrations/m0004_club_admins.py",
+      "sha256": "fb73439b1306130364176015c2674755dfdc9d5d81ae0f74d249837c4222ecd2"
+    },
+    {
+      "path": "outputs/dirtforever/web/pyproject.toml",
+      "sha256": "d8b03e30d192d425882a872d2b7c54c4ecd9f1a7eca47b300d733a8f82c5a48c"
+    },
+    {
+      "path": "outputs/dirtforever/web/server.py",
+      "sha256": "17ea34f8e3747ab5dc52107b68ab4d9dd002f03f527e9acccd72f9dd98971e09"
+    },
+    {
+      "path": "outputs/dirtforever/web/static/apple-touch-icon.png",
+      "sha256": "2da107040f22c1092388b6b5a6341453bdb20f03f283acb2c8397e2e86a47228"
+    },
+    {
+      "path": "outputs/dirtforever/web/static/enhance.js",
+      "sha256": "00937588645bb0c62f719bd513166a1394e779b49e032da5f7195bd737043ef8"
+    },
+    {
+      "path": "outputs/dirtforever/web/static/favicon-32.png",
+      "sha256": "6c81e88be64a82feedbaa0f6035bca784add9b559a086765e365d54d2b1f296b"
+    },
+    {
+      "path": "outputs/dirtforever/web/static/favicon.ico",
+      "sha256": "6708b9ddc6885440ca744967b939eeb86dc5ecc3a16d3d57ee733057989e6be3"
+    },
+    {
+      "path": "outputs/dirtforever/web/static/logo.png",
+      "sha256": "1e27265ba7767274c03f2cebe1ea4e849bd5dae0142d72b54111092de9aab5c1"
+    },
+    {
+      "path": "outputs/dirtforever/web/static/logo.svg",
+      "sha256": "49b972d28bb88dfb0c05048d55bbaa07bcbebd4aaefac6deb1cf33ca40db691f"
+    },
+    {
+      "path": "outputs/dirtforever/web/static/style.css",
+      "sha256": "06322a57636017e98490b94c02195a95815e342235308bc1c27b08f8ebd8364f"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/about.html",
+      "sha256": "dfcb551a7d213ec96deea923fb90f310a91ec29de89d65e47e810f9646226e69"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/account.html",
+      "sha256": "343e874793f74d768f4d6f8c9acf669aff488c80f30d55f46c9ea7efbdc5d839"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/base.html",
+      "sha256": "780122cecf5ed880bb09164fd8bf883702c6426518918f76078496cf3fde9d0a"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/championship_delete.html",
+      "sha256": "57244fbe243a0ff45aef0fad6af4193f061df668344ec0028afb51efb83fca13"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/championship_edit.html",
+      "sha256": "9b0aba57c3d73a0272518838cfd9e4eca21b652a8cce959a38539b8be0bba410"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/championship_new.html",
+      "sha256": "5a8721a5b20926bbc3283ad25a9b22be50788111f86edfac56f6da14acbbdcd5"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/championship_preview.html",
+      "sha256": "437b8ff25388786c73454a8f37981d01a77a825f39c79cdc4cd60b5e4ae4f1e7"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/club_detail.html",
+      "sha256": "192c47047afa033c2e828e20f44bbf31ce7033b26f0635d2929d79a6c5e2380b"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/club_invite_landing.html",
+      "sha256": "e3aae8fa347fe5f0183d1cebf7afbbedf52b8045d7b48e89301c57dd2c9eec70"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/clubs.html",
+      "sha256": "4edda9230feb25347a590f4b63a0386ae43df61875c1e1db7e09a1fc0c113697"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/dashboard.html",
+      "sha256": "24938214d15d0c41d66b5f7b2d55d06028127499f5c06141461ad274ac02ac1a"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/event_detail.html",
+      "sha256": "91ada1d4e5e715b9498b92e376587b369a37d836c26fdf645713afe31a7fbaf3"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/events.html",
+      "sha256": "dc5b5535bc48ee9106b76820c3eca6edc88986be3fe1a4d00c5811985066ef0b"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/forgot_password.html",
+      "sha256": "6a15b897a39d70e029ca47bdc9df6013d3b228a9c29a89e8043e1570910493ed"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/home.html",
+      "sha256": "4eac84577541ecf689e96698e2fab19e29eb60ffb93f428470417c58cded2178"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/install.html",
+      "sha256": "1704afc47a2e5b718ba2c0b95f76466b265cc53596ee050ebd516aa78ca4464f"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/leaderboards.html",
+      "sha256": "28ef4d9a235a58601aa1e137674bf91503de7fb2d80016136718edb4384c16c1"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/login.html",
+      "sha256": "303e80c5a8b6254fba23fcc38064df45ac90dde629448d13f7da2a4534e1fe2b"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/notifications.html",
+      "sha256": "77e17427b4290074df3e10b6c94979f4d6c5509037bb2d5799dbd493fdacbdb2"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/profile.html",
+      "sha256": "5f8b88f229012de3a1f423f22d6111089c639acc5e7059aac1b2356d8ad1ed3a"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/rally_detail.html",
+      "sha256": "9d87a613a96812290b9fe6f6107295c4d29227985951adeb476edf4e8f203688"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/register.html",
+      "sha256": "39af834cd7b33277d7043c62dce74fd17a469b8a80419e15954c202f0fb761b6"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/reset_password.html",
+      "sha256": "4b9537486a0f13e8665e7d087a8b1c1d6b5789ccd22e31c15eb02e06811a8519"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/streaming.html",
+      "sha256": "24d05bac7dad7c73183dda5b0587382d9078ec18f7419f277ab669f11d3bf223"
+    },
+    {
+      "path": "outputs/dirtforever/web/templates/verify_email.html",
+      "sha256": "d48a2d8c5fba934accb08b2edee4c8d3adac0d4be608d8d691ffde7a91ca5776"
+    },
+    {
+      "path": "outputs/dirtforever/web/uv.lock",
+      "sha256": "30a0391d260d2c7be7bd7de650e5ace57f394267fbf8332443afe6a0ff691aaf"
+    },
+    {
+      "path": "outputs/capture-egonet.js",
+      "sha256": "624b4dbff887a0dd52f58e417d089e581b47cc0faa05f63862f7f9f6cced4d39"
+    },
+    {
+      "path": "outputs/capture-egonet.py",
+      "sha256": "576e99c585b030573ed872ccfd008513d3f66b5c11022dbd423a1e0d26577aa8"
+    },
+    {
+      "path": "outputs/decode-egonet.py",
+      "sha256": "085f7b35f3a1c0659ffcbab1850ebef18de7bab25182f6e84fca6d09c9db7537"
+    },
+    {
+      "path": "outputs/DR1-achievement-investigation.md",
+      "sha256": "4fa7d0298b5886c9a49202df5850caeed029ca724d8955c365a763bfa712925b"
+    },
+    {
+      "path": "outputs/dr1-achievement-map-observer.js",
+      "sha256": "fac1751985b36e0449852c1582aff4ca95d54eb4ab2412d92efe27daa9ecd344"
+    },
+    {
+      "path": "outputs/dr1-achievement-progress-observer.js",
+      "sha256": "5f24d2a396c602dbbe607e49ef421b655c8e40eb2e0df19ad975d4788e240540"
+    },
+    {
+      "path": "outputs/DR1-achievement-schema-evidence.json",
+      "sha256": "a591ac59919498d7fd6a22ff2eb5268e05000342b7b2c0db484c2b67507710e7"
+    },
+    {
+      "path": "outputs/DR1-attempt-policy.md",
+      "sha256": "d490bd317f5ad077c570188b9a56cd6a7d8a8e4115a72eff0c9ab9a987d054b3"
+    },
+    {
+      "path": "outputs/DR1-BACKLOG.md",
+      "sha256": "5a78444ea6644a9a4cad83d4894c594dc7a21c8095669074ed879b66c944c165"
+    },
+    {
+      "path": "outputs/DR1-certificate-investigation.md",
+      "sha256": "8731ade6ba1b6acd35bdfa070804de5aae6f137d24c931373cfab0bf6bf197a1"
+    },
+    {
+      "path": "outputs/dr1-certificate-store.js",
+      "sha256": "f707666534d608b6c17cc0658d1379d74ef13406cfd5e5c174eaac67f33cc2fa"
+    },
+    {
+      "path": "outputs/dr1-delta-observer.js",
+      "sha256": "812fd0e0ded76abcca7c06ddbf8aa546fd87385496c62fa095a36a68c9751b0b"
+    },
+    {
+      "path": "outputs/dr1-delta-service-observer.js",
+      "sha256": "5108d42868271feac247fa2e947e5f827d20967932f22aa15699bfc871568e25"
+    },
+    {
+      "path": "outputs/DR1-delta-service-schema.md",
+      "sha256": "691567effbd1c9936ee467ed0d8e1f68615b36a91fab34255acbd6d8b4e115d5"
+    },
+    {
+      "path": "outputs/dr1-event-observer.js",
+      "sha256": "c0a201be70b01be89a874c0d798ad7f8d6612cb2f7636f200ccca929475dc7d6"
+    },
+    {
+      "path": "outputs/DR1-event-reentry-investigation.md",
+      "sha256": "857b40a128e68f956ceeb4a92e6599e68330787a2a6a03cdf3d2829b64b84a0e"
+    },
+    {
+      "path": "outputs/DR1-event-schema.md",
+      "sha256": "6acaccea0eef35ef223b7ac79dc75e17f57962a2f79ff0fcddce147dadffae65"
+    },
+    {
+      "path": "outputs/DR1-investigation.md",
+      "sha256": "2507f4503d3c862d40da2a3973cb888f94b1c10a45c6d0bfa38d6cf919ed64d8"
+    },
+    {
+      "path": "outputs/DR1-login-investigation.md",
+      "sha256": "d86ccf9b248828ee8e1746884a52995d2f086d1f2e634d92875eca7c58782efe"
+    },
+    {
+      "path": "outputs/DR1-next-test.md",
+      "sha256": "406701835c111c2a2ee15be135b9d47a28a84f3bd30a9f0052267a0d67b6fee9"
+    },
+    {
+      "path": "outputs/dr1-stage-observer.js",
+      "sha256": "e0e62389b79733824bf730d93d5cab2fbba9910b77d679428f2b30450109cdad"
+    },
+    {
+      "path": "outputs/DR1-test4.md",
+      "sha256": "2dcaa48045aa5541f45c07daf0d3f6b56ad504e973f52f4987dc7ba062f42ebf"
+    },
+    {
+      "path": "outputs/DR1-test5-results.md",
+      "sha256": "bd0254095f48a76c03c36fef7785675963f283469d24dfb7638c7ce565064e59"
+    },
+    {
+      "path": "outputs/DR1-test5.md",
+      "sha256": "0052056132aac3b8d64962a8447a0176b45d6fce28b8e79a65b29da0ab75f204"
+    },
+    {
+      "path": "outputs/DR1-test6-results.md",
+      "sha256": "849fa49f5be5bcae41b79cfb6963f6073ee7d18fcc71172d3ee579fff9565995"
+    },
+    {
+      "path": "outputs/prepare-dr1-certificate.py",
+      "sha256": "121a81262e4f3e538760c34aa61f1b1f867e4c4d1805938c0f232d53785c2948"
+    },
+    {
+      "path": "outputs/reassemble-capture.py",
+      "sha256": "8c3be40240a9d3b82b4475e3292ca4ccfda9a13ceff0abb338ec3410928f1660"
+    },
+    {
+      "path": "outputs/RESUME-TOMORROW.md",
+      "sha256": "2f78d352b5ab847b2e65b3616ffd9a2d7e9995b29c5d6fd087152388633d450a"
+    },
+    {
+      "path": "work/disasm.py",
+      "sha256": "ca80d107aae0b42e8cb9162ed410b28060206a35162eef3654e56c163dda53ee"
+    },
+    {
+      "path": "work/inspect_drt.py",
+      "sha256": "148dd61548a6ec8c21373635601143ad67d14deca025595251fdc65df7fe1258"
+    },
+    {
+      "path": "work/smoke_capture.py",
+      "sha256": "7739540559434f424b68caa1b823d5c67e86bac5eba0bc3245a6b43153caa0d9"
+    },
+    {
+      "path": "work/smoke_existing.py",
+      "sha256": "aa1013af815a520e86f03cf07ab4c991933d1c9c17b7445eeab20ff76a496502"
+    },
+    {
+      "path": "work/smoke_response_errors.py",
+      "sha256": "c3fd90ea7da080648811b7ca8089a1368090a517747a72c566f7e1a07eb387c8"
+    },
+    {
+      "path": "work/test_achievement_map_observer.cjs",
+      "sha256": "52225c8229aa74ec5355ccb765c33e35c42d4712ebcb357fb7fc8fc601aef4ad"
+    },
+    {
+      "path": "work/test_achievement_progress_observer.cjs",
+      "sha256": "c8ad226889b37a306cab32bcda824d9839a187f963983a0cf0b9d10b3358925d"
+    },
+    {
+      "path": "work/test_certificate_hook.cjs",
+      "sha256": "edf1e4b3762fbe9b5c4f6ff0591db57fb69f310c924087539943061e49c1547c"
+    },
+    {
+      "path": "work/test_decoder.py",
+      "sha256": "b4d04b36862a5d2ef55293fcfdfccbc4ac165041e21857e899d48e28104f4b9c"
+    },
+    {
+      "path": "work/test_delta_observer.cjs",
+      "sha256": "cd28d05270954ad6f5186f8e2f14e8797b65d80d5d9d6c879829460307b83db8"
+    },
+    {
+      "path": "work/test_delta_service_observer.cjs",
+      "sha256": "48215c0dbe619d1c02e233aebe13ff8ea653c8c497f384b23249906db31eabfd"
+    },
+    {
+      "path": "work/test_dr1_issuer.py",
+      "sha256": "349e132ded4e4d644de22fbf5512da208d5b79e6b82ba42c1eb21d1c10b44551"
+    },
+    {
+      "path": "work/test_event_observer.cjs",
+      "sha256": "50909df8db0facb89394a12b491c2d75648ccc6b28a10d2e87c486c48da7eda4"
+    },
+    {
+      "path": "work/test_issuer_fallback.cjs",
+      "sha256": "cef23a7f02fbde16132976343ae0f314bace9e898998499d5a81fbf44114d1fd"
+    },
+    {
+      "path": "work/test_stage_observer.cjs",
+      "sha256": "f2b981816f416cc5aba117459a9968761f70304a368542afaa80f3d33bea7575"
+    }
+  ],
+  "excludedRepositoryPaths": [
+    ".github/workflows/release.yml",
+    ".github/workflows/test.yml",
+    ".github/workflows/typecheck.yml",
+    "data/accounts/.gitkeep",
+    "data/accounts/driver1.json",
+    "data/upstream_templates/Clubs_GetClubs.bin",
+    "data/upstream_templates/RaceNetCareerLadder_GetRallyChampionship.bin",
+    "data/upstream_templates/RaceNetCareerLadder_GetRallyTierList.bin",
+    "data/upstream_templates/RaceNetCareerLadder_GetRallycrossChampionship.bin",
+    "data/upstream_templates/RaceNetCareerLadder_GetRallycrossTierList.bin",
+    "data/upstream_templates/RaceNetCareerLadder_ResetRallyChampionship.bin",
+    "data/upstream_templates/RaceNetCareerLadder_ResetRallycrossChampionship.bin",
+    "data/upstream_templates/RaceNetChallenges_GetChallenges.bin",
+    "data/upstream_templates/RaceNetInventory_GetInventory.bin",
+    "data/upstream_templates/RaceNetInventory_GetStore.bin",
+    "data/upstream_templates/Repairs_ComputeRepairCost.bin",
+    "data/upstream_templates/Repairs_GetUpgradeTuningPrices.bin",
+    "data/upstream_templates/Staff_GetStaff.bin",
+    "tests/fixtures/captures/events-repairs-quit/20260503-205421-1777856061915950157.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-205422-1777856062964941769.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-205442-1777856082521844221.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-205512-1777856112524858187.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-205542-1777856142526855057.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-205612-1777856172526853721.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-205642-1777856202527850757.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-205712-1777856232526864941.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-205742-1777856262528948603.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-205812-1777856292530858432.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-205842-1777856322533845530.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-205912-1777856352535918222.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-205942-1777856382538847047.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210012-1777856412537858871.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210042-1777856442540847356.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210112-1777856472543849252.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210142-1777856502545878155.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210212-1777856532545890275.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210242-1777856562548880680.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210303-1777856583514768794.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210304-1777856584498874714.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210309-1777856589740877589.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210312-1777856592549845463.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210312-1777856592790795216.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210313-1777856593990941426.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210314-1777856594969927505.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210315-1777856595014878683.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210315-1777856595063892351.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210315-1777856595146847977.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210342-1777856622549843437.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210412-1777856652556851420.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210434-1777856674246868669.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210435-1777856675300931233.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210442-1777856682557863724.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210512-1777856712559853162.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210542-1777856742560998807.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210612-1777856772561871738.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210642-1777856802564861606.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210712-1777856832566857080.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210742-1777856862567850167.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210812-1777856892569864603.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210842-1777856922570848679.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210912-1777856952571855398.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-210942-1777856982570853027.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211012-1777857012575851238.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211042-1777857042576850475.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211112-1777857072578862317.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211142-1777857102580874339.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211212-1777857132581851510.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211242-1777857162584853226.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211312-1777857192584860575.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211337-1777857217970878625.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211338-1777857218841871171.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211342-1777857222034990275.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211343-1777857223233958296.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211343-1777857223282899467.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211344-1777857224260905996.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211344-1777857224320866322.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211344-1777857224368898943.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211344-1777857224451892008.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211412-1777857252587848784.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211442-1777857282589853760.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211459-1777857299403855023.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211459-1777857299453840235.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211459-1777857299883835070.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211512-1777857312632861396.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211532-1777857332014847409.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211533-1777857333479856124.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211535-1777857335440870144.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211538-1777857338195851518.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211538-1777857338242869459.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211538-1777857338290861043.json",
+    "tests/fixtures/captures/events-repairs-quit/20260503-211542-1777857342640844065.json",
+    "tests/fixtures/captures/full-session/20260430-210030-1777597230370383657.json",
+    "tests/fixtures/captures/full-session/20260430-210040-1777597240177360248.json",
+    "tests/fixtures/captures/full-session/20260430-210040-1777597240259343724.json",
+    "tests/fixtures/captures/full-session/20260430-210040-1777597240476337614.json",
+    "tests/fixtures/captures/full-session/20260430-210040-1777597240923337565.json",
+    "tests/fixtures/captures/full-session/20260430-210040-1777597240970355010.json",
+    "tests/fixtures/captures/full-session/20260430-210041-1777597241020391213.json",
+    "tests/fixtures/captures/full-session/20260430-210041-1777597241068339059.json",
+    "tests/fixtures/captures/full-session/20260430-210041-1777597241117324106.json",
+    "tests/fixtures/captures/full-session/20260430-210041-1777597241182339240.json",
+    "tests/fixtures/captures/full-session/20260430-210041-1777597241235321584.json",
+    "tests/fixtures/captures/full-session/20260430-210041-1777597241282312590.json",
+    "tests/fixtures/captures/full-session/20260430-210041-1777597241328382985.json",
+    "tests/fixtures/captures/full-session/20260430-210041-1777597241378312798.json",
+    "tests/fixtures/captures/full-session/20260430-210041-1777597241427335696.json",
+    "tests/fixtures/captures/full-session/20260430-210041-1777597241493345932.json",
+    "tests/fixtures/captures/full-session/20260430-210041-1777597241542339424.json",
+    "tests/fixtures/captures/full-session/20260430-210041-1777597241989371329.json",
+    "tests/fixtures/captures/full-session/20260430-210042-1777597242037335816.json",
+    "tests/fixtures/captures/full-session/20260430-210043-1777597243217325862.json",
+    "tests/fixtures/captures/full-session/20260430-210043-1777597243534330951.json",
+    "tests/fixtures/captures/full-session/20260430-210058-1777597258193365789.json",
+    "tests/fixtures/captures/full-session/20260430-210128-1777597288195318790.json",
+    "tests/fixtures/captures/full-session/20260430-210158-1777597318196371616.json",
+    "tests/fixtures/captures/full-session/20260430-210200-1777597320109338261.json",
+    "tests/fixtures/captures/full-session/20260430-210200-1777597320156343225.json",
+    "tests/fixtures/captures/full-session/20260430-210200-1777597320204353761.json",
+    "tests/fixtures/captures/full-session/20260430-210202-1777597322063339446.json",
+    "tests/fixtures/captures/full-session/20260430-210202-1777597322366348716.json",
+    "tests/fixtures/captures/full-session/20260430-210209-1777597329795436070.json",
+    "tests/fixtures/captures/full-session/20260430-210209-1777597329841342210.json",
+    "tests/fixtures/captures/full-session/20260430-210209-1777597329890427411.json",
+    "tests/fixtures/captures/full-session/20260430-210209-1777597329970403212.json",
+    "tests/fixtures/captures/full-session/20260430-210228-1777597348197500533.json",
+    "tests/fixtures/captures/full-session/20260430-210230-1777597350895415324.json",
+    "tests/fixtures/captures/full-session/20260430-210231-1777597351555453702.json",
+    "tests/fixtures/captures/full-session/20260430-210258-1777597378198425357.json",
+    "tests/fixtures/captures/full-session/20260430-210328-1777597408202330255.json",
+    "tests/fixtures/captures/full-session/20260430-210358-1777597438203363194.json",
+    "tests/fixtures/captures/full-session/20260430-210428-1777597468202386264.json",
+    "tests/fixtures/captures/full-session/20260430-210458-1777597498205361326.json",
+    "tests/fixtures/captures/full-session/20260430-210528-1777597528206381718.json",
+    "tests/fixtures/captures/full-session/20260430-210558-1777597558207340348.json",
+    "tests/fixtures/captures/full-session/20260430-210628-1777597588208362854.json",
+    "tests/fixtures/captures/full-session/20260430-210658-1777597618212380200.json",
+    "tests/fixtures/captures/full-session/20260430-210728-1777597648213339305.json",
+    "tests/fixtures/captures/full-session/20260430-210758-1777597678215384819.json",
+    "tests/fixtures/captures/full-session/20260430-210828-1777597708215357320.json",
+    "tests/fixtures/captures/full-session/20260430-210858-1777597738218417085.json",
+    "tests/fixtures/captures/full-session/20260430-210928-1777597768218340923.json",
+    "tests/fixtures/captures/full-session/20260430-210931-1777597771649992329.json",
+    "tests/fixtures/captures/full-session/20260430-210932-1777597772509338839.json",
+    "tests/fixtures/captures/full-session/20260430-210942-1777597782900419806.json",
+    "tests/fixtures/captures/full-session/20260430-210946-1777597786605377517.json",
+    "tests/fixtures/captures/full-session/20260430-210958-1777597798253368021.json",
+    "tests/fixtures/captures/full-session/20260430-211028-1777597828264352592.json",
+    "tests/fixtures/captures/full-session/20260430-211058-1777597858302381950.json",
+    "tests/fixtures/captures/full-session/20260430-211128-1777597888309337692.json",
+    "tests/fixtures/captures/full-session/20260430-211158-1777597918359413410.json",
+    "tests/fixtures/captures/full-session/20260430-211228-1777597948404352415.json",
+    "tests/fixtures/captures/full-session/20260430-211258-1777597978454350722.json",
+    "tests/fixtures/captures/full-session/20260430-211313-1777597993185026904.json",
+    "tests/fixtures/captures/full-session/20260430-211313-1777597993624487073.json",
+    "tests/fixtures/captures/full-session/20260430-211313-1777597993681367063.json",
+    "tests/fixtures/captures/full-session/20260430-211313-1777597993748437046.json",
+    "tests/fixtures/captures/full-session/20260430-211316-1777597996396387664.json",
+    "tests/fixtures/captures/full-session/20260430-211328-1777598008471355055.json",
+    "tests/fixtures/captures/full-session/20260430-211358-1777598038507372990.json",
+    "tests/fixtures/captures/full-session/20260430-211428-1777598068546337669.json",
+    "tests/fixtures/captures/full-session/20260430-211458-1777598098593344263.json",
+    "tests/fixtures/captures/full-session/20260430-211528-1777598128608338066.json",
+    "tests/fixtures/captures/full-session/20260430-211530-1777598130288376863.json",
+    "tests/fixtures/captures/full-session/20260430-211551-1777598151281513471.json",
+    "tests/fixtures/captures/full-session/20260430-211555-1777598155287406440.json",
+    "tests/fixtures/captures/full-session/20260430-211558-1777598158609383143.json",
+    "tests/fixtures/captures/full-session/20260430-211600-1777598160534425791.json",
+    "tests/fixtures/captures/full-session/20260430-211601-1777598161588374881.json",
+    "tests/fixtures/captures/full-session/20260430-211628-1777598188660338464.json",
+    "tests/fixtures/captures/full-session/20260430-211658-1777598218708417851.json",
+    "tests/fixtures/captures/multi-event-r3/r3_reference.json",
+    "tests/fixtures/captures/single-event/20260503-205421-1777856061915950157.json",
+    "tests/fixtures/captures/single-event/20260503-205422-1777856062964941769.json",
+    "tests/fixtures/captures/single-event/20260503-205442-1777856082521844221.json",
+    "tests/fixtures/captures/single-event/20260503-205512-1777856112524858187.json",
+    "tests/fixtures/captures/single-event/20260503-205542-1777856142526855057.json",
+    "tests/fixtures/captures/single-event/20260503-205612-1777856172526853721.json",
+    "tests/fixtures/captures/single-event/20260503-205642-1777856202527850757.json",
+    "tests/fixtures/captures/single-event/20260503-205712-1777856232526864941.json",
+    "tests/fixtures/captures/single-event/20260503-205742-1777856262528948603.json",
+    "tests/fixtures/captures/single-event/20260503-205812-1777856292530858432.json",
+    "tests/fixtures/captures/single-event/20260503-205842-1777856322533845530.json",
+    "tests/fixtures/captures/single-event/20260503-205912-1777856352535918222.json",
+    "tests/fixtures/captures/single-event/20260503-205942-1777856382538847047.json",
+    "tests/fixtures/captures/single-event/20260503-210012-1777856412537858871.json",
+    "tests/fixtures/captures/single-event/20260503-210042-1777856442540847356.json",
+    "tests/fixtures/captures/single-event/20260503-210112-1777856472543849252.json",
+    "tests/fixtures/captures/single-event/20260503-210142-1777856502545878155.json",
+    "tests/fixtures/captures/single-event/20260503-210212-1777856532545890275.json",
+    "tests/fixtures/captures/single-event/20260503-210242-1777856562548880680.json",
+    "tests/fixtures/captures/single-event/20260503-210303-1777856583514768794.json",
+    "tests/fixtures/captures/single-event/20260503-210304-1777856584498874714.json",
+    "tests/fixtures/captures/single-event/20260503-210309-1777856589740877589.json",
+    "tests/fixtures/captures/single-event/20260503-210312-1777856592549845463.json",
+    "tests/fixtures/captures/single-event/20260503-210312-1777856592790795216.json",
+    "tests/fixtures/captures/single-event/20260503-210313-1777856593990941426.json",
+    "tests/fixtures/captures/single-event/20260503-210314-1777856594969927505.json",
+    "tests/fixtures/captures/single-event/20260503-210315-1777856595014878683.json",
+    "tests/fixtures/captures/single-event/20260503-210315-1777856595063892351.json",
+    "tests/fixtures/captures/single-event/20260503-210315-1777856595146847977.json"
+  ]
+}

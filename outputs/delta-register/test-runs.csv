@@ -1,0 +1,5 @@
+﻿date,stage,car_class,car,weather,lighting,mode,served_target_ms,finish_ms,split_times_ms,penalties,setup_upgrades,assists,outcome,evidence
+2026-09-17,Bidno Moorland,2000s,Subaru Impreza 2001,Cloudy,Midday,Single Event / internal18,240000,207308,53653;56205;44589;52865,unknown,unknown,unknown,User confirmed achievement; natural internal86 progress observed,../DR1-single-event-results.md
+2026-09-17,Bidno Moorland,2000s,Subaru Impreza 2001,Cloudy,Midday,Single Event / internal18,210000,204891,52460;56658;44050;51727,unknown,unknown,unknown,Imperfect run; target served,../DR1-pilot-results.md
+2026-09-17,Bidno Moorland,1960s,Mini Cooper S,Cloudy,Midday,Single Event / internal18,,256023,65118;62637;52972;75300,13 seconds reported; inclusion in submitted overall unverified,unknown,unknown,No configured target; finish captured; upload rejected as expected,../DR1-pilot-results.md
+2026-09-17,Pant Mawr,2000s,Subaru Impreza 2001,Cloudy,Midday,Single Event,,196042,51876;42183;50337;51659,unknown; crashes/mistakes reported,unknown,unknown,Completed without configured delta; provisional target selected by user,../DR1-pilot-results.md

@@ -1,0 +1,73 @@
+{
+  "status": "draft-not-served",
+  "notes": "Null values are unresolved DR1 IDs or settings. This is a readable working draft, not yet a playable event or server configuration. Numeric defaults below are proposed test settings, not captured original event values.",
+  "intendedStage": "Bidno Moorland (Sprint), Powys, Wales; Midday / Cloudy; uk/hafren_rally_01/route_4",
+  "EventMeta": {
+    "EventId": 1,
+    "Name": "DR1 Preservation Test",
+    "PromoEventAd": "",
+    "TextureString": "",
+    "GameModeId": 27,
+    "ExpiryTime": null,
+    "UnlockEventId": null,
+    "EventType": 0,
+    "SponsorIDs": [],
+    "EventStatus": null,
+    "EventRestart": true,
+    "StageRestart": true,
+    "EventCompType": null,
+    "GameOptions": 0
+  },
+  "StageData": {
+    "CountryDBID": 2,
+    "TotalStages": 1,
+    "AvailableStages": 1,
+    "Stages": [
+      {
+        "StageId": 1,
+        "TrackModelId": 441,
+        "TimeOfDayId": 3,
+        "WeatherId": 2,
+        "HasServiceArea": true,
+        "StageBest": null,
+        "Difficulty": null,
+        "HeatLaps": 0,
+        "SemiLaps": 0,
+        "FinalLaps": 0,
+        "TargetTime": {
+          "OverallTime": null,
+          "Split1": null,
+          "Split2": null,
+          "Split3": null,
+          "Split4": null,
+          "Split5": null,
+          "Split6": null,
+          "Split7": null,
+          "Split8": null,
+          "Split9": null,
+          "Split10": null
+        },
+        "GameOptions": 0
+      }
+    ]
+  },
+  "Restrictions": {
+    "VehicleIDs": [],
+    "VehicleClassIDs": [],
+    "MftrCountryIDs": [],
+    "DriveTrainIDs": [],
+    "ManufacturerIDs": [],
+    "MaxBHP": null
+  },
+  "Rewards": {
+    "TierRewards": []
+  },
+  "sourceEvidence": "stage-441-evidence.json",
+  "verifiedFieldNotes": {
+    "EventType": "0 selects first slot; GetEvents consumer 0x6ec350 compares event+0xd4 against slot index 0..5; catalogue must be sorted by EventType.",
+    "TimeOfDayId": "3 converts to lighting enum 1 (day_alt) in 0x6da740 at 0x6dab03..0x6dab40, matching loaded lighting assets.",
+    "GameModeId": "27 -> internal0 at 0x6da881; internal0 selects enable_in_rally at 0x6daee6..0x6daef0.",
+    "WeatherId": "V3 model441 row has weather enum1 (wet); online converter maps wire2 to enum1. User-facing Midday / Cloudy; no assertion that rain was falling.",
+    "CountryDBID": "V4 model441 row: country raw4 -> internal country2 via 0x6e3898, same event field used by online CountryDBID. Region3 is separate."
+  }
+}

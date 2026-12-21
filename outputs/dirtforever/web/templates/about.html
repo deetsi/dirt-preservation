@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+{% block title %}About / FAQ - DirtForever{% endblock %}
+
+{% block content %}
+<style>
+    .about-section .container { margin-bottom: 3rem; }
+</style>
+<section class="section about-section" style="padding-top: 6rem;">
+    <div class="container">
+        <h1 class="section-title"><span class="accent">//</span> WHO ARE YOU AND ARE YOU TRYING TO HACK MY COMPUTER</h1>
+        <p>
+            Hello! Since DirtForever is open source, anyone can contribute to or audit the source code. However the person writing this
+            is Devon, the initial creator. I run some other bigger projects like <a href="https://fastcomments.com">FastComments.com</a> which
+            has an <a href="https://www.trustpilot.com/review/fastcomments.com" target="_blank">almost 5 star rating on TrustPilot</a> and <a href="https://sidewaysdata.com/" target="_blank">SidewaysData</a>, a combined motorsports live timing and registration platform primarily used by SCCA RallyCross organizers on the US West coast. IRL you might see me playing with a 1.8T swapped Scirocco or 9th Gen Civic SI.
+        </p>
+    </div>
+    <div class="container">
+        <h1 class="section-title"><span class="accent">//</span> HOW DO I INSTALL DIRTFOREVER</h1>
+        <p>
+            Head over to our <a href="/install">Install</a> page for the full setup guide. It takes just a few minutes.
+        </p>
+    </div>
+    <div class="container">
+        <h1 class="section-title"><span class="accent">//</span> HOW MUCH WILL THIS COST</h1>
+        <p>
+            I'm not charging anything for it. You can create clubs, register, and play the games and use our leaderboards/servers for free.
+        </p>
+    </div>
+    <div class="container">
+        <h1 class="section-title"><span class="accent">//</span> WHAT ABOUT PLAYER STATS AND DAILY EVENTS</h1>
+        <p>
+            You'll be starting fresh. We run official Daily, Weekly, and Monthly events just like CodeMasters always did — they're auto-generated on the same 10:00 UTC schedule, show up on the in-game Events page, and you can browse them on our <a href="/events">Events</a> page. Maybe we'll add a voting feature down the road.
+        </p>
+    </div>
+    <div class="container">
+        <h1 class="section-title"><span class="accent">//</span> HOW DOES IT WORK AND WILL I GET VAC'ED</h1>
+        <p>
+            We run our own servers which speaks the RaceNet protocol, which we understood by creating a man-in-the-middle proxy later and
+            analyzing the traffic. This did not require decompiling the game binary, changing the game files, or reading its memory.
+        </p>
+        <p>
+            The application that runs on your computer is a little network proxy that intercepts requests to the racenet site (which they call egonet) and redirects them to us, that's it. You can uninstall it and go back to RaceNet at any time.
+        </p>
+    </div>
+    <div class="container">
+        <h1 class="section-title"><span class="accent">//</span> IS THIS A VIRUS</h1>
+        <p>
+            No. The tool works by editing your hosts file to enable the proxy, and it requests elevated privileges to start a server. Some antivirus software is always going to flag that, because it's also what viruses do. Feel free to review the <a href="https://github.com/winrid/dirtforever" target="_blank">source code</a> and the <a href="https://github.com/winrid/dirtforever/blob/main/.github/workflows/release.yml" target="_blank">GitHub Actions workflow</a> that builds the exe. The exe is built on GitHub's servers, so there's no way for a virus on our own machines to infect it.
+        </p>
+    </div>
+    <div class="container">
+        <h1 class="section-title"><span class="accent">//</span> WHAT PLATFORMS ARE SUPPORTED</h1>
+        <p>
+            PC (Windows 10/11) and Linux (via Steam Proton) are supported. We ship a native Linux binary alongside the Windows .exe. Consoles (PlayStation, Xbox) are not supported.
+        </p>
+    </div>
+    <div class="container">
+        <h1 class="section-title"><span class="accent">//</span> CAN I SHOW LIVE INFO ON STREAM</h1>
+        <p>
+            Yes. The desktop app has a Streaming tab that writes plain .txt files (current club, car, location, leaderboard, etc.) to a folder OBS and SimHub can read directly. See the <a href="/streaming">Streaming Overlays</a> page for the full setup and the list of files.
+        </p>
+    </div>
+    <div class="container">
+        <h1 class="section-title"><span class="accent">//</span> IS THERE A DISCORD</h1>
+        <p>
+            Yes! Join us at <a href="https://discord.gg/vkMsFb8sdG" target="_blank">discord.gg/vkMsFb8sdG</a>. You can also file issues on GitHub <a href="https://github.com/winrid/dirtforever/issues" target="_blank">here</a>.
+        </p>
+    </div>
+</section>
+{% endblock %}

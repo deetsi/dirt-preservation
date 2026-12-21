@@ -1,0 +1,82 @@
+{
+  "capture": "capture-20260916-211717",
+  "trackModelId": 441,
+  "trackId": 132,
+  "regionDatabaseId": 3,
+  "selectedWeatherEnum": 1,
+  "selectedLightingEnum": 1,
+  "wireWeatherId": 2,
+  "wireTimeOfDayId": 3,
+  "gameModeId": 27,
+  "countryDbIdCandidate": 3,
+  "countryStatus": "Track region 3 verified; equivalence to RPC CountryDBID still requires confirmation.",
+  "observations": [
+    {
+      "utc": "2026-09-16T19:17:42.500801+00:00",
+      "kind": "stage-region-id",
+      "rowKey": 305910128,
+      "value": 3
+    },
+    {
+      "utc": "2026-09-16T19:17:43.684325+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "time_limit",
+      "rowKey": 305910128,
+      "value": 900,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T19:17:43.684630+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "shakedown_time_limit",
+      "rowKey": 305910128,
+      "value": 300,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T19:18:18.328440+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "id",
+      "rowKey": 305910128,
+      "value": 441,
+      "callerRva": "0x20f0ed"
+    },
+    {
+      "utc": "2026-09-16T19:18:20.326987+00:00",
+      "kind": "stage-object-conditions",
+      "rowKey": 305910128,
+      "weatherEnum": 1,
+      "lightingEnum": 1
+    },
+    {
+      "utc": "2026-09-16T19:18:26.473354+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "track_id",
+      "rowKey": 305910128,
+      "value": 132,
+      "callerRva": "0x274d51"
+    },
+    {
+      "utc": "2026-09-16T19:18:26.519635+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "track_id",
+      "rowKey": 305910128,
+      "value": 132,
+      "callerRva": "0x27de79"
+    },
+    {
+      "utc": "2026-09-16T19:18:26.520158+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "id",
+      "rowKey": 305910128,
+      "value": 441,
+      "callerRva": "0x27de90"
+    }
+  ]
+}

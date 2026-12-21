@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>DiRT Preservation · Local server</title>
+  <link rel="stylesheet" href="/static/dashboard.css" />
+  <header>
+    <span class="badge">LOCAL SERVER · SINGLE PLAYER</span>
+    <h1>DiRT Preservation</h1>
+    <p>Keep events running. Build your next league season.</p>
+  </header>
+  <section>
+    <div class="row">
+      <h2>Online event queue</h2>
+      <button id="refresh">Refresh</button
+      ><button id="maintain">Check queue reserve</button>
+    </div>
+    <p id="queue"></p>
+    <div id="active"></div>
+    <small
+      >Daily and Special: 24 hours · Weekly: 7 days · Monthly: calendar month.
+      Successors are generated automatically; refreshing does not replace active
+      events.</small
+    >
+  </section>
+  <section>
+    <h2>Custom league season</h2>
+    <p>
+      Events run consecutively from publication. Add more events for a longer
+      season. Each rally event supports 1–24 stages in this adapter; larger
+      configurations need game testing. Publishing is final: use a fresh season
+      for changes.
+    </p>
+    <label
+      >League name<input id="name" value="My Rally League" maxlength="100"
+    /></label>
+    <div id="events"></div>
+    <button id="add">+ Add event</button>
+    <details>
+      <summary>Advanced draft JSON / save a draft</summary>
+      <p>
+        Export the form to save a draft locally. Import restores it for editing.
+        The server validates known IDs; experimental conditions allow any
+        combination of those IDs. No files are uploaded anywhere.
+      </p>
+      <div class="row">
+        <button id="export">Export form</button
+        ><button id="import">Import draft</button
+        ><button id="download">Download draft</button>
+      </div>
+      <textarea id="draft" spellcheck="false"></textarea>
+    </details>
+    <button class="primary" id="publish">
+      Publish season — start its clock
+    </button>
+    <p>
+      Restart flags are experimental and need an in-game check. Target time is
+      an optional stage reference, not the calibrated Single Event delta
+      service. Leagues use your real finishes; simulated competitors are
+      disabled in this server profile.
+    </p>
+  </section>
+  <section>
+    <h2>Published leagues</h2>
+    <div id="leagues"></div>
+  </section>
+  <p id="message" role="status"></p>
+  <meta name="dr1-token" content="__TOKEN__" />
+  <script src="/static/dashboard.js" defer></script>
+</html>

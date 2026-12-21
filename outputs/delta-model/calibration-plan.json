@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "status": "stage_transfer_session_complete_holdout_gate_failed_model_v2_calibrated",
+  "policy": {
+    "repeats_per_combination": 2,
+    "clean_run_required": true,
+    "setup": "default setup; record upgrade state and assists exactly",
+    "penalties": "record separately; exclude from clean-fit set until RPC inclusion semantics are verified",
+    "mistakes": "retain as flagged validation observations; never silently treat as clean pace",
+    "target_style": "fit a representative standard centre, then present the 0.96 demanding variant as the playable challenge"
+  },
+  "next_session": {
+    "name": "stage-transfer session 1",
+    "state": "complete; all six runs reported and capture-verified; pre-calibration holdouts failed the error gate; model v2 adds sparse regional residual factors",
+    "objective": "Hold car/class constant and measure whether geometry, length and surface factors transfer beyond Bidno Moorland.",
+    "fixed_controls": {
+      "class": "2000s",
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "vehicle_id": 490,
+      "setup": "no setup changes",
+      "driver": "same approximately-average driver"
+    },
+    "fit_policy": {
+      "fit_runs": "Use the first four combinations to revise stage/surface coefficients only when incident and penalty metadata are adequate.",
+      "holdouts": "Do not use Iso Oksjarvi or Kakaristo when fitting; evaluate revised predictions against them.",
+      "first_generation_gate": "At least four usable runs, holdout median absolute percentage error at or below5%, no holdout error above10%, and no surface represented only by an unexplained outlier.",
+      "challenge_policy": "Apply0.96 to the model's unrounded standard calculation, then round once to milliseconds. Pant Mawr retains its existing provisional2:56 target specifically to test the known discrepancy."
+    },
+    "evaluation": {
+      "pre_calibration_gate": "failed",
+      "iso_oksjarvi_standard_error_percent": 21.18,
+      "kakaristo_standard_error_percent": 19.92,
+      "reason": "Both held-out predictions exceeded the10% maximum-error limit, showing that fast Finland geometry was substantially too slow.",
+      "model_v2_action": "Retain transparent geometry coefficients and add low-confidence regional residual multipliers. Finland uses the geometric mean of the two holdout residuals after their unbiased evaluation; future validation requires new held-out stages."
+    },
+    "tests": [
+      {
+        "order": 1,
+        "role": "fit",
+        "stage": "Pant Mawr",
+        "track_model_id": 439,
+        "surface": "gravel",
+        "condition": "Midday / Cloudy",
+        "standard_model_ms": 198199,
+        "planned_challenge_ms": 176000,
+        "target_source": "existing provisional live target; deliberately harder than the model's 190271 ms demanding variant",
+        "purpose": "Resolve the large Bidno-to-Pant geometry discrepancy with the familiar car.",
+        "result": {"status": "completed", "event_id": 584, "overall_ms": 180226, "quality": "clean_decent_pace", "fit_eligible": true, "fit_weight": 1.0},
+        "model_v2": {"standard_ms": 180226, "challenge_ms": 173017}
+      },
+      {
+        "order": 2,
+        "role": "fit",
+        "stage": "Flugzeugring",
+        "track_model_id": 497,
+        "surface": "tarmac",
+        "condition": "Dry daylight",
+        "standard_model_ms": 175257,
+        "planned_challenge_ms": 168247,
+        "target_source": "experimental standard x0.96",
+        "purpose": "Short, unusually straight tarmac transfer test.",
+        "result": {"status": "completed", "event_id": 585, "overall_ms": 173376, "quality": "clean_with_reported_3s_mistake", "fit_eligible": true, "fit_weight": 0.5},
+        "model_v2": {"standard_ms": 173376, "challenge_ms": 166441}
+      },
+      {
+        "order": 3,
+        "role": "fit",
+        "stage": "Koryfi Dafni",
+        "track_model_id": 463,
+        "surface": "gravel",
+        "condition": "Midday / Sunny",
+        "standard_model_ms": 209792,
+        "planned_challenge_ms": 201400,
+        "target_source": "experimental standard x0.96",
+        "purpose": "Short technical gravel with much greater climbing than Bidno.",
+        "issued": {"event_id": 586, "stage_id": 1, "slot": 0},
+        "result": {"status": "completed", "overall_ms": 205242, "penalty_ms": 15000, "penalty_included": true, "penalty_free_ms": 190242, "additional_subjective_loss_ms": 5000, "fit_value_ms": 190242, "fit_weight": 0.75},
+        "model_v2": {"standard_ms": 190241, "challenge_ms": 182632}
+      },
+      {
+        "order": 4,
+        "role": "fit",
+        "stage": "Ostra Hinnsjon",
+        "display_name": "Östra Hinnsjön",
+        "track_model_id": 527,
+        "surface": "snow",
+        "condition": "Default daylight snow",
+        "standard_model_ms": 182713,
+        "planned_challenge_ms": 175405,
+        "target_source": "experimental standard x0.96",
+        "purpose": "First snow-surface calibration point.",
+        "issued": {"event_id": 587, "stage_id": 1, "slot": 4},
+        "result": {"status": "completed", "overall_ms": 159893, "penalty_ms": 0, "subjective_loss_ms": 15000, "fit_value_ms": 159893, "fit_weight": 0.5},
+        "model_v2": {"standard_ms": 159893, "challenge_ms": 153498}
+      },
+      {
+        "order": 5,
+        "role": "holdout",
+        "stage": "Iso Oksjarvi",
+        "display_name": "Iso Oksjärvi",
+        "track_model_id": 513,
+        "surface": "gravel",
+        "condition": "Dry daylight",
+        "standard_model_ms": 274813,
+        "planned_challenge_ms": 263821,
+        "target_source": "experimental standard x0.96",
+        "purpose": "Medium-length fast gravel holdout with the lowest extracted turn load.",
+        "issued": {"event_id": 588, "stage_id": 1, "slot": 1},
+        "result": {"status": "completed", "overall_ms": 226790, "penalty_ms": 0, "subjective_loss_ms": 15000, "pre_calibration_standard_error_percent": 21.18},
+        "model_v2": {"standard_ms": 227977, "challenge_ms": 218858}
+      },
+      {
+        "order": 6,
+        "role": "holdout",
+        "stage": "Kakaristo",
+        "track_model_id": 511,
+        "surface": "gravel",
+        "condition": "Dry daylight",
+        "standard_model_ms": 552474,
+        "planned_challenge_ms": 530375,
+        "target_source": "experimental standard x0.96",
+        "purpose": "Long fast gravel holdout testing length scaling and eight-section allocation.",
+        "issued": {"event_id": 588, "stage_id": 2, "slot": 1},
+        "result": {"status": "completed", "overall_ms": 460714, "user_reported_time_text": "07:40.17", "penalty_ms": 0, "subjective_loss_range_ms": [5000, 6000], "pre_calibration_standard_error_percent": 19.92},
+        "model_v2": {"standard_ms": 458316, "challenge_ms": 439984}
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "order": 1,
+      "stage": "Bidno Moorland",
+      "track_model_id": 441,
+      "class": "2000s",
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "vehicle_id": 490,
+      "condition": "Midday / Cloudy",
+      "purpose": "Repeat the anchor cleanly and quantify same-driver variation."
+    },
+    {
+      "order": 2,
+      "stage": "Bidno Moorland",
+      "track_model_id": 441,
+      "class": "1960s",
+      "vehicle_class_id": 69,
+      "car": "Mini Cooper S",
+      "vehicle_id": 385,
+      "condition": "Midday / Cloudy",
+      "purpose": "Paired slow-class comparison; resolves the penalized 256023 ms observation."
+    },
+    {
+      "order": 3,
+      "stage": "Bidno Moorland",
+      "track_model_id": 441,
+      "class": "Group B (4WD)",
+      "vehicle_class_id": 73,
+      "car": "Lancia Delta S4",
+      "vehicle_id": 478,
+      "condition": "Midday / Cloudy",
+      "purpose": "High-power comparison on identical geometry; tests power saturation and AWD traction."
+    },
+    {
+      "order": 4,
+      "stage": "Pant Mawr",
+      "track_model_id": 439,
+      "class": "2000s",
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "vehicle_id": 490,
+      "condition": "Midday / Cloudy",
+      "purpose": "Clean geometry comparison and an honest check of the provisional 176000 ms target."
+    },
+    {
+      "order": 5,
+      "stage": "Flugzeugring",
+      "track_model_id": 497,
+      "class": "2000s",
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "vehicle_id": 490,
+      "condition": "Dry daylight",
+      "purpose": "Short tarmac transfer test for the approximate surface factor."
+    },
+    {
+      "order": 6,
+      "stage": "Iso Oksjärvi",
+      "track_model_id": 513,
+      "class": "2000s",
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "vehicle_id": 490,
+      "condition": "Dry daylight",
+      "purpose": "Fast gravel holdout with the lowest extracted turn-load score."
+    },
+    {
+      "order": 7,
+      "stage": "Östra Hinnsjön",
+      "track_model_id": 527,
+      "class": "2000s",
+      "vehicle_class_id": 77,
+      "car": "Subaru Impreza 2001",
+      "vehicle_id": 490,
+      "condition": "Default daylight snow",
+      "purpose": "Snow transfer test; keep out of fitting until gravel geometry coefficients are stable."
+    }
+  ]
+}

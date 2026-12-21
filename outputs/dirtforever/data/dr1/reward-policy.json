@@ -1,0 +1,23 @@
+{
+  "status": "provisional test economy; not historical amounts",
+  "tiers": [
+    {
+      "TierID": 0,
+      "MinCredits": 8000,
+      "MaxCredits": 12000,
+      "RewardVehicleID": -1
+    },
+    {
+      "TierID": 1,
+      "MinCredits": 4000,
+      "MaxCredits": 8000,
+      "RewardVehicleID": -1
+    },
+    {
+      "TierID": 2,
+      "MinCredits": 1000,
+      "MaxCredits": 4000,
+      "RewardVehicleID": -1
+    }
+  ]
+}

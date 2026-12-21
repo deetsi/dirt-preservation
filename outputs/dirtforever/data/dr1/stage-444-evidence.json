@@ -1,0 +1,121 @@
+{
+  "capture": "capture-20260916-204527",
+  "trackModelId": 444,
+  "trackId": 133,
+  "route": "uk/hafren_rally_02/route_1",
+  "lightingAssetSuffix": "day_alt",
+  "mappingBasis": "Same observed row handle supplies id 444 and track_id 133 before/after loading the only route observed in this capture. Route association is capture correlation.",
+  "unresolved": [
+    "displayed stage name",
+    "CountryDBID",
+    "TimeOfDayId",
+    "WeatherId"
+  ],
+  "observerErrors": 0,
+  "observations": [
+    {
+      "utc": "2026-09-16T18:45:52.609877+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "time_limit",
+      "rowKey": 309662616,
+      "value": 1800,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:45:52.629321+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "time_limit",
+      "rowKey": 309677244,
+      "value": 900,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:45:52.659856+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "time_limit",
+      "rowKey": 309670344,
+      "value": 1800,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:45:52.660228+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "shakedown_time_limit",
+      "rowKey": 309670344,
+      "value": 300,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:45:52.669937+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "time_limit",
+      "rowKey": 309670896,
+      "value": 1800,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:47:02.859592+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "id",
+      "rowKey": 309662892,
+      "value": 444,
+      "callerRva": "0x20f0ed"
+    },
+    {
+      "utc": "2026-09-16T18:47:06.752224+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "time_limit",
+      "rowKey": 309662892,
+      "value": 1800,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:47:06.763400+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "shakedown_time_limit",
+      "rowKey": 309662892,
+      "value": 300,
+      "callerRva": "0x227b6b"
+    },
+    {
+      "utc": "2026-09-16T18:47:07.005523+00:00",
+      "kind": "stage-track-file",
+      "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\DiRT Rally\\tracks\\locations\\uk\\hafren_rally_02\\route_1\\track.jpk"
+    },
+    {
+      "utc": "2026-09-16T18:47:12.720988+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "track_id",
+      "rowKey": 309662892,
+      "value": 133,
+      "callerRva": "0x274d51"
+    },
+    {
+      "utc": "2026-09-16T18:47:12.767144+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "track_id",
+      "rowKey": 309662892,
+      "value": 133,
+      "callerRva": "0x27de79"
+    },
+    {
+      "utc": "2026-09-16T18:47:12.767663+00:00",
+      "kind": "stage-db-value",
+      "table": "track_model",
+      "column": "id",
+      "rowKey": 309662892,
+      "value": 444,
+      "callerRva": "0x27de90"
+    }
+  ]
+}

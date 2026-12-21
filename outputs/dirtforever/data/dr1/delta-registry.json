@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "deltas": [
+    {
+      "Match": {
+        "TrackId": 441,
+        "VehicleClassId": 77,
+        "WeatherId": 1,
+        "LightingId": 1
+      },
+      "OverallTimeMs": 193920,
+      "SplitTimesMs": [
+        47401,
+        55520,
+        39639,
+        51360,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Match": {
+        "TrackId": 441,
+        "VehicleClassId": 69,
+        "WeatherId": 1,
+        "LightingId": 1
+      },
+      "OverallTimeMs": 222222,
+      "SplitTimesMs": [
+        57328,
+        52314,
+        53407,
+        59173,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Match": {
+        "TrackId": 439,
+        "VehicleClassId": 77,
+        "WeatherId": 1,
+        "LightingId": 1
+      },
+      "OverallTimeMs": 173017,
+      "SplitTimesMs": [
+        44471,
+        41116,
+        41046,
+        46384,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Match": {
+        "TrackId": 441,
+        "VehicleClassId": 73,
+        "WeatherId": 1,
+        "LightingId": 1
+      },
+      "OverallTimeMs": 182724,
+      "SplitTimesMs": [
+        47138,
+        43016,
+        43915,
+        48655,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Match": {
+        "TrackId": 463,
+        "VehicleClassId": 77,
+        "WeatherId": 0,
+        "LightingId": 0
+      },
+      "OverallTimeMs": 182632,
+      "SplitTimesMs": [49210, 42470, 42488, 48464, 0, 0, 0, 0, 0, 0]
+    },
+    {
+      "Match": {
+        "TrackId": 527,
+        "VehicleClassId": 77,
+        "WeatherId": 0,
+        "LightingId": 0
+      },
+      "OverallTimeMs": 153498,
+      "SplitTimesMs": [38691, 38621, 38494, 37692, 0, 0, 0, 0, 0, 0]
+    },
+    {
+      "Match": {
+        "TrackId": 513,
+        "VehicleClassId": 77,
+        "WeatherId": 0,
+        "LightingId": 0
+      },
+      "OverallTimeMs": 218858,
+      "SplitTimesMs": [58041, 52908, 53112, 54797, 0, 0, 0, 0, 0, 0]
+    },
+    {
+      "Match": {
+        "TrackId": 511,
+        "VehicleClassId": 77,
+        "WeatherId": 0,
+        "LightingId": 0
+      },
+      "OverallTimeMs": 439984,
+      "SplitTimesMs": [59330, 53964, 53985, 53957, 54135, 53826, 54094, 56693, 0, 0]
+    },
+    {
+      "Match": {
+        "TrackId": 497,
+        "VehicleClassId": 77,
+        "WeatherId": 0,
+        "LightingId": 0
+      },
+      "OverallTimeMs": 166441,
+      "SplitTimesMs": [39811, 38919, 39300, 48411, 0, 0, 0, 0, 0, 0]
+    }
+  ]
+}

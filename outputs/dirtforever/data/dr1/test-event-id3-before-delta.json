@@ -1,0 +1,75 @@
+{
+  "status": "experimental-tile-test",
+  "notes": "Development fresh-attempt ID3; ID2 remains entered after restart despite GameOptions3. Fresh identities are a temporary testing workaround, not verified same-event retries. Do not finish pending achievement verification.",
+  "intendedStage": "Bidno Moorland (Sprint), Powys, Wales; Midday / Cloudy; uk/hafren_rally_01/route_4",
+  "EventMeta": {
+    "EventId": 3,
+    "Name": "DR1 Preservation Test 3",
+    "PromoEventAd": "",
+    "TextureString": "",
+    "GameModeId": 27,
+    "ExpiryTime": 1893456000,
+    "UnlockEventId": -1,
+    "EventType": 0,
+    "SponsorIDs": [],
+    "EventStatus": 0,
+    "EventRestart": true,
+    "StageRestart": true,
+    "EventCompType": 0,
+    "GameOptions": 3
+  },
+  "StageData": {
+    "CountryDBID": 2,
+    "TotalStages": 1,
+    "AvailableStages": 1,
+    "Stages": [
+      {
+        "StageId": 1,
+        "TrackModelId": 441,
+        "TimeOfDayId": 3,
+        "WeatherId": 2,
+        "HasServiceArea": true,
+        "StageBest": -1,
+        "Difficulty": 0,
+        "HeatLaps": 0,
+        "SemiLaps": 0,
+        "FinalLaps": 0,
+        "TargetTime": {
+          "OverallTime": -1,
+          "Split1": -1,
+          "Split2": -1,
+          "Split3": -1,
+          "Split4": -1,
+          "Split5": -1,
+          "Split6": -1,
+          "Split7": -1,
+          "Split8": -1,
+          "Split9": -1,
+          "Split10": -1
+        },
+        "GameOptions": 0
+      }
+    ]
+  },
+  "Restrictions": {
+    "VehicleIDs": [],
+    "VehicleClassIDs": [],
+    "MftrCountryIDs": [],
+    "DriveTrainIDs": [],
+    "ManufacturerIDs": [],
+    "MaxBHP": 0
+  },
+  "Rewards": {
+    "TierRewards": []
+  },
+  "sourceEvidence": "stage-441-evidence.json",
+  "verifiedFieldNotes": {
+    "EventType": "0 selects first slot; GetEvents consumer 0x6ec350 compares event+0xd4 against slot index 0..5; catalogue must be sorted by EventType.",
+    "TimeOfDayId": "3 converts to lighting enum 1 (day_alt) in 0x6da740 at 0x6dab03..0x6dab40, matching loaded lighting assets.",
+    "GameModeId": "27 -> internal0 at 0x6da881; internal0 selects enable_in_rally at 0x6daee6..0x6daef0.",
+    "WeatherId": "V3 model441 row has weather enum1 (wet); online converter maps wire2 to enum1. User-facing Midday / Cloudy; no assertion that rain was falling.",
+    "CountryDBID": "V4 model441 row: country raw4 -> internal country2 via 0x6e3898, same event field used by online CountryDBID. Region3 is separate.",
+    "GameOptions": "Bits 0/1 feed internal flags +4501/+4500, then active event +4539/+4538. Enabled for experimental replay test; repeat entry not yet verified."
+  },
+  "testPolicy": "Expiry 2030-01-01 UTC; unlock -1; status/competition/difficulty 0; absent times -1; empty restrictions and zero MaxBHP. These are test values, not recovered original server policy."
+}

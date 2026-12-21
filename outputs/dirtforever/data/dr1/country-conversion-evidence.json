@@ -1,0 +1,19 @@
+{
+  "source": "drt.exe 0x6e2efc reads track_model table0x101 column8; jump table0x6e3898 converts raw value to internal country at template+0x84; 0x6eb7fa copies to event+0x24, also destination of online CountryDBID at 0x6da839.",
+  "rawCountryToInternalEventCountry": {
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 10,
+    "6": -1,
+    "7": -1,
+    "8": 3,
+    "9": 11,
+    "10": 4,
+    "11": 5,
+    "12": 6,
+    "13": 7,
+    "14": 8
+  },
+  "status": "V4 selected model441 raw country4 verified; maps to online event CountryDBID2."
+}

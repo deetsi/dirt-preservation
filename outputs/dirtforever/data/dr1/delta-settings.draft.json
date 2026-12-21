@@ -1,0 +1,21 @@
+{
+  "Match": {
+    "TrackId": 441,
+    "VehicleClassId": 77,
+    "WeatherId": 1,
+    "LightingId": 1
+  },
+  "OverallTimeMs": 300000,
+  "SplitTimesMs": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ]
+}
