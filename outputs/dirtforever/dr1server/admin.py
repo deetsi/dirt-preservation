@@ -81,6 +81,8 @@ def create_admin_server(publisher, dashboard_path: Path, port: int = 8765) -> Th
                 return self.reply(200, publisher.catalog)
             if self.path == "/api/state":
                 return self.reply(200, publisher.state())
+            if self.path == "/api/deltas":
+                return self.reply(200, publisher.delta_catalog())
             self.reply(404, {"error": "Not found"})
 
         def do_POST(self):
@@ -98,6 +100,14 @@ def create_admin_server(publisher, dashboard_path: Path, port: int = 8765) -> Th
                 if self.path == "/api/replenish":
                     publisher.maintain()
                     return self.reply(200, publisher.state())
+                if self.path == "/api/reroll":
+                    return self.reply(200, publisher.reroll(data.get("new_player_friendly")))
+                if self.path == "/api/settings":
+                    return self.reply(200, publisher.update_settings(data))
+                if self.path == "/api/delta-settings":
+                    return self.reply(
+                        200, publisher.update_delta_offset(data.get("wr_offset_percent"))
+                    )
                 return self.reply(404, {"error": "Not found"})
             except (ValueError, KeyError, TypeError) as exc:
                 self.reply(400, {"error": str(exc)})

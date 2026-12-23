@@ -13,14 +13,17 @@ import sys
 import threading
 import time
 
-ROOT = Path(__file__).resolve().parent
+from dr1.setup import find_steam_game, is_frozen, resource_root, runtime_paths
+
+ROOT = resource_root()
 SERVER_ROOT = ROOT / "outputs/dirtforever"
 GAME = Path(r"C:\Program Files (x86)\Steam\steamapps\common\DiRT Rally\drt.exe")
 
 
 def resolve_game_exe(game_arg):
     if game_arg is None:
-        return GAME
+        detected = find_steam_game()
+        return (detected / "drt.exe") if detected is not None else GAME
     path = Path(game_arg)
     return path / "drt.exe" if path.is_dir() else path
 
@@ -35,6 +38,7 @@ def commands(
     special=False,
     service_test=False,
     game=None,
+    capture_output_dir=None,
 ):
     server = [
         sys.executable,
@@ -61,10 +65,11 @@ def commands(
         server += ["--extra-event-file", "data/dr1/weekly-test.json"]
     if monthly:
         server += ["--extra-event-file", "data/dr1/monthly-test.json"]
-    capture = [
-        sys.executable,
-        "-u",
-        str(ROOT / "outputs/capture-egonet.py"),
+    if is_frozen():
+        capture = [sys.executable, "--worker-capture"]
+    else:
+        capture = [sys.executable, "-u", str(ROOT / "outputs/capture-egonet.py")]
+    capture += [
         "--seconds",
         str(seconds),
         "--redirect-port",
@@ -75,6 +80,8 @@ def commands(
         "--observe-delta-state",
         "--observe-restrictions",
     ]
+    if capture_output_dir is not None:
+        capture += ["--output-dir", str(capture_output_dir)]
     if single_event_hook:
         capture += ["--single-event-delta"]
     if monthly:
@@ -199,7 +206,8 @@ def run(args):
                 )
         except (ConnectionRefusedError, socket.timeout):
             pass
-    cert = args.certificate_dir or ROOT / "outputs/dr1-certs"
+    paths = runtime_paths()
+    cert = args.certificate_dir or paths["certs"]
     previous_workspace = getattr(args, "previous_workspace", None)
     if (
         args.certificate_dir is None
@@ -217,6 +225,7 @@ def run(args):
         libraries = previous_workspace / "work/python-libs"
         if libraries.is_dir():
             env["PYTHONPATH"] = str(libraries) + os.pathsep + env.get("PYTHONPATH", "")
+    capture_out = paths["captures"] if is_frozen() else None
     server_command, capture_command = commands(
         cert,
         args.seconds,
@@ -226,7 +235,8 @@ def run(args):
         getattr(args, "monthly", False),
         getattr(args, "special", False),
         getattr(args, "service_test", False),
-        game=game_exe if getattr(args, "game", None) is not None else None,
+        game=game_exe,
+        capture_output_dir=capture_out,
     )
     if getattr(args, "generated", None):
         if any(
@@ -279,10 +289,9 @@ def run(args):
         capture_command.remove("--single-event-delta")
     # Verify Frida import, certificate identity and executable hash before starting anything.
     subprocess.run(capture_command + ["--check"], cwd=ROOT, env=env, check=True)
-    logs = (
-        ROOT
-        / "outputs/dirtforever/runtime"
-        / ("launcher-" + datetime.datetime.now().strftime("%Y%m%d-%H%M%S") + "-" + str(os.getpid()))
+    log_parent = paths["logs"] if is_frozen() else (ROOT / "outputs/dirtforever/runtime")
+    logs = log_parent / (
+        "launcher-" + datetime.datetime.now().strftime("%Y%m%d-%H%M%S") + "-" + str(os.getpid())
     )
     logs.mkdir(parents=True, exist_ok=False)
     if getattr(args, "unrestricted_second_daily", False):
@@ -360,7 +369,7 @@ def run(args):
                 print(f"Could not stop owned {child.name}: {error}", flush=True)
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--game",
@@ -409,7 +418,7 @@ def main():
         help="Diagnostic copy with only second Daily class restriction removed",
     )
     parser.add_argument("--no-single-event-hook", action="store_true")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     if args.seconds < 180:
         parser.error("--seconds must be at least180")
     try:

@@ -8,7 +8,11 @@ import random
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = (
+    Path(sys._MEIPASS)
+    if getattr(sys, "frozen", False) and hasattr(sys, "_MEIPASS")
+    else Path(__file__).resolve().parent
+)
 SERVER = ROOT / "outputs/dirtforever"
 sys.path.insert(0, str(SERVER))
 from dr1server.constants import (

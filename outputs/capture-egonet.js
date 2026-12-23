@@ -19,6 +19,7 @@ function install(m) {
   if (installed || m.name.toLowerCase() !== 'winhttp.dll') return;
   installed = true;
   const queryOption = new SystemFunction(m.getExportByName('WinHttpQueryOption'),'int',['pointer','uint','pointer','pointer'],Process.arch==='ia32'?'stdcall':'win64');
+  const setOption = new SystemFunction(m.getExportByName('WinHttpSetOption'),'int',['pointer','uint','pointer','uint'],Process.arch==='ia32'?'stdcall':'win64');
   function lookup(h) {
     let r=requests.get(key(h));if(r)return r;
     const buf=Memory.alloc(65536),size=Memory.alloc(4);size.writeU32(65536);
@@ -59,7 +60,20 @@ function install(m) {
     onEnter(a) { const r=lookup(a[0]);if(r)event('request-headers',r,{headers:wide(a[1],a[2].toUInt32())}); }
   });
   hook('WinHttpSendRequest',{
-    onEnter(a) { this.r=lookup(a[0]);if(this.r){event('send',this.r,{headers:wide(a[1],a[2].toUInt32()),totalLength:a[5].toUInt32()});bytes('request-body',this.r,a[3],a[4].toUInt32());} },
+    onEnter(a) {
+      this.r=lookup(a[0]);
+      if(this.r){
+        if(globalThis.DR1_REDIRECT_PORT && globalThis.DR1_ALLOW_LOCAL_CA) {
+          // Only for redirected localhost EgoNet requests; DR1's own crypt32 check
+          // still pins our exact leaf cert in dr1-certificate-store.js.
+          const secFlags = Memory.alloc(4);
+          secFlags.writeU32(0x00001100);
+          setOption(a[0], 31, secFlags, 4);
+        }
+        event('send',this.r,{headers:wide(a[1],a[2].toUInt32()),totalLength:a[5].toUInt32()});
+        bytes('request-body',this.r,a[3],a[4].toUInt32());
+      }
+    },
     onLeave(ret) { if(this.r)event('send-return',this.r,{success:!ret.isNull(),lastError:this.lastError}); }
   });
   hook('WinHttpWriteData',{

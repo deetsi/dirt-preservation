@@ -9,7 +9,11 @@ from .issued import transaction
 from .rotation import Rotation
 from .events import load_event
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = (
+    Path(sys._MEIPASS)
+    if getattr(sys, "frozen", False) and hasattr(sys, "_MEIPASS")
+    else Path(__file__).resolve().parents[3]
+)
 
 
 def dependencies():
@@ -106,7 +110,7 @@ def ensure_horizon(path, now, registry, builder=None, expiry=None):
                     temp.replace(target)
                     raw, _ = load_event(target)
                     issued[str(meta["EventId"])] = raw
-                    data["windows"].append({"start": start, "event_file": str(target)})
+                    data["windows"].append({"start": start, "event_file": target.name})
                     ends[slot] = meta["ExpiryTime"]
                     needs[slot] -= 1
                     added.append(raw)

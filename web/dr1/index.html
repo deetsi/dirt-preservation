@@ -1,72 +1,163 @@
 <!doctype html>
 <html lang="en">
-  <meta charset="utf-8" /><meta
-    name="viewport"
-    content="width=device-width,initial-scale=1"
-  />
-  <title>DiRT Preservation · Local server</title>
-  <link rel="stylesheet" href="/static/dashboard.css" />
-  <header>
-    <span class="badge">LOCAL SERVER · SINGLE PLAYER</span>
-    <h1>DiRT Preservation</h1>
-    <p>Keep events running. Build your next league season.</p>
-  </header>
-  <section>
-    <div class="row">
-      <h2>Online event queue</h2>
-      <button id="refresh">Refresh</button
-      ><button id="maintain">Check queue reserve</button>
-    </div>
-    <p id="queue"></p>
-    <div id="active"></div>
-    <small
-      >Daily and Special: 24 hours · Weekly: 7 days · Monthly: calendar month.
-      Successors are generated automatically; refreshing does not replace active
-      events.</small
-    >
-  </section>
-  <section>
-    <h2>Custom league season</h2>
-    <p>
-      Events run consecutively from publication. Add more events for a longer
-      season. Each rally event supports 1–24 stages in this adapter; larger
-      configurations need game testing. Publishing is final: use a fresh season
-      for changes.
-    </p>
-    <label
-      >League name<input id="name" value="My Rally League" maxlength="100"
-    /></label>
-    <div id="events"></div>
-    <button id="add">+ Add event</button>
-    <details>
-      <summary>Advanced draft JSON / save a draft</summary>
-      <p>
-        Export the form to save a draft locally. Import restores it for editing.
-        The server validates known IDs; experimental conditions allow any
-        combination of those IDs. No files are uploaded anywhere.
-      </p>
-      <div class="row">
-        <button id="export">Export form</button
-        ><button id="import">Import draft</button
-        ><button id="download">Download draft</button>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DiRT Preservation · Local Server</title>
+    <link rel="stylesheet" href="/static/dashboard.css" />
+    <meta name="dr1-token" content="__TOKEN__" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <span class="badge">LOCAL SERVER · SINGLE PLAYER</span>
+        <h1>DiRT Rally Preservation</h1>
+        <p class="subtitle">Online events, custom league seasons, and WR-calibrated Single Event Deltas.</p>
       </div>
-      <textarea id="draft" spellcheck="false"></textarea>
-    </details>
-    <button class="primary" id="publish">
-      Publish season — start its clock
-    </button>
-    <p>
-      Restart flags are experimental and need an in-game check. Target time is
-      an optional stage reference, not the calibrated Single Event delta
-      service. Leagues use your real finishes; simulated competitors are
-      disabled in this server profile.
-    </p>
-  </section>
-  <section>
-    <h2>Published leagues</h2>
-    <div id="leagues"></div>
-  </section>
-  <p id="message" role="status"></p>
-  <meta name="dr1-token" content="__TOKEN__" />
-  <script src="/static/dashboard.js" defer></script>
+      <div class="status-pills" id="status-pills">
+        <span class="pill" id="pill-events">Loading…</span>
+        <span class="pill" id="pill-delta">Delta: …</span>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="online" role="tab" aria-selected="true">Online Events</button>
+      <button class="tab" data-tab="leagues" role="tab" aria-selected="false">Custom Leagues</button>
+      <button class="tab" data-tab="deltas" role="tab" aria-selected="false">Single Event Deltas</button>
+    </nav>
+
+    <div id="message" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- TAB 1: ONLINE EVENTS -->
+    <main id="tab-online" class="tab-panel active">
+      <section>
+        <div class="section-head">
+          <div>
+            <h2>Active Online Events</h2>
+            <p id="queue" class="muted">Loading event queue…</p>
+          </div>
+          <div class="row">
+            <button id="refresh">Refresh</button>
+            <button id="maintain">Check reserve</button>
+            <button id="reroll" class="accent">Generate fresh lineup</button>
+          </div>
+        </div>
+
+        <label class="inline-toggle">
+          <input type="checkbox" id="new-player-toggle" />
+          <span>New-player friendly generation (skip "must own car" Specials in newly generated events)</span>
+        </label>
+
+        <div id="active" class="card-grid"></div>
+
+        <details class="upcoming-box">
+          <summary>Next up in queue</summary>
+          <div id="upcoming" class="card-grid compact"></div>
+        </details>
+
+        <small class="footnote">
+          Daily &amp; Special: 24h · Weekly: 7 days · Monthly: calendar month. Successors replenish automatically; refreshing does not replace active events.
+        </small>
+      </section>
+    </main>
+
+    <!-- TAB 2: CUSTOM LEAGUES -->
+    <main id="tab-leagues" class="tab-panel">
+      <section>
+        <div class="section-head">
+          <div>
+            <h2>Custom League Builder</h2>
+            <p class="muted">
+              Build a season manually or start from a quick random preset. Events run consecutively from publication (1–24 stages per rally event). Publishing is final.
+            </p>
+          </div>
+        </div>
+
+        <div class="preset-bar">
+          <span class="preset-label">Quick random presets:</span>
+          <button id="preset-sprint">Random 3-Stage Sprint</button>
+          <button id="preset-rally">Random 6-Stage Rally</button>
+          <button id="preset-season">Random 3-Country Season</button>
+        </div>
+
+        <label class="league-name-field">
+          League name
+          <input id="name" value="My Rally League" maxlength="100" />
+        </label>
+
+        <div id="events"></div>
+
+        <div class="row action-bar">
+          <button id="add">+ Add event</button>
+          <button class="primary" id="publish">Publish season — start its clock</button>
+        </div>
+
+        <details>
+          <summary>Advanced draft JSON / save &amp; load draft</summary>
+          <p class="muted">
+            Export to save a draft locally, or paste/import JSON to resume editing. Everything stays on your PC.
+          </p>
+          <div class="row">
+            <button id="export">Export form</button>
+            <button id="import">Import draft</button>
+            <button id="download">Download draft</button>
+          </div>
+          <textarea id="draft" spellcheck="false"></textarea>
+        </details>
+      </section>
+
+      <section>
+        <h2>Published Leagues</h2>
+        <div id="leagues" class="league-list"></div>
+      </section>
+    </main>
+
+    <!-- TAB 3: SINGLE EVENT DELTAS -->
+    <main id="tab-deltas" class="tab-panel">
+      <section>
+        <div class="section-head">
+          <div>
+            <h2>Single Event Delta Targets</h2>
+            <p class="muted">
+              WR-calibrated targets for all 72 Rally stages and 12 Pikes Peak layouts. Adjust difficulty live — takes effect on your very next stage load without restarting.
+            </p>
+          </div>
+        </div>
+
+        <div id="delta-controls" class="delta-bar">
+          <label>
+            WR Pace Offset (<strong id="delta-offset-readout">+3.0%</strong> slower than estimated WR)
+            <input type="range" id="delta-slider" min="-5" max="20" step="0.5" value="3" />
+          </label>
+          <label class="compact-input">
+            Exact %
+            <input type="number" id="delta-number" min="-25" max="50" step="0.5" value="3" />
+          </label>
+          <button id="delta-apply" class="primary">Apply live</button>
+        </div>
+
+        <div class="row filter-bar">
+          <label>
+            Discipline
+            <select id="delta-discipline">
+              <option value="rally">Rally (72 stages)</option>
+              <option value="hillclimb">Hillclimb · Pikes Peak (12 layouts)</option>
+            </select>
+          </label>
+          <label>
+            Vehicle class
+            <select id="delta-class"></select>
+          </label>
+          <label class="grow">
+            Search stage or country
+            <input id="delta-search" type="search" placeholder="e.g. Pant Mawr, Finland, Sector 1…" />
+          </label>
+        </div>
+
+        <div id="delta-table-wrap"></div>
+      </section>
+    </main>
+
+    <script src="/static/dashboard.js" defer></script>
+  </body>
 </html>

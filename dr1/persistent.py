@@ -12,9 +12,12 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+from dr1.setup import resource_root
+
+ROOT = resource_root()
 SERVER = ROOT / "outputs/dirtforever"
-sys.path.insert(0, str(SERVER))
+if str(SERVER) not in sys.path:
+    sys.path.insert(0, str(SERVER))
 from dr1server.constants import (
     MODE_RALLY,
     MODE_RALLYCROSS,
@@ -36,14 +39,36 @@ from dr1server.leagues import LeagueFixture
 from dr1server.replenish import ensure_horizon
 from dr1server.rotation import Rotation
 from dr1server.server import create_probe, DR1Handler
-from dr1.delta_model import load_wr_delta_model
+from dr1.delta_model import HILLCLIMB_CLASS_IDS, RALLY_CLASS_IDS, load_wr_delta_model
 from dr1.event_timers import expiry_for_slot
+
+SLOT_LABELS = {
+    0: "Daily 1",
+    4: "Daily 2",
+    1: "Weekly 1",
+    5: "Weekly 2",
+    2: "Monthly",
+    3: "Special",
+}
+SLOT_ORDER = (0, 4, 1, 5, 2, 3)
+DISCIPLINE_LABELS = {
+    MODE_RALLY: "Rally",
+    MODE_RALLYCROSS: "Rallycross",
+    MODE_HILLCLIMB: "Hillclimb",
+}
 
 
 def build_delta_resolver(model_input_path, config_path=None, wr_offset_percent=None):
     """Build a dynamic Single Event WR delta resolver from the calibrated model."""
     model = load_wr_delta_model(model_input_path, config_path, wr_offset_percent)
+    return make_resolver_from_model(model), {
+        "enabled": True,
+        "stages": model.stage_count,
+        "wr_offset_percent": model.wr_offset_percent,
+    }
 
+
+def make_resolver_from_model(model):
     def resolve(match):
         track_id = match["TrackId"]
         class_id = match["VehicleClassId"]
@@ -63,12 +88,7 @@ def build_delta_resolver(model_input_path, config_path=None, wr_offset_percent=N
             }
         )
 
-    info = {
-        "enabled": True,
-        "stages": model.stage_count,
-        "wr_offset_percent": model.wr_offset_percent,
-    }
-    return resolve, info
+    return resolve
 
 
 def write_json(path, value):
@@ -92,24 +112,142 @@ class Publisher:
     running in other processes. Neither lock makes this a multi-user service.
     """
 
-    def __init__(self, root, source):
+    def __init__(self, root, source, registry=None):
         self.root = Path(root).resolve()
         self.source = Path(source).resolve()
         self.root.mkdir(parents=True, exist_ok=True)
         self.lock = threading.RLock()
-        self.registry = SERVER / "runtime/issued-events.json"
+        self.registry = (
+            Path(registry).resolve()
+            if registry is not None
+            else SERVER / "runtime/issued-events.json"
+        )
         self.rotation = self.root / "rotation.json"
         self.leagues = self.root / "leagues.json"
+        self.settings_path = self.root / "settings.json"
         self.app = None
         self.last_error = None
+        self.delta_model = None
+        self.delta_config_path = None
         self.delta_info = {"enabled": False, "stages": 0, "wr_offset_percent": None}
         self.catalog = self.make_catalog()
+        self._stages_by_id = {s["id"]: s for s in self.catalog["stages"]}
+        self._cars_by_id = {c["id"]: c for c in self.catalog["cars"]}
+        self._classes_by_id = {c["id"]: c for c in self.catalog["classes"]}
         self.template = json.loads((SERVER / "data/dr1/service-test.json").read_text())
         spec = importlib.util.spec_from_file_location(
             "persistent_generator", ROOT / "Generate-DR1Events.py"
         )
         self.generator = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(self.generator)
+
+    def load_settings(self):
+        defaults = {"new_player_friendly": False}
+        if not self.settings_path.is_file():
+            return defaults
+        try:
+            saved = json.loads(self.settings_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return defaults
+        return {
+            "new_player_friendly": bool(saved.get("new_player_friendly", False)),
+        }
+
+    def update_settings(self, patch):
+        with self.lock:
+            current = self.load_settings()
+            if "new_player_friendly" in patch:
+                if type(patch["new_player_friendly"]) is not bool:
+                    raise ValueError("new_player_friendly must be Boolean")
+                current["new_player_friendly"] = patch["new_player_friendly"]
+            write_json(self.settings_path, current)
+            return self.state()
+
+    def attach_delta(self, model_input_path, config_path=None, wr_offset_percent=None):
+        model = load_wr_delta_model(model_input_path, config_path, wr_offset_percent)
+        self.delta_model = model
+        self.delta_config_path = Path(config_path) if config_path is not None else None
+        self.delta_info = {
+            "enabled": True,
+            "stages": model.stage_count,
+            "wr_offset_percent": model.wr_offset_percent,
+        }
+        return make_resolver_from_model(model)
+
+    def delta_catalog(self):
+        with self.lock:
+            if self.delta_model is None:
+                return {"enabled": False, "wr_offset_percent": None, "classes": [], "stages": []}
+            model = self.delta_model
+            all_classes = [
+                {
+                    "id": cid,
+                    "name": self._classes_by_id.get(cid, {}).get(
+                        "name", model.classes[cid]["class_name"]
+                    ),
+                    "discipline": "rally" if cid in RALLY_CLASS_IDS else "hillclimb",
+                }
+                for cid in (*RALLY_CLASS_IDS, *HILLCLIMB_CLASS_IDS)
+                if cid in model.classes
+            ]
+            rows = []
+            for sid, st in sorted(
+                model.stages.items(),
+                key=lambda kv: (kv[1].get("discipline", ""), kv[1].get("region", 0), kv[0]),
+            ):
+                disc = st.get("discipline", "rally")
+                cids = RALLY_CLASS_IDS if disc == "rally" else HILLCLIMB_CLASS_IDS
+                targets = {}
+                for cid in cids:
+                    if model.supports(sid, cid):
+                        targets[str(cid)] = model.estimate(
+                            sid, cid, weather_id=0, lighting_id=0
+                        ).overall_ms
+                cat_stage = self._stages_by_id.get(sid, {})
+                rows.append(
+                    {
+                        "id": sid,
+                        "name": st["name"],
+                        "location": cat_stage.get(
+                            "location", "Pikes Peak" if disc == "hillclimb" else ""
+                        ),
+                        "surface": st["surface"],
+                        "discipline": disc,
+                        "length_m": round(st.get("asset_distance_m", 0)),
+                        "targets_ms": targets,
+                    }
+                )
+            return {
+                "enabled": True,
+                "wr_offset_percent": model.wr_offset_percent,
+                "classes": all_classes,
+                "stages": rows,
+            }
+
+    def update_delta_offset(self, wr_offset_percent):
+        if isinstance(wr_offset_percent, bool) or not isinstance(wr_offset_percent, (int, float)):
+            raise ValueError("wr_offset_percent must be a number")
+        value = round(float(wr_offset_percent), 2)
+        if not -25.0 <= value <= 50.0:
+            raise ValueError("wr_offset_percent must be between -25 and 50")
+        with self.lock:
+            if self.delta_model is None:
+                raise ValueError("Single Event WR delta serving is disabled")
+            self.delta_model.wr_offset_percent = value
+            self.delta_info = {
+                "enabled": True,
+                "stages": self.delta_model.stage_count,
+                "wr_offset_percent": value,
+            }
+            if self.delta_config_path is not None and self.delta_config_path.is_file():
+                try:
+                    cfg = json.loads(self.delta_config_path.read_text(encoding="utf-8"))
+                    if isinstance(cfg.get("wr_calibration"), dict):
+                        cfg["wr_calibration"]["wr_offset_percent"] = value
+                        write_json(self.delta_config_path, cfg)
+                except OSError:
+                    pass
+            return self.delta_catalog()
 
     def make_catalog(self):
         tables = json.loads((self.source / "selected-tables.json").read_text(encoding="utf-8"))
@@ -222,7 +360,7 @@ class Publisher:
                         write_json(path, event)
                         raw, _ = load_event(path)
                         issued[str(raw["EventMeta"]["EventId"])] = raw
-                        windows.append({"start": now, "event_file": str(path)})
+                        windows.append({"start": now, "event_file": path.name})
                 write_json(
                     self.rotation,
                     {
@@ -246,12 +384,59 @@ class Publisher:
             self.maintain()
 
     def build(self, seed, first, source):
-        events, summary = self.generator.build(seed, first, source)
+        settings = self.load_settings()
+        special_type = "random"
+        if settings.get("new_player_friendly"):
+            import random as _random
+
+            special_type = _random.Random(seed).choice(
+                ["rally", "hillclimb", "rallycross", "wager"]
+            )
+        events, summary = self.generator.build(seed, first, source, special_type=special_type)
         tiers = json.loads((SERVER / "data/dr1/reward-policy.json").read_text())["tiers"]
         for event in events:
             if event["EventMeta"]["EventCompType"] != COMPETITION_WAGER:
                 event["Rewards"]["TierRewards"] = copy.deepcopy(tiers)
         return events, summary
+
+    def reroll(self, new_player_friendly=None):
+        """Generate a fresh 6-slot active Online Event lineup with new immutable IDs."""
+        with self.lock:
+            if new_player_friendly is not None:
+                if type(new_player_friendly) is not bool:
+                    raise ValueError("new_player_friendly must be Boolean")
+                self.update_settings({"new_player_friendly": new_player_friendly})
+            now = int(time.time())
+            with transaction(self.rotation) as rot_data, transaction(self.registry) as issued:
+                first = (
+                    max(
+                        [99]
+                        + [int(k) for k in issued]
+                        + [
+                            int(p.stem[6:])
+                            for p in self.root.glob("event-*.json")
+                            if p.stem[6:].isdigit()
+                        ]
+                    )
+                    + 1
+                )
+                events, _ = self.build(secrets.randbits(32), first, self.source)
+                windows = []
+                for event in events:
+                    event["EventMeta"]["ExpiryTime"] = expiry_for_slot(
+                        event["EventMeta"]["EventType"],
+                        datetime.fromtimestamp(now, timezone.utc),
+                    )
+                    path = self.root / f"event-{event['EventMeta']['EventId']}.json"
+                    write_json(path, event)
+                    raw, _ = load_event(path)
+                    issued[str(raw["EventMeta"]["EventId"])] = raw
+                    windows.append({"start": now, "event_file": path.name})
+                rot_data["version"] = 1
+                rot_data["windows"] = windows
+                rot_data["replenish"] = {"source": str(self.source), "reserve": 3}
+            self.maintain()
+            return self.state()
 
     def maintain(self):
         with self.lock:
@@ -422,7 +607,7 @@ class Publisher:
                 write_json(path, event)
                 raw, _ = load_event(path)
                 issued[str(first + i)] = raw
-                files.append(str(path))
+                files.append(path.name)
             row = {
                 "league_id": first,
                 "name": name,
@@ -444,28 +629,119 @@ class Publisher:
                 self.app.league = league
             return row
 
+    def _describe_event(self, e, start, end, completed_ids):
+        meta = e["EventMeta"]
+        slot = meta["EventType"]
+        mode = meta["GameModeId"]
+        restrictions = e.get("Restrictions", {})
+        veh_ids = restrictions.get("VehicleIDs") or []
+        cls_ids = restrictions.get("VehicleClassIDs") or []
+        if veh_ids:
+            restriction = ", ".join(
+                self._cars_by_id.get(vid, {}).get("name", f"Car #{vid}") for vid in veh_ids
+            )
+        elif cls_ids:
+            restriction = ", ".join(
+                self._classes_by_id.get(cid, {}).get("name", f"Class #{cid}") for cid in cls_ids
+            )
+        else:
+            restriction = "Open"
+        locations = []
+        stage_list = []
+        for s in e["StageData"]["Stages"]:
+            info = self._stages_by_id.get(s["TrackModelId"], {})
+            loc = info.get("location", "Unknown")
+            if loc not in locations:
+                locations.append(loc)
+            stage_list.append(
+                {
+                    "name": info.get("name", f"Stage #{s['TrackModelId']}"),
+                    "location": loc,
+                    "service": bool(s.get("HasServiceArea")),
+                }
+            )
+        return {
+            "id": meta["EventId"],
+            "name": meta["Name"],
+            "slot": slot,
+            "slot_label": SLOT_LABELS.get(slot, f"Slot {slot}"),
+            "start": start,
+            "end": end,
+            "stages": e["StageData"]["TotalStages"],
+            "mode": mode,
+            "discipline": DISCIPLINE_LABELS.get(mode, f"Mode {mode}"),
+            "locations": locations,
+            "stage_list": stage_list,
+            "restriction": restriction,
+            "owned": bool(meta.get("GameOptions", 0) & OPTION_REQUIRE_OWNED_CAR),
+            "wager": meta.get("EventCompType") == COMPETITION_WAGER,
+            "hardcore": bool(
+                e.get("generation", {}).get("hardcore") or "hardcore" in meta["Name"].lower()
+            ),
+            "completed": meta["EventId"] in completed_ids,
+        }
+
+    def _completed_event_ids(self):
+        lb = self.root / "leaderboard.json"
+        if not lb.is_file():
+            return set()
+        try:
+            data = json.loads(lb.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return set()
+        entries = data.get("events", data) if isinstance(data, dict) else {}
+        return {int(k) for k, v in entries.items() if str(k).isdigit() and v}
+
     def state(self):
         with self.lock:
             now = int(time.time())
             rot = Rotation(self.rotation)
+            completed = self._completed_event_ids()
+            order_idx = {slot: i for i, slot in enumerate(SLOT_ORDER)}
+            active = sorted(
+                [
+                    self._describe_event(e, start, end, completed)
+                    for start, end, e in rot.windows
+                    if start <= now < end
+                ],
+                key=lambda item: order_idx.get(item["slot"], 99),
+            )
+            next_by_slot = {}
+            for start, end, e in rot.windows:
+                if start > now:
+                    slot = e["EventMeta"]["EventType"]
+                    if slot not in next_by_slot or start < next_by_slot[slot][0]:
+                        next_by_slot[slot] = (start, end, e)
+            upcoming = [
+                self._describe_event(e, start, end, completed)
+                for slot in SLOT_ORDER
+                if slot in next_by_slot
+                for start, end, e in [next_by_slot[slot]]
+            ]
+            leagues = json.loads(self.leagues.read_text(encoding="utf-8"))["leagues"]
+            enriched_leagues = []
+            for row in leagues:
+                season = row.get("season", {})
+                starts_at = season.get("starts_at", 0)
+                ends_at = season.get("ends_at", 0)
+                enriched_leagues.append(
+                    {
+                        **row,
+                        "active": starts_at <= now < ends_at,
+                        "ended": now >= ends_at,
+                        "event_count": len(row.get("event_files", [])),
+                    }
+                )
             return {
                 "now": now,
                 "queue_error": self.last_error,
                 "data_directory": str(self.root),
-                "active": [
-                    {
-                        "id": e["EventMeta"]["EventId"],
-                        "name": e["EventMeta"]["Name"],
-                        "slot": e["EventMeta"]["EventType"],
-                        "end": end,
-                        "stages": e["StageData"]["TotalStages"],
-                    }
-                    for start, end, e in rot.windows
-                    if start <= now < end
-                ],
+                "active": active,
+                "upcoming": upcoming,
                 "queued": sum(start > now for start, end, e in rot.windows),
-                "leagues": json.loads(self.leagues.read_text(encoding="utf-8"))["leagues"],
+                "leagues": enriched_leagues,
                 "delta": self.delta_info,
+                "settings": self.load_settings(),
             }
 
 
@@ -475,7 +751,7 @@ def admin_server(publisher, port=8765):
 
 
 def serve(args):
-    publisher = Publisher(args.data, args.source)
+    publisher = Publisher(args.data, args.source, registry=getattr(args, "registry", None))
     # Acquire the listener before writing state; a second instance must fail early.
     admin = admin_server(publisher, args.port)
     bridge = None
@@ -496,7 +772,7 @@ def serve(args):
         )
         delta_wr_offset = getattr(args, "delta_wr_offset", None)
         if not getattr(args, "no_delta", False) and delta_model_path and delta_model_path.is_file():
-            delta_resolver, publisher.delta_info = build_delta_resolver(
+            delta_resolver = publisher.attach_delta(
                 delta_model_path, delta_config_path, delta_wr_offset
             )
         bridge = create_probe(

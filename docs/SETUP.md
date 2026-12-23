@@ -1,17 +1,32 @@
 # Local setup
 
-## Requirements
+## Standalone EXE (recommended)
 
-- Windows, Steam and the supported DiRT Rally executable build.
-- Python 3.11 or newer, plus `python -m pip install -r requirements.txt` (`frida`, `cryptography`). Investigation tools additionally use `requirements-investigation.txt`.
-- The local extracted catalogue under `outputs/catalog-discovery/runtime/`, created once with `python tools/catalog/Extract_DR1Catalog.py` (pass `--game <folder>` if installed outside the default Steam path).
-- The locally prepared certificate/key pair under `outputs/dr1-certs/`, created once with `python outputs/prepare-dr1-certificate.py` (requires the installed [DiRT Forever](https://github.com/winrid/dirtforever) CA under `%APPDATA%\DirtForever\certs\`).
+Download `DR1-Server.exe` from GitHub Releases and double-click it — no Python or DiRT Forever installation is required.
 
-Certificates, game files, extracted assets and private runtime state are excluded from Git. Preparation and maintenance commands are listed in [Tools](TOOLS.md). Never commit private keys or raw authentication captures.
+On first run, `DR1-Server.exe` automatically:
+1. Detects your Steam DiRT Rally folder across Steam libraries (or lets you select it via **Game folder…**).
+2. Extracts the read-only game catalog (`selected-tables.json`, `language.json`, `rally-stages.csv`, `cars.csv`) directly in pure Python from `drt.exe` and `game.bin`.
+3. Prepares the local TLS certificate pair (reuses DiRT Forever's CA if installed, otherwise generates a standalone local CA scoped strictly to redirected localhost EgoNet traffic).
+4. Starts the persistent local server with 6 auto-generated Online Events, 18 queued successors, and 84-stage WR-calibrated Single Event Deltas.
 
-## Start the server and game independently
+Writable user data (catalog, certificates, schedules, leaderboards, custom leagues, delta config, and logs) is stored in `%LOCALAPPDATA%\DR1Preservation\`. Click **Data folder** or **Open logs** in the controller window to inspect it.
 
-From the repository root:
+> **Unsigned EXE notice:** Because `DR1-Server.exe` is an unsigned PyInstaller bundle containing Frida runtime hooks, Windows SmartScreen or Defender may prompt on first run. If you prefer not to run a prebuilt binary, run from source below or build the EXE yourself.
+
+## Running from source
+
+Requirements:
+- Windows, Steam, and the supported DiRT Rally 1.x Steam executable build.
+- Python 3.11+ with `python -m pip install -r requirements.txt` (`frida`, `cryptography`).
+
+Launch the desktop controller from the repository root:
+
+```powershell
+python DR1-Server-Control.py
+```
+
+Or run the server and game launcher from two terminals (first-run catalog extraction and certificate generation also run automatically on `Start-DR1Server.py`):
 
 ```powershell
 python Start-DR1Server.py
@@ -23,24 +38,19 @@ Open [the local dashboard](http://127.0.0.1:8765/). In another terminal:
 python Start-DR1.py --persistent-server
 ```
 
-Pass `--game "D:\Path\To\DiRT Rally"` if your game is installed outside `C:\Program Files (x86)\Steam\steamapps\common\DiRT Rally`. Use the launcher even when the server is already running: it starts the game-specific routing/certificate helper and enables the Single Event Community Delta menu option when the server has delta serving active. Closing the game stops that helper while leaving the server running. Ctrl+C in the server terminal stops the backend. The normal launcher without `--persistent-server` still owns a per-session server for prepared tests.
+`Start-DR1.py` auto-detects Steam libraries; pass `--game "D:\Path\To\DiRT Rally"` only if needed. Closing the game stops the capture/hook helper while leaving the persistent server running. Ctrl+C in the server terminal stops the backend.
 
-If PowerShell opens in System32, use full script paths or change directory first. Do not start two backends on port 8443.
+## Building the standalone EXE
 
-## Optional desktop controller
+```powershell
+python -m pip install -r requirements.txt pyinstaller
+python tools/packaging/Build-DR1ServerControl.py
+```
 
-`python DR1-Server-Control.py` opens the controller from source. Build the Windows executable with `python tools/packaging/Build-DR1ServerControl.py` after installing PyInstaller. Run `dist/DR1-Server/DR1-Server.exe` and keep the complete output folder together.
+This creates a single self-contained `dist\DR1-Server.exe`. Pass `--onedir --zip` instead if you prefer an unpacked folder (`dist\DR1-Server\`) + `dist\DR1-Server-Portable.zip` for slightly faster startup.
 
-The controller starts an owned server, shows status, links to the dashboard and starts the game separately. Closing its window minimizes it; Quit stops its owned server. An independently started server is detected but not stopped by the controller. The packaged GUI still depends on the project files and installed Python. Its adjacent JSON config stores their locations.
+## Troubleshooting & backups
 
-The service runs while the process and PC remain awake. Windows autostart and cloud hosting are not installed. Both game HTTPS (8443) and dashboard HTTP (8765) bind to loopback.
-
-## Updating and troubleshooting
-
-Close the game, stop/start the backend, then refresh the browser after code changes. Restarting only the game leaves the old persistent backend code loaded. GUI changes require rebuilding the packaged controller; backend changes do not.
-
-Controller logs: `outputs/dirtforever/runtime/controller/`. Game captures: `outputs/dirtforever/runtime/persistent/captures/`. The game can request old event IDs after a profile switch; retain issued-event history rather than deleting those IDs to dismiss an error.
-
-## Backups
-
-With the service stopped, back up `outputs/dirtforever/runtime/persistent/` together with `outputs/dirtforever/runtime/issued-events.json`. These contain schedules, published definitions, scores, leagues and reward-offer state. They are gitignored: pushing source does not back them up. Old preparation manifests and their results stay in their own runtime folders.
+- **Controller window:** Closing (`×`) minimizes to the taskbar; **Quit** stops a server started by the window. Both game HTTPS (8443) and dashboard HTTP (8765) bind strictly to loopback (`127.0.0.1`).
+- **Logs:** In the standalone EXE, logs live in `%LOCALAPPDATA%\DR1Preservation\logs\`. From source, they live in `outputs/dirtforever/runtime/controller/`.
+- **Backups:** With the server stopped, back up `%LOCALAPPDATA%\DR1Preservation\` (standalone EXE) or `outputs/dirtforever/runtime/persistent/` + `outputs/dirtforever/runtime/issued-events.json` (source). Retain `issued-events.json` rather than deleting old IDs so DiRT Rally can still resolve historical event results.

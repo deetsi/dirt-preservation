@@ -23,6 +23,7 @@ FORMATTED_ROOT_FILES = [
     "tools/packaging/Build-DR1ServerControl.py",
     "dr1/event_timers.py",
     "dr1/persistent.py",
+    "dr1/setup.py",
 ]
 
 

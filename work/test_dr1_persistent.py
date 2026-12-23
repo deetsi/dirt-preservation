@@ -239,6 +239,107 @@ class PersistentTests(unittest.TestCase):
                 t.join()
                 server.server_close()
 
+    def test_reroll_settings_and_live_delta_api(self):
+        with capture_directory() as root:
+            p = self.publisher(root)
+            delta_cfg = Path(root) / "delta-config.json"
+            delta_cfg.write_text(
+                (ROOT / "outputs/delta-model/model-config.json").read_text(encoding="utf-8"),
+                encoding="utf-8",
+            )
+            resolver = p.attach_delta(ROOT / "outputs/delta-model/model-input.json", delta_cfg)
+            initial_state = p.state()
+            initial_ids = {e["id"] for e in initial_state["active"]}
+            self.assertEqual(len(initial_ids), 6)
+            self.assertTrue(all("slot_label" in e and "stage_list" in e for e in initial_state["active"]))
+            self.assertEqual(len(initial_state["upcoming"]), 6)
+
+            server = admin_server(p, 0)
+            t = threading.Thread(target=server.serve_forever, daemon=True)
+            t.start()
+
+            def request(method, path, body=None, headers=None):
+                conn = http.client.HTTPConnection(*server.server_address, timeout=10)
+                try:
+                    conn.request(method, path, body, headers or {})
+                    r = conn.getresponse()
+                    return r.status, r.read()
+                finally:
+                    conn.close()
+
+            try:
+                _, html = request("GET", "/")
+                token = re.search(r'name="dr1-token"\s+content="([^"]+)"', html.decode()).group(1)
+
+                # CSRF required on new POST endpoints
+                self.assertEqual(request("POST", "/api/reroll", "{}")[0], 403)
+                self.assertEqual(request("POST", "/api/settings", "{}")[0], 403)
+                self.assertEqual(request("POST", "/api/delta-settings", "{}")[0], 403)
+
+                # Update settings & reroll lineup
+                status, data = request(
+                    "POST",
+                    "/api/settings",
+                    json.dumps({"new_player_friendly": True}),
+                    {"X-DR1-Token": token},
+                )
+                self.assertEqual(status, 200)
+                self.assertTrue(json.loads(data)["settings"]["new_player_friendly"])
+
+                status, data = request(
+                    "POST",
+                    "/api/reroll",
+                    json.dumps({"new_player_friendly": True}),
+                    {"X-DR1-Token": token},
+                )
+                self.assertEqual(status, 200)
+                rerolled = json.loads(data)
+                new_ids = {e["id"] for e in rerolled["active"]}
+                self.assertEqual(len(new_ids), 6)
+                self.assertTrue(initial_ids.isdisjoint(new_ids))
+                # No active event should require an owned car when new_player_friendly is on
+                self.assertTrue(all(not e["owned"] for e in rerolled["active"]))
+                # Old IDs remain preserved in immutable issued registry
+                issued = json.loads(p.registry.read_text(encoding="utf-8"))
+                self.assertTrue(all(str(eid) in issued for eid in initial_ids | new_ids))
+
+                # GET /api/deltas returns 84 stages
+                status, data = request("GET", "/api/deltas")
+                self.assertEqual(status, 200)
+                deltas = json.loads(data)
+                self.assertTrue(deltas["enabled"])
+                self.assertEqual(len(deltas["stages"]), 84)
+                self.assertEqual(deltas["wr_offset_percent"], 3.0)
+
+                # Live delta offset update mutates resolver + persists to writable config
+                status, data = request(
+                    "POST",
+                    "/api/delta-settings",
+                    json.dumps({"wr_offset_percent": 6.5}),
+                    {"X-DR1-Token": token},
+                )
+                self.assertEqual(status, 200)
+                self.assertEqual(json.loads(data)["wr_offset_percent"], 6.5)
+                entry = resolver(
+                    {"TrackId": 474, "VehicleClassId": 91, "WeatherId": 0, "LightingId": 0}
+                )
+                self.assertEqual(entry["data"]["OverallTime"].value, round(441032 * 1.065))
+                saved_cfg = json.loads(delta_cfg.read_text(encoding="utf-8"))
+                self.assertEqual(saved_cfg["wr_calibration"]["wr_offset_percent"], 6.5)
+
+                # Out-of-range offset rejected
+                status, _ = request(
+                    "POST",
+                    "/api/delta-settings",
+                    json.dumps({"wr_offset_percent": 99.0}),
+                    {"X-DR1-Token": token},
+                )
+                self.assertEqual(status, 400)
+            finally:
+                server.shutdown()
+                t.join()
+                server.server_close()
+
 
 if __name__ == "__main__":
     unittest.main()
